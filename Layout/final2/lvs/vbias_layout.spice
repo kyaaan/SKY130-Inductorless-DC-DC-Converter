@@ -1,0 +1,42 @@
+* NGSPICE file created from vbias.ext - technology: sky130A
+
+.subckt sky130_fd_pr__nfet_01v8_EDHQE7 a_100_n200# a_n158_n200# a_n100_n288# a_n260_n374#
+X0 a_100_n200# a_n100_n288# a_n158_n200# a_n260_n374# sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=1
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_WCB3UA w_n296_n319# a_n100_n197# a_100_n100# a_n158_n100#
+X0 a_100_n100# a_n100_n197# a_n158_n100# w_n296_n319# sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=1
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_24733W a_100_n50# a_n100_n138# a_n260_n224# a_n158_n50#
+X0 a_100_n50# a_n100_n138# a_n158_n50# a_n260_n224# sky130_fd_pr__nfet_01v8 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=1
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_MCBBSS w_n296_n639# a_100_n420# a_n100_n517# a_n158_n420#
+X0 a_100_n420# a_n100_n517# a_n158_n420# w_n296_n639# sky130_fd_pr__pfet_01v8 ad=1.218 pd=8.98 as=1.218 ps=8.98 w=4.2 l=1
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_YNZ964 a_n100_n130# a_n158_n42# a_100_n42# a_n260_n216#
+X0 a_100_n42# a_n100_n130# a_n158_n42# a_n260_n216# sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=1
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_9K257J a_100_n50# w_n296_n269# a_n158_n50# a_n100_n147#
+X0 a_100_n50# a_n100_n147# a_n158_n50# w_n296_n269# sky130_fd_pr__pfet_01v8 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=1
+.ends
+
+.subckt vbias Vin Vss Vbias
+Xsky130_fd_pr__nfet_01v8_EDHQE7_0 Vss m1_670_n1116# Vbias Vss sky130_fd_pr__nfet_01v8_EDHQE7
+Xsky130_fd_pr__nfet_01v8_EDHQE7_1 Vss m1_1250_n1122# m1_188_n42# Vss sky130_fd_pr__nfet_01v8_EDHQE7
+Xsky130_fd_pr__nfet_01v8_EDHQE7_2 m1_1250_n1122# m1_1824_n559# m1_188_n42# Vss sky130_fd_pr__nfet_01v8_EDHQE7
+Xsky130_fd_pr__pfet_01v8_WCB3UA_0 Vin m1_188_n42# Vbias Vin sky130_fd_pr__pfet_01v8_WCB3UA
+Xsky130_fd_pr__nfet_01v8_24733W_0 m1_192_n178# m1_192_n178# Vss Vss sky130_fd_pr__nfet_01v8_24733W
+Xsky130_fd_pr__nfet_01v8_24733W_1 Vbias Vbias Vss m1_1824_n559# sky130_fd_pr__nfet_01v8_24733W
+Xsky130_fd_pr__pfet_01v8_MCBBSS_0 Vin m1_188_n42# m1_188_n42# Vin sky130_fd_pr__pfet_01v8_MCBBSS
+Xsky130_fd_pr__pfet_01v8_MCBBSS_1 Vin m1_188_n42# m1_188_n42# Vin sky130_fd_pr__pfet_01v8_MCBBSS
+Xsky130_fd_pr__pfet_01v8_MCBBSS_2 Vin m1_188_n42# m1_188_n42# Vin sky130_fd_pr__pfet_01v8_MCBBSS
+Xsky130_fd_pr__nfet_01v8_YNZ964_0 m1_192_n178# m1_670_n1116# m1_188_n42# Vss sky130_fd_pr__nfet_01v8_YNZ964
+Xsky130_fd_pr__nfet_01v8_YNZ964_1 m1_188_n42# m1_1250_n1122# m1_188_n42# Vss sky130_fd_pr__nfet_01v8_YNZ964
+Xsky130_fd_pr__nfet_01v8_YNZ964_2 m1_188_n42# m1_1824_n559# m1_188_n42# Vss sky130_fd_pr__nfet_01v8_YNZ964
+Xsky130_fd_pr__pfet_01v8_9K257J_0 m1_192_n178# Vin Vin m1_188_n42# sky130_fd_pr__pfet_01v8_9K257J
+.ends
+

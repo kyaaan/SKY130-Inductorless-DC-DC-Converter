@@ -1,0 +1,75 @@
+* NGSPICE file created from CC_CELL.ext - technology: sky130A
+
+.subckt sky130_fd_pr__nfet_g5v0d10v5_PRDUT7 a_287_n1625# a_n29_n1625# a_n479_n1847#
++ a_n345_n1625# a_29_n1713# a_n187_n1625# a_n129_n1713# a_n287_n1713# a_187_n1713#
++ a_129_n1625#
+X0 a_287_n1625# a_187_n1713# a_129_n1625# a_n479_n1847# sky130_fd_pr__nfet_g5v0d10v5 ad=4.7125 pd=33.08 as=2.35625 ps=16.54 w=16.25 l=0.5
+X1 a_n29_n1625# a_n129_n1713# a_n187_n1625# a_n479_n1847# sky130_fd_pr__nfet_g5v0d10v5 ad=2.35625 pd=16.54 as=2.35625 ps=16.54 w=16.25 l=0.5
+X2 a_n187_n1625# a_n287_n1713# a_n345_n1625# a_n479_n1847# sky130_fd_pr__nfet_g5v0d10v5 ad=2.35625 pd=16.54 as=4.7125 ps=33.08 w=16.25 l=0.5
+X3 a_129_n1625# a_29_n1713# a_n29_n1625# a_n479_n1847# sky130_fd_pr__nfet_g5v0d10v5 ad=2.35625 pd=16.54 as=2.35625 ps=16.54 w=16.25 l=0.5
+.ends
+
+.subckt sky130_fd_pr__pfet_g5v0d10v5_KTR9B2 a_n187_n4106# a_445_118# a_n345_118# a_503_2133#
++ a_n29_2230# w_n861_n4403# a_n661_n4106# a_n503_n1994# a_n187_118# a_187_21# a_n187_2230#
++ a_n603_2133# a_n345_n1994# a_287_118# a_n187_n1994# a_n445_21# a_n661_n1994# a_n345_2230#
++ a_n661_118# a_345_21# a_29_21# a_29_n2091# a_n603_21# a_129_2230# a_n503_2230# a_129_n4106#
++ a_29_n4203# a_603_n4106# a_503_21# a_287_2230# a_n661_2230# a_445_n4106# a_n129_n2091#
++ a_29_2133# a_287_n4106# a_129_n1994# a_n603_n2091# a_n129_2133# a_n129_n4203# a_129_118#
++ a_n129_21# a_445_2230# a_187_2133# a_n29_n4106# a_n603_n4203# a_603_n1994# a_503_n2091#
++ a_n445_n2091# a_503_n4203# a_445_n1994# a_345_n2091# a_n287_n2091# a_n287_2133#
++ a_n445_n4203# a_n29_118# a_n503_n4106# a_187_n2091# a_603_2230# a_345_2133# a_345_n4203#
++ a_n287_n4203# a_287_n1994# a_603_118# a_n503_118# a_n29_n1994# a_n345_n4106# a_187_n4203#
++ a_n445_2133# a_n287_21#
+X0 a_603_2230# a_503_2133# a_445_2230# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=2.7202 pd=19.34 as=1.3601 ps=9.67 w=9.38 l=0.5
+X1 a_603_118# a_503_21# a_445_118# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=2.7202 pd=19.34 as=1.3601 ps=9.67 w=9.38 l=0.5
+X2 a_n29_2230# a_n129_2133# a_n187_2230# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X3 a_129_n1994# a_29_n2091# a_n29_n1994# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X4 a_445_n1994# a_345_n2091# a_287_n1994# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X5 a_n345_n4106# a_n445_n4203# a_n503_n4106# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X6 a_n345_n1994# a_n445_n2091# a_n503_n1994# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X7 a_603_n4106# a_503_n4203# a_445_n4106# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=2.7202 pd=19.34 as=1.3601 ps=9.67 w=9.38 l=0.5
+X8 a_129_118# a_29_21# a_n29_118# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X9 a_n187_118# a_n287_21# a_n345_118# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X10 a_n187_2230# a_n287_2133# a_n345_2230# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X11 a_n345_118# a_n445_21# a_n503_118# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X12 a_603_n1994# a_503_n2091# a_445_n1994# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=2.7202 pd=19.34 as=1.3601 ps=9.67 w=9.38 l=0.5
+X13 a_n503_n4106# a_n603_n4203# a_n661_n4106# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=2.7202 ps=19.34 w=9.38 l=0.5
+X14 a_287_2230# a_187_2133# a_129_2230# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X15 a_287_n4106# a_187_n4203# a_129_n4106# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X16 a_n503_118# a_n603_21# a_n661_118# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=2.7202 ps=19.34 w=9.38 l=0.5
+X17 a_n29_118# a_n129_21# a_n187_118# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X18 a_n345_2230# a_n445_2133# a_n503_2230# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X19 a_n503_n1994# a_n603_n2091# a_n661_n1994# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=2.7202 ps=19.34 w=9.38 l=0.5
+X20 a_n29_n4106# a_n129_n4203# a_n187_n4106# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X21 a_129_2230# a_29_2133# a_n29_2230# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X22 a_287_n1994# a_187_n2091# a_129_n1994# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X23 a_n187_n4106# a_n287_n4203# a_n345_n4106# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X24 a_445_2230# a_345_2133# a_287_2230# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X25 a_287_118# a_187_21# a_129_118# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X26 a_129_n4106# a_29_n4203# a_n29_n4106# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X27 a_n29_n1994# a_n129_n2091# a_n187_n1994# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X28 a_n503_2230# a_n603_2133# a_n661_2230# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=2.7202 ps=19.34 w=9.38 l=0.5
+X29 a_445_118# a_345_21# a_287_118# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X30 a_445_n4106# a_345_n4203# a_287_n4106# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+X31 a_n187_n1994# a_n287_n2091# a_n345_n1994# w_n861_n4403# sky130_fd_pr__pfet_g5v0d10v5 ad=1.3601 pd=9.67 as=1.3601 ps=9.67 w=9.38 l=0.5
+.ends
+
+.subckt sky130_fd_pr__pfet_g5v0d10v5_48NX6A w_n545_n2172# a_287_n1875# a_n129_n1972#
++ a_n29_n1875# a_n287_n1972# a_n345_n1875# a_187_n1972# a_n187_n1875# a_129_n1875#
++ a_29_n1972#
+X0 a_287_n1875# a_187_n1972# a_129_n1875# w_n545_n2172# sky130_fd_pr__pfet_g5v0d10v5 ad=5.4375 pd=38.08 as=2.71875 ps=19.04 w=18.75 l=0.5
+X1 a_n29_n1875# a_n129_n1972# a_n187_n1875# w_n545_n2172# sky130_fd_pr__pfet_g5v0d10v5 ad=2.71875 pd=19.04 as=2.71875 ps=19.04 w=18.75 l=0.5
+X2 a_n187_n1875# a_n287_n1972# a_n345_n1875# w_n545_n2172# sky130_fd_pr__pfet_g5v0d10v5 ad=2.71875 pd=19.04 as=5.4375 ps=38.08 w=18.75 l=0.5
+X3 a_129_n1875# a_29_n1972# a_n29_n1875# w_n545_n2172# sky130_fd_pr__pfet_g5v0d10v5 ad=2.71875 pd=19.04 as=2.71875 ps=19.04 w=18.75 l=0.5
+.ends
+
+.subckt CC_CELL CCout CCcon CCclk2 OUT
+XXM1 CCout CCout CCout CCout CCclk2 CCcon CCclk2 CCclk2 CCclk2 CCcon sky130_fd_pr__nfet_g5v0d10v5_PRDUT7
+XXM2 CCcon CCcon OUT CCclk2 OUT OUT OUT CCcon CCcon CCclk2 CCcon CCclk2 OUT OUT CCcon
++ CCclk2 OUT OUT OUT CCclk2 CCclk2 CCclk2 CCclk2 CCcon CCcon CCcon CCclk2 OUT CCclk2
++ OUT OUT CCcon CCclk2 CCclk2 OUT CCcon CCclk2 CCclk2 CCclk2 CCcon CCclk2 CCcon CCclk2
++ OUT CCclk2 OUT CCclk2 CCclk2 CCclk2 CCcon CCclk2 CCclk2 CCclk2 CCclk2 OUT CCcon
++ CCclk2 OUT CCclk2 CCclk2 CCclk2 OUT OUT CCcon OUT OUT CCclk2 CCclk2 CCclk2 sky130_fd_pr__pfet_g5v0d10v5_KTR9B2
+XXM3 OUT OUT CCcon OUT CCcon OUT CCcon CCclk2 CCclk2 CCcon sky130_fd_pr__pfet_g5v0d10v5_48NX6A
+.ends
+

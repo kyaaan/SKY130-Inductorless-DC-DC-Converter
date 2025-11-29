@@ -1,0 +1,59 @@
+** sch_path: /home/ttuser/Documents/Thesis/Simulation/nfet_g5v0d10v5/tb.sch
+**.subckt tb
+V2 net2 GND 1.2
+V1 net1 GND 1.2
+XM1 net1 net2 GND GND sky130_fd_pr__nfet_01v8 L=3.5 W={THEWIDTH} nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+**** begin user architecture code
+
+
+.lib /home/ttuser/pdk/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+
+.param THEWIDTH = 0.5
+.save all
+
+.csparam start = {THEWIDTH}
+.csparam end = 0.5
+.csparam delta = 0.1
+
+.dc V1 0 5 0.05
+
+.control
+
+let loopdelta = delta
+let dc_runs = floor(( end - start ) / delta ) + 1
+let run = 1
+let rcur = start
+
+set c1 = " "
+set c2 = " "
+
+dowhile run <= dc_runs
+
+ save @m.xm1.msky130_fd_pr__nfet_01v8[id]
+ save @m.xm1.msky130_fd_pr__nfet_01v8[gm]
+ run
+
+ set c1 = ( $c1 dc{$&run}.@m.xm1.msky130_fd_pr__nfet_01v8[id] )
+ set c2 = ( $c2 dc{$&run}.@m.xm1.msky130_fd_pr__nfet_01v8[gm] )
+
+ echo $&run $&delta $&rcur $&loopdelta ; >> report.log
+
+ let rcur = rcur + loopdelta
+
+ alterparam THEWIDTH = $&rcur
+ reset
+
+ let run = run + 1
+end
+
+write tb.raw $c1 $c2
+plot $c1
+plot $c2
+.endc
+
+
+**** end user architecture code
+**.ends
+.GLOBAL GND
+.end

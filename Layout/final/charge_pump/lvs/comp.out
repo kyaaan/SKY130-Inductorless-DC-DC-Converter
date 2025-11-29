@@ -1,0 +1,161 @@
+
+Circuit 1 cell sky130_fd_pr__cap_mim_m3_1 and Circuit 2 cell sky130_fd_pr__cap_mim_m3_1 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_1 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__cap_mim_m3_1      |Circuit 2: sky130_fd_pr__cap_mim_m3_1      
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__cap_mim_m3_1 and sky130_fd_pr__cap_mim_m3_1 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__cap_mim_m3_2 and Circuit 2 cell sky130_fd_pr__cap_mim_m3_2 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_2 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__cap_mim_m3_2      |Circuit 2: sky130_fd_pr__cap_mim_m3_2      
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__cap_mim_m3_2 and sky130_fd_pr__cap_mim_m3_2 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__nfet_g5v0d10v5 and Circuit 2 cell sky130_fd_pr__nfet_g5v0d10v5 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_g5v0d10v5 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_g5v0d10v5 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_g5v0d10v5    |Circuit 2: sky130_fd_pr__nfet_g5v0d10v5    
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_g5v0d10v5 and sky130_fd_pr__nfet_g5v0d10v5 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__pfet_g5v0d10v5 and Circuit 2 cell sky130_fd_pr__pfet_g5v0d10v5 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_g5v0d10v5 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_g5v0d10v5 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pfet_g5v0d10v5    |Circuit 2: sky130_fd_pr__pfet_g5v0d10v5    
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pfet_g5v0d10v5 and sky130_fd_pr__pfet_g5v0d10v5 are equivalent.
+Flattening unmatched subcell sky130_fd_pr__nfet_g5v0d10v5_52J7DW in circuit first_last (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__nfet_g5v0d10v5_KUKVJU in circuit first_last (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__pfet_g5v0d10v5_TUNYG9 in circuit first_last (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__nfet_g5v0d10v5_ERS84V in circuit first_last (0)(1 instance)
+
+Class first_last (0):  Merged 23 parallel devices.
+Subcircuit summary:
+Circuit 1: first_last                      |Circuit 2: first_last                      
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_g5v0d10v5 (21->3)       |sky130_fd_pr__nfet_g5v0d10v5 (3)           
+sky130_fd_pr__pfet_g5v0d10v5 (6->1)        |sky130_fd_pr__pfet_g5v0d10v5 (1)           
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: first_last                      |Circuit 2: first_last                      
+-------------------------------------------|-------------------------------------------
+CON                                        |CON                                        
+OUT                                        |OUT                                        
+IN                                         |IN                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes first_last and first_last are equivalent.
+Flattening unmatched subcell sky130_fd_pr__nfet_g5v0d10v5_52J7DW in circuit middle (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__nfet_g5v0d10v5_ERS84V in circuit middle (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__nfet_g5v0d10v5_8UU7FS in circuit middle (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__pfet_g5v0d10v5_TCEKZB in circuit middle (0)(1 instance)
+
+Class middle (0):  Merged 21 parallel devices.
+Subcircuit summary:
+Circuit 1: middle                          |Circuit 2: middle                          
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_g5v0d10v5 (20->3)       |sky130_fd_pr__nfet_g5v0d10v5 (3)           
+sky130_fd_pr__pfet_g5v0d10v5 (5->1)        |sky130_fd_pr__pfet_g5v0d10v5 (1)           
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: middle                          |Circuit 2: middle                          
+-------------------------------------------|-------------------------------------------
+CON                                        |CON                                        
+OUT                                        |OUT                                        
+IN                                         |IN                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes middle and middle are equivalent.
+Flattening unmatched subcell sky130_fd_pr__nfet_g5v0d10v5_ANGSNE in circuit cc_output (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__pfet_g5v0d10v5_RSF3XT in circuit cc_output (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__pfet_g5v0d10v5_QUC9MY in circuit cc_output (0)(1 instance)
+
+Class cc_output (0):  Merged 49 parallel devices.
+Subcircuit summary:
+Circuit 1: cc_output                       |Circuit 2: cc_output                       
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_g5v0d10v5 (8->1)        |sky130_fd_pr__nfet_g5v0d10v5 (1)           
+sky130_fd_pr__pfet_g5v0d10v5 (44->2)       |sky130_fd_pr__pfet_g5v0d10v5 (5->2)        
+Number of devices: 3                       |Number of devices: 3                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: cc_output                       |Circuit 2: cc_output                       
+-------------------------------------------|-------------------------------------------
+CCout                                      |CCout                                      
+CCclk2                                     |CCclk2                                     
+CCcon                                      |CCcon                                      
+OUT                                        |OUT                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cc_output and cc_output are equivalent.
+Flattening unmatched subcell stacked_mim_caps_array in circuit Charge_Pump_Max_Eff (0)(7 instances)
+Flattening unmatched subcell stacked_mim_caps in circuit Charge_Pump_Max_Eff (0)(280 instances)
+
+Class Charge_Pump_Max_Eff (0):  Merged 546 parallel devices.
+Subcircuit summary:
+Circuit 1: Charge_Pump_Max_Eff             |Circuit 2: Charge_Pump_Max_Eff             
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__cap_mim_m3_1 (280->7)        |sky130_fd_pr__cap_mim_m3_1 (280->7)        
+sky130_fd_pr__cap_mim_m3_2 (280->7)        |sky130_fd_pr__cap_mim_m3_2 (280->7)        
+first_last (2)                             |first_last (2)                             
+middle (3)                                 |middle (3)                                 
+cc_output (1)                              |cc_output (1)                              
+Number of devices: 20                      |Number of devices: 20                      
+Number of nets: 11                         |Number of nets: 11                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: Charge_Pump_Max_Eff             |Circuit 2: Charge_Pump_Max_Eff             
+-------------------------------------------|-------------------------------------------
+Vout                                       |Vout                                       
+Vin                                        |Vin                                        
+CLKB                                       |CLKB                                       
+CLKA                                       |CLKA                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes Charge_Pump_Max_Eff and Charge_Pump_Max_Eff are equivalent.
+
+Final result: Circuits match uniquely.
+.

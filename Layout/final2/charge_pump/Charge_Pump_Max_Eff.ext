@@ -1,0 +1,1030 @@
+timestamp 1760536639
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use stacked_mim_caps_array stacked_mim_caps_array_1 1 0 -53814 0 1 -66292
+use stacked_mim_caps_array stacked_mim_caps_array_0 1 0 3186 0 1 -66292
+use stacked_mim_caps_array stacked_mim_caps_array_2 1 0 60186 0 1 -66292
+use cc_output cc_output_0 1 0 -248 0 1 3146
+use first_last first_last_0 1 0 -34922 0 1 1898
+use first_last first_last_1 1 0 -27122 0 1 1898
+use first_last first_last_2 1 0 -19322 0 1 1898
+use first_last first_last_3 1 0 -11522 0 1 1898
+use first_last first_last_4 1 0 -3722 0 1 1898
+use stacked_mim_caps_array stacked_mim_caps_array_3 1 0 -53814 0 -1 66109
+use stacked_mim_caps_array stacked_mim_caps_array_4 1 0 3186 0 -1 66109
+use sky130_fd_pr__cap_mim_m3_1_SKCAD2 sky130_fd_pr__cap_mim_m3_1_SKCAD2_0 1 0 108328 0 1 12
+use stacked_mim_caps_array stacked_mim_caps_array_5 1 0 60186 0 -1 66109
+node "m5_58396_n73690#" 0 1161.63 58396 -73690 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 772163 5352 0 0
+node "m5_2278_n73690#" 0 792.944 2278 -73690 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 496790 3678 0 0
+node "m5_59458_73178#" 0 1159.43 59458 73178 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 770518 5342 0 0
+node "m5_2416_73178#" 0 1120.66 2416 73178 m5 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 741566 5166 0 0
+node "m4_105296_n8310#" 6 14288.5 105296 -8310 m4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7249616 61116 1101821 7356 0 0
+node "m1_6669_4134#" 17 36568.3 6669 4134 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 204268 1808 26490616 119684 207936 1824 204268 1808 1258612 6536 0 0
+node "m1_269_1311#" 1 2802.35 269 1311 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1896750 9330 0 0 0 0 0 0 0 0 0 0
+node "m1_n15486_415#" 16 19871.2 -15486 415 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2918098 20562 8110814 54318 97344 1248 94828 1232 504640 3794 0 0
+node "m1_n23286_429#" 19 23990.9 -23286 429 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2818878 19906 10604126 70830 97344 1248 94828 1232 436160 3366 0 0
+node "m1_n31086_425#" 9 12225 -31086 425 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2852832 20132 3529474 23978 97344 1248 94828 1232 624960 4546 0 0
+node "m1_n31428_3440#" 7 9213.98 -31428 3440 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 446404 3592 4240540 29056 94864 1232 92380 1216 673600 4850 0 0
+node "m1_10040_6671#" 28 60932.1 10040 6671 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 923505 5116 38105565 176068 198025 1780 7787296 41192 0 0 0 0
+node "m1_n7686_411#" 36 48433.8 -7686 411 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5716204 27022 23110550 153654 97344 1248 94828 1232 1078700 7374 0 0
+node "w_1226_4658#" 5530 0 1226 4658 pw 5395488 9352 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_n6518_988#" 5114 0 -6518 988 pw 14854176 15460 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_n14318_988#" 5114 0 -14318 988 pw 14854176 15460 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_n22118_988#" 5114 0 -22118 988 pw 14854176 15460 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_n29918_988#" 5114 0 -29918 988 pw 14854176 15460 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_n37718_988#" 5114 0 -37718 988 pw 14854176 15460 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "m1_n15486_415#" "w_n14318_988#" 349.26
+cap "w_1226_4658#" "m1_n7686_411#" 525.279
+cap "m1_n31086_425#" "w_n29918_988#" 357.375
+cap "w_n6518_988#" "m1_n7686_411#" 346.068
+cap "m1_n31086_425#" "m1_n31428_3440#" 671.591
+cap "m1_n23286_429#" "w_n22118_988#" 360.676
+cap "m1_269_1311#" "w_1226_4658#" 63.6553
+cap "m1_n31086_425#" "m1_n23286_429#" 1247.72
+cap "m1_n15486_415#" "w_n6518_988#" 375.772
+cap "m1_n15486_415#" "m1_6669_4134#" 118.392
+cap "m1_n31428_3440#" "w_n29918_988#" 308.835
+cap "m1_n31086_425#" "w_n22118_988#" 370.924
+cap "m1_n15486_415#" "m1_n7686_411#" 1259.93
+cap "m1_269_1311#" "m1_n7686_411#" 2797.75
+cap "m1_n23286_429#" "m1_n15486_415#" 1370.45
+cap "m1_n23286_429#" "w_n14318_988#" 268.539
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_71/top" 203.867
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_71/bottom" 26.21
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_71/bottom" 0.782575
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_71/bottom" 20.6874
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_64/top" 1.13687e-13
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_71/top" 203.867
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_71/bottom" 46.8974
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_71/bottom" 0.782575
+cap "stacked_mim_caps_array_0/stacked_mim_caps_71/bottom" "stacked_mim_caps_array_1/bottom" 51.9038
+cap "stacked_mim_caps_array_0/stacked_mim_caps_71/top" "stacked_mim_caps_array_1/bottom" 549.805
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_71/bottom" 51.9038
+cap "stacked_mim_caps_array_2/stacked_mim_caps_71/top" "stacked_mim_caps_array_0/bottom" 549.805
+cap "stacked_mim_caps_array_2/stacked_mim_caps_71/bottom" "stacked_mim_caps_array_0/bottom" 103.808
+cap "stacked_mim_caps_array_1/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_71/bottom" 51.9291
+cap "stacked_mim_caps_array_1/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_71/top" 550.183
+cap "stacked_mim_caps_array_0/stacked_mim_caps_71/bottom" "stacked_mim_caps_array_1/stacked_mim_caps_64/bottom" 51.9291
+cap "stacked_mim_caps_array_0/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_71/bottom" 103.858
+cap "stacked_mim_caps_array_0/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_71/top" 550.183
+cap "stacked_mim_caps_array_1/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_71/bottom" 51.9038
+cap "stacked_mim_caps_array_1/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_71/top" 549.805
+cap "stacked_mim_caps_array_1/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_71/bottom" 51.9038
+cap "stacked_mim_caps_array_0/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_71/top" 549.805
+cap "stacked_mim_caps_array_0/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_71/bottom" 103.808
+cap "stacked_mim_caps_array_1/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_71/bottom" 50.4465
+cap "stacked_mim_caps_array_1/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_71/top" 473.215
+cap "stacked_mim_caps_array_1/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_71/bottom" 0.765184
+cap "stacked_mim_caps_array_1/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_71/bottom" 45.5451
+cap "stacked_mim_caps_array_2/stacked_mim_caps_71/top" "stacked_mim_caps_array_0/stacked_mim_caps_64/bottom" 1.35964
+cap "stacked_mim_caps_array_2/stacked_mim_caps_71/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_64/bottom" 3.07867
+cap "stacked_mim_caps_array_2/stacked_mim_caps_71/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_64/bottom" 92.913
+cap "stacked_mim_caps_array_0/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_71/top" 471.855
+cap "stacked_mim_caps_array_2/stacked_mim_caps_71/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_64/bottom" 0.765184
+cap "stacked_mim_caps_array_1/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_0/bottom" 0.782575
+cap "stacked_mim_caps_array_1/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_71/top" 417.513
+cap "stacked_mim_caps_array_0/stacked_mim_caps_0/bottom" "stacked_mim_caps_array_1/stacked_mim_caps_64/bottom" 37.3323
+cap "stacked_mim_caps_array_1/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_0/bottom" 31.8096
+cap "stacked_mim_caps_array_0/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_0/bottom" 0.782575
+cap "stacked_mim_caps_array_0/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_0/bottom" 69.1419
+cap "stacked_mim_caps_array_0/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_71/top" 417.513
+cap "stacked_mim_caps_array_1/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_0/bottom" 51.9038
+cap "stacked_mim_caps_array_1/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_0/top" 549.805
+cap "stacked_mim_caps_array_1/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_0/bottom" 51.9038
+cap "stacked_mim_caps_array_0/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_0/bottom" 103.808
+cap "stacked_mim_caps_array_0/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_0/top" 549.805
+cap "stacked_mim_caps_array_0/stacked_mim_caps_0/bottom" "stacked_mim_caps_array_1/stacked_mim_caps_63/bottom" 51.9291
+cap "stacked_mim_caps_array_1/stacked_mim_caps_63/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_0/top" 550.183
+cap "stacked_mim_caps_array_1/stacked_mim_caps_63/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_0/bottom" 51.9291
+cap "stacked_mim_caps_array_2/stacked_mim_caps_0/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_63/bottom" 103.858
+cap "stacked_mim_caps_array_2/stacked_mim_caps_0/top" "stacked_mim_caps_array_0/stacked_mim_caps_63/bottom" 550.183
+cap "stacked_mim_caps_array_0/stacked_mim_caps_0/bottom" "stacked_mim_caps_array_1/bottom" 51.9038
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_0/top" 549.805
+cap "stacked_mim_caps_array_0/stacked_mim_caps_0/bottom" "stacked_mim_caps_array_1/bottom" 51.9038
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_0/top" 549.805
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_0/bottom" 103.808
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_0/bottom" 0.765184
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_0/bottom" 39.3243
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_0/top" 421.675
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_0/bottom" 34.4229
+cap "stacked_mim_caps_array_2/stacked_mim_caps_0/bottom" "stacked_mim_caps_array_0/bottom" 3.07867
+cap "stacked_mim_caps_array_2/stacked_mim_caps_0/top" "stacked_mim_caps_array_0/bottom" 1.35964
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_0/bottom" 70.6685
+cap "stacked_mim_caps_array_2/stacked_mim_caps_0/bottom" "stacked_mim_caps_array_0/bottom" 0.765184
+cap "stacked_mim_caps_array_2/stacked_mim_caps_0/top" "stacked_mim_caps_array_0/bottom" 420.315
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_6/bottom" 0.782575
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_6/bottom" 48.4545
+cap "stacked_mim_caps_array_0/stacked_mim_caps_0/top" "stacked_mim_caps_array_1/bottom" 461.522
+cap "stacked_mim_caps_array_0/stacked_mim_caps_6/bottom" "stacked_mim_caps_array_1/bottom" 42.9319
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_6/bottom" 91.3864
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_6/bottom" 0.782575
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_0/top" 461.522
+cap "stacked_mim_caps_array_1/stacked_mim_caps_62/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_6/top" 549.805
+cap "stacked_mim_caps_array_1/stacked_mim_caps_62/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_6/bottom" 51.9038
+cap "stacked_mim_caps_array_1/stacked_mim_caps_62/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_6/bottom" 51.9038
+cap "stacked_mim_caps_array_2/stacked_mim_caps_6/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_62/bottom" 103.808
+cap "stacked_mim_caps_array_0/stacked_mim_caps_62/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_6/top" 549.805
+cap "stacked_mim_caps_array_1/stacked_mim_caps_62/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_6/bottom" 51.9291
+cap "stacked_mim_caps_array_1/stacked_mim_caps_62/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_6/top" 550.183
+cap "stacked_mim_caps_array_1/stacked_mim_caps_62/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_6/bottom" 51.9291
+cap "stacked_mim_caps_array_0/stacked_mim_caps_62/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_6/bottom" 103.858
+cap "stacked_mim_caps_array_2/stacked_mim_caps_6/top" "stacked_mim_caps_array_0/stacked_mim_caps_62/bottom" 550.183
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_6/bottom" 51.9038
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_6/top" 549.805
+cap "stacked_mim_caps_array_0/stacked_mim_caps_6/bottom" "stacked_mim_caps_array_1/bottom" 51.9038
+cap "stacked_mim_caps_array_2/stacked_mim_caps_6/bottom" "stacked_mim_caps_array_0/bottom" 103.808
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_6/top" 549.805
+cap "stacked_mim_caps_array_0/stacked_mim_caps_6/top" "stacked_mim_caps_array_1/bottom" 378.939
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_6/bottom" 28.2021
+cap "stacked_mim_caps_array_0/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_1/bottom" 0.100865
+cap "stacked_mim_caps_array_0/stacked_mim_caps_6/bottom" "stacked_mim_caps_array_1/bottom" 0.765184
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_11/bottom" 2.86211
+cap "stacked_mim_caps_array_0/stacked_mim_caps_6/bottom" "stacked_mim_caps_array_1/bottom" 23.3006
+cap "stacked_mim_caps_array_0/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_1/bottom" 2.1503
+cap "stacked_mim_caps_array_2/stacked_mim_caps_6/bottom" "stacked_mim_caps_array_0/bottom" 3.07867
+cap "stacked_mim_caps_array_2/stacked_mim_caps_6/top" "stacked_mim_caps_array_0/bottom" 1.35964
+cap "stacked_mim_caps_array_2/stacked_mim_caps_6/top" "stacked_mim_caps_array_0/bottom" 377.58
+cap "stacked_mim_caps_array_2/stacked_mim_caps_6/bottom" "stacked_mim_caps_array_0/bottom" 48.424
+cap "stacked_mim_caps_array_2/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_0/bottom" 0.100865
+cap "stacked_mim_caps_array_2/stacked_mim_caps_6/bottom" "stacked_mim_caps_array_0/bottom" 0.765184
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_11/bottom" 5.01241
+cap "stacked_mim_caps_array_0/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_1/bottom" 0.681709
+cap "stacked_mim_caps_array_0/stacked_mim_caps_6/top" "stacked_mim_caps_array_1/bottom" 504.258
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_11/bottom" 56.7147
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_11/bottom" 51.9038
+cap "stacked_mim_caps_array_2/stacked_mim_caps_6/top" "stacked_mim_caps_array_2/stacked_mim_caps_11/bottom" -2.27374e-13
+cap "stacked_mim_caps_array_2/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_0/bottom" 0.681709
+cap "stacked_mim_caps_array_2/stacked_mim_caps_6/top" "stacked_mim_caps_array_0/bottom" 504.258
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_11/bottom" 108.618
+cap "stacked_mim_caps_array_0/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_1/stacked_mim_caps_61/bottom" 51.9104
+cap "stacked_mim_caps_array_0/stacked_mim_caps_11/top" "stacked_mim_caps_array_1/stacked_mim_caps_61/bottom" 549.903
+cap "stacked_mim_caps_array_0/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_1/stacked_mim_caps_61/bottom" 51.9104
+cap "stacked_mim_caps_array_2/stacked_mim_caps_11/top" "stacked_mim_caps_array_0/stacked_mim_caps_61/bottom" 549.903
+cap "stacked_mim_caps_array_0/stacked_mim_caps_61/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_11/bottom" 103.821
+cap "stacked_mim_caps_array_0/stacked_mim_caps_11/top" "stacked_mim_caps_array_1/stacked_mim_caps_61/bottom" 550.086
+cap "stacked_mim_caps_array_0/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_1/stacked_mim_caps_61/bottom" 51.9226
+cap "stacked_mim_caps_array_1/stacked_mim_caps_61/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_11/bottom" 51.9226
+cap "stacked_mim_caps_array_0/stacked_mim_caps_61/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_11/top" 550.086
+cap "stacked_mim_caps_array_0/stacked_mim_caps_61/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_11/bottom" 103.845
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_11/bottom" 53.1065
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_11/top" 538.418
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_11/bottom" 0.170427
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_11/bottom" 51.9038
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_11/bottom" 105.01
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_11/top" 538.418
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_11/bottom" 0.170427
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_11/bottom" 0.594757
+cap "stacked_mim_caps_array_0/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_1/bottom" 15.8771
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_16/bottom" 17.6661
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_11/top" 355.468
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_16/bottom" 0.622582
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_11/bottom" 12.1784
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_16/bottom" 13.2725
+cap "stacked_mim_caps_array_2/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_0/bottom" 3.07867
+cap "stacked_mim_caps_array_2/stacked_mim_caps_11/top" "stacked_mim_caps_array_0/bottom" 1.35964
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_16/bottom" 0.622582
+cap "stacked_mim_caps_array_2/stacked_mim_caps_16/bottom" "stacked_mim_caps_array_0/bottom" 30.9387
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_11/bottom" 0.594757
+cap "stacked_mim_caps_array_2/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_0/bottom" 24.9768
+cap "stacked_mim_caps_array_2/stacked_mim_caps_11/top" "stacked_mim_caps_array_0/bottom" 354.109
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_16/bottom" 0.159993
+cap "stacked_mim_caps_array_0/stacked_mim_caps_16/bottom" "stacked_mim_caps_array_1/bottom" 53.0329
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_11/top" 539.115
+cap "stacked_mim_caps_array_0/stacked_mim_caps_16/bottom" "stacked_mim_caps_array_1/bottom" 51.9038
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_16/bottom" 104.937
+cap "stacked_mim_caps_array_2/stacked_mim_caps_11/top" "stacked_mim_caps_array_0/bottom" 539.115
+cap "stacked_mim_caps_array_2/stacked_mim_caps_16/bottom" "stacked_mim_caps_array_0/bottom" 0.159993
+cap "stacked_mim_caps_array_0/stacked_mim_caps_16/bottom" "stacked_mim_caps_array_1/stacked_mim_caps_60/bottom" 51.9291
+cap "stacked_mim_caps_array_0/stacked_mim_caps_16/top" "stacked_mim_caps_array_1/stacked_mim_caps_60/bottom" 550.183
+cap "stacked_mim_caps_array_0/stacked_mim_caps_16/bottom" "stacked_mim_caps_array_1/stacked_mim_caps_60/bottom" 51.9291
+cap "stacked_mim_caps_array_0/stacked_mim_caps_60/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_16/top" 550.183
+cap "stacked_mim_caps_array_0/stacked_mim_caps_60/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_16/bottom" 103.858
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_16/top" 549.805
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_16/bottom" 51.9038
+cap "stacked_mim_caps_array_0/stacked_mim_caps_16/bottom" "stacked_mim_caps_array_1/bottom" 51.9038
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_16/bottom" 103.808
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_16/top" 549.805
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_16/bottom" 0.692144
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_16/bottom" 56.1704
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_16/top" 502.941
+cap "stacked_mim_caps_array_0/stacked_mim_caps_16/bottom" "stacked_mim_caps_array_1/bottom" 51.5941
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_16/bottom" 1.90318
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_16/top" 0.840505
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_16/bottom" 0.692144
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_16/bottom" 105.861
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_16/top" 502.101
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_16/top" 380.256
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_21/bottom" 29.9175
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_16/bottom" 0.0730403
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_16/bottom" 1.69094
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_21/bottom" 0.782575
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_21/bottom" 24.3948
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_16/bottom" 1.36583
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_16/top" 0.519136
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_16/bottom" 1.17549
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_16/bottom" 1.88128
+cap "stacked_mim_caps_array_2/stacked_mim_caps_21/bottom" "stacked_mim_caps_array_0/bottom" 0.782575
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_16/top" 379.737
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_21/bottom" 54.3122
+cap "stacked_mim_caps_array_2/stacked_mim_caps_16/bottom" "stacked_mim_caps_array_0/bottom" 0.0730403
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_21/bottom" 51.9038
+cap "stacked_mim_caps_array_0/stacked_mim_caps_16/top" "stacked_mim_caps_array_1/bottom" 549.805
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_21/bottom" 51.9038
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_16/top" 549.805
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_21/bottom" 103.808
+cap "stacked_mim_caps_array_1/stacked_mim_caps_59/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_21/bottom" 51.9291
+cap "stacked_mim_caps_array_1/stacked_mim_caps_59/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_21/top" 550.183
+cap "stacked_mim_caps_array_1/stacked_mim_caps_59/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_21/bottom" 51.9291
+cap "stacked_mim_caps_array_0/stacked_mim_caps_59/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_21/bottom" 103.858
+cap "stacked_mim_caps_array_0/stacked_mim_caps_59/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_21/top" 550.183
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_21/top" 549.805
+cap "stacked_mim_caps_array_0/stacked_mim_caps_21/bottom" "stacked_mim_caps_array_1/bottom" 51.9038
+cap "stacked_mim_caps_array_0/stacked_mim_caps_21/bottom" "stacked_mim_caps_array_1/bottom" 51.9038
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_21/bottom" 103.808
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_21/top" 549.805
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_21/bottom" 0.765184
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_21/bottom" 46.7391
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_21/top" 456.557
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_21/bottom" 41.8377
+cap "stacked_mim_caps_array_0/stacked_mim_caps_21/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_21/top" 2.27374e-13
+cap "stacked_mim_caps_array_2/stacked_mim_caps_21/top" "stacked_mim_caps_array_0/bottom" 1.35964
+cap "stacked_mim_caps_array_2/stacked_mim_caps_21/bottom" "stacked_mim_caps_array_0/bottom" 3.07867
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_21/top" 455.197
+cap "stacked_mim_caps_array_2/stacked_mim_caps_21/bottom" "stacked_mim_caps_array_0/bottom" 0.765184
+cap "stacked_mim_caps_array_2/stacked_mim_caps_21/bottom" "stacked_mim_caps_array_0/bottom" 85.4982
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_26/bottom" 0.782575
+cap "stacked_mim_caps_array_0/stacked_mim_caps_26/bottom" "stacked_mim_caps_array_1/bottom" 41.0397
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_21/top" 426.641
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_26/bottom" 35.517
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_26/bottom" 76.5567
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_21/top" 426.641
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_26/bottom" 0.782575
+cap "stacked_mim_caps_array_1/stacked_mim_caps_58/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_26/top" 549.805
+cap "stacked_mim_caps_array_0/stacked_mim_caps_26/bottom" "stacked_mim_caps_array_1/stacked_mim_caps_58/bottom" 51.9038
+cap "stacked_mim_caps_array_0/stacked_mim_caps_26/bottom" "stacked_mim_caps_array_1/stacked_mim_caps_58/bottom" 51.9038
+cap "stacked_mim_caps_array_0/stacked_mim_caps_58/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_26/top" 549.805
+cap "stacked_mim_caps_array_2/stacked_mim_caps_26/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_58/bottom" 103.808
+cap "stacked_mim_caps_array_1/stacked_mim_caps_58/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_26/bottom" 51.9291
+cap "stacked_mim_caps_array_1/stacked_mim_caps_58/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_26/top" 550.183
+cap "stacked_mim_caps_array_0/stacked_mim_caps_26/bottom" "stacked_mim_caps_array_1/stacked_mim_caps_58/bottom" 51.9291
+cap "stacked_mim_caps_array_0/stacked_mim_caps_58/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_26/top" 550.183
+cap "stacked_mim_caps_array_0/stacked_mim_caps_58/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_26/bottom" 103.858
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_26/top" 549.805
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_26/bottom" 51.9038
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_26/bottom" 51.9038
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_26/bottom" 103.808
+cap "stacked_mim_caps_array_2/stacked_mim_caps_26/top" "stacked_mim_caps_array_0/bottom" 549.805
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_26/bottom" 35.6169
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_26/bottom" 0.765184
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_26/top" 404.32
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_26/bottom" 30.7155
+cap "stacked_mim_caps_array_2/stacked_mim_caps_26/top" "stacked_mim_caps_array_0/bottom" 1.35964
+cap "stacked_mim_caps_array_2/stacked_mim_caps_26/bottom" "stacked_mim_caps_array_0/bottom" 3.07867
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_26/bottom" 0.765184
+cap "stacked_mim_caps_array_2/stacked_mim_caps_26/top" "stacked_mim_caps_array_0/bottom" 402.961
+cap "stacked_mim_caps_array_2/stacked_mim_caps_26/bottom" "stacked_mim_caps_array_0/bottom" 63.2537
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_31/bottom" 52.1619
+cap "stacked_mim_caps_array_0/stacked_mim_caps_26/top" "stacked_mim_caps_array_1/bottom" 478.877
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_31/bottom" 0.782575
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_31/bottom" 46.6393
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_31/bottom" 98.8012
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_31/bottom" 0.782575
+cap "stacked_mim_caps_array_2/stacked_mim_caps_26/top" "stacked_mim_caps_array_0/bottom" 478.877
+cap "stacked_mim_caps_array_1/stacked_mim_caps_57/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_31/bottom" 51.9038
+cap "stacked_mim_caps_array_1/stacked_mim_caps_57/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_31/top" 549.805
+cap "stacked_mim_caps_array_0/stacked_mim_caps_31/bottom" "stacked_mim_caps_array_1/stacked_mim_caps_57/bottom" 51.9038
+cap "stacked_mim_caps_array_0/stacked_mim_caps_57/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_31/bottom" 103.808
+cap "stacked_mim_caps_array_0/stacked_mim_caps_57/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_31/top" 549.805
+cap "stacked_mim_caps_array_0/stacked_mim_caps_31/bottom" "stacked_mim_caps_array_1/stacked_mim_caps_57/bottom" 51.9291
+cap "stacked_mim_caps_array_1/stacked_mim_caps_57/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_31/top" 550.183
+cap "stacked_mim_caps_array_1/stacked_mim_caps_57/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_31/bottom" 51.9291
+cap "stacked_mim_caps_array_0/stacked_mim_caps_57/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_31/bottom" 103.858
+cap "stacked_mim_caps_array_0/stacked_mim_caps_57/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_31/top" 550.183
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_31/top" 549.805
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_31/bottom" 51.9038
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_31/bottom" 51.9038
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_31/top" 549.805
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_31/bottom" 103.808
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_36/bottom" 7.79678
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_31/bottom" 24.4946
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_31/top" 367.32
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_36/bottom" 0.274771
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_31/bottom" 0.765184
+cap "stacked_mim_caps_array_0/stacked_mim_caps_36/bottom" "stacked_mim_caps_array_1/bottom" 5.85772
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_31/bottom" 19.5932
+cap "stacked_mim_caps_array_2/stacked_mim_caps_31/top" "stacked_mim_caps_array_0/bottom" 1.35964
+cap "stacked_mim_caps_array_2/stacked_mim_caps_31/bottom" "stacked_mim_caps_array_0/bottom" 3.07867
+cap "stacked_mim_caps_array_2/stacked_mim_caps_36/bottom" "stacked_mim_caps_array_0/bottom" 0.274771
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_31/top" 365.96
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_36/bottom" 13.6545
+cap "stacked_mim_caps_array_2/stacked_mim_caps_31/bottom" "stacked_mim_caps_array_0/bottom" 0.765184
+cap "stacked_mim_caps_array_2/stacked_mim_caps_31/bottom" "stacked_mim_caps_array_0/bottom" 41.0092
+cap "stacked_mim_caps_array_0/stacked_mim_caps_31/top" "stacked_mim_caps_array_1/bottom" 515.877
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_36/bottom" 55.4874
+cap "stacked_mim_caps_array_0/stacked_mim_caps_36/bottom" "stacked_mim_caps_array_1/bottom" 0.507804
+cap "stacked_mim_caps_array_0/stacked_mim_caps_36/bottom" "stacked_mim_caps_array_1/bottom" 51.9038
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_36/bottom" 107.391
+cap "stacked_mim_caps_array_2/stacked_mim_caps_31/top" "stacked_mim_caps_array_0/bottom" 515.877
+cap "stacked_mim_caps_array_2/stacked_mim_caps_36/bottom" "stacked_mim_caps_array_0/bottom" 0.507804
+cap "stacked_mim_caps_array_1/stacked_mim_caps_56/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_36/bottom" 51.9178
+cap "stacked_mim_caps_array_1/stacked_mim_caps_56/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_36/top" 550.014
+cap "stacked_mim_caps_array_0/stacked_mim_caps_36/bottom" "stacked_mim_caps_array_1/stacked_mim_caps_56/bottom" 51.9178
+cap "stacked_mim_caps_array_2/stacked_mim_caps_36/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_56/bottom" 103.836
+cap "stacked_mim_caps_array_2/stacked_mim_caps_36/top" "stacked_mim_caps_array_0/stacked_mim_caps_56/bottom" 550.014
+cap "stacked_mim_caps_array_0/stacked_mim_caps_36/top" "stacked_mim_caps_array_1/stacked_mim_caps_56/bottom" 549.974
+cap "stacked_mim_caps_array_0/stacked_mim_caps_36/bottom" "stacked_mim_caps_array_1/stacked_mim_caps_56/bottom" 51.9151
+cap "stacked_mim_caps_array_1/stacked_mim_caps_56/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_36/bottom" 51.9151
+cap "stacked_mim_caps_array_2/stacked_mim_caps_36/top" "stacked_mim_caps_array_0/stacked_mim_caps_56/bottom" 549.974
+cap "stacked_mim_caps_array_2/stacked_mim_caps_36/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_56/bottom" 103.83
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_36/bottom" 0.344333
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_36/bottom" 54.3338
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_36/top" 526.799
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_36/bottom" 51.9038
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_36/top" 526.799
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_36/bottom" 106.238
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_36/bottom" 0.344333
+cap "stacked_mim_caps_array_1/stacked_mim_caps_39/bottom" "stacked_mim_caps_array_1/stacked_mim_caps_39/top" 1.71423
+cap "stacked_mim_caps_array_1/stacked_mim_caps_39/top" "stacked_mim_caps_array_1/stacked_mim_caps_39/bottom" 0.646465
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_36/bottom" 0.420851
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_36/bottom" 10.9424
+cap "stacked_mim_caps_array_0/stacked_mim_caps_36/top" "stacked_mim_caps_array_1/bottom" 105.622
+cap "stacked_mim_caps_array_1/bottom" "stacked_mim_caps_array_0/stacked_mim_caps_36/bottom" 8.47096
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_36/top" 1.35964
+cap "stacked_mim_caps_array_2/stacked_mim_caps_36/bottom" "stacked_mim_caps_array_0/bottom" 3.07867
+cap "stacked_mim_caps_array_2/stacked_mim_caps_36/bottom" "stacked_mim_caps_array_0/bottom" 0.420851
+cap "stacked_mim_caps_array_0/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_36/bottom" 16.3347
+cap "stacked_mim_caps_array_2/stacked_mim_caps_36/top" "stacked_mim_caps_array_0/bottom" 104.262
+cap "m1_n23286_429#" "stacked_mim_caps_array_1/top" 28.8148
+cap "m1_n23286_429#" "stacked_mim_caps_array_1/top" 50.1528
+cap "stacked_mim_caps_array_1/top" "m1_n23286_429#" 50.1528
+cap "m1_n23286_429#" "stacked_mim_caps_array_1/top" 53.6028
+cap "m1_n23286_429#" "stacked_mim_caps_array_1/top" 50.1528
+cap "m1_n23286_429#" "stacked_mim_caps_array_1/top" 50.1528
+cap "stacked_mim_caps_array_1/top" "m1_n23286_429#" 50.1528
+cap "m1_n23286_429#" "stacked_mim_caps_array_1/top" 50.1528
+cap "m1_n23286_429#" "stacked_mim_caps_array_1/top" 44.0737
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n8298_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" 7.9949
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n8298_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n2646_n7820#" 24.9927
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n8298_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" 17.2994
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n8298_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n2646_n7820#" 119.419
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n2646_n7820#" "m4_105296_n8310#" 138.321
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" "m4_105296_n8310#" 16.0143
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n2646_n7820#" 119.419
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_2926_n7860#" 7.84661
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_2966_n7820#" 23.9691
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n2646_n7820#" 36.5935
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_2926_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" 17.2994
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_2966_n7820#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" 119.419
+cap "m4_105296_n8310#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_2926_n7860#" 16.0143
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_2966_n7820#" "m4_105296_n8310#" 138.321
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_2966_n7820#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_2926_n7860#" 119.419
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_2966_n7820#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_2926_n7860#" 37.6171
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n8298_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n2646_n7820#" 24.9927
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n8298_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" 3.47459
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n8298_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" 13.0764
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n8298_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n2646_n7820#" 119.419
+cap "m4_105296_n8310#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" 13.0764
+cap "m4_105296_n8310#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n2646_n7820#" 110.548
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n2646_n7820#" 119.419
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_2966_n7820#" 23.9691
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_2926_n7860#" 3.36251
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n2646_n7820#" 36.5935
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_2966_n7820#" 119.419
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_2926_n7860#" 13.0764
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_2926_n7860#" "m4_105296_n8310#" 13.0764
+cap "m4_105296_n8310#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_2966_n7820#" 110.548
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_2966_n7820#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_2926_n7860#" 119.419
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_2926_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_2966_n7820#" 37.6171
+cap "first_last_0/OUT" "first_last_0/XM4/a_n819_n1000#" 2.35369
+cap "first_last_0/li_3826_n604#" "first_last_0/OUT" 111.391
+cap "first_last_0/OUT" "first_last_1/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" 2.40469
+cap "first_last_0/li_3826_n604#" "first_last_1/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" 0.00137577
+cap "first_last_0/OUT" "first_last_0/XM4/a_n503_n1000#" 4.49275
+cap "first_last_0/li_3826_n604#" "first_last_0/XM4/a_n503_n1000#" 0.0745911
+cap "first_last_0/OUT" "first_last_1/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 21.5485
+cap "first_last_0/li_3826_n604#" "first_last_1/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 2.81073
+cap "first_last_0/li_3826_n604#" "first_last_1/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 131.488
+cap "first_last_0/li_3826_n604#" "first_last_0/OUT" -77.1189
+cap "first_last_1/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "first_last_0/OUT" 2.02629
+cap "first_last_1/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "m1_n31086_425#" 138.213
+cap "m1_n31086_425#" "first_last_1/IN" -94.145
+cap "m1_n31086_425#" "first_last_1/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_345_n1088#" 136.585
+cap "m1_n31086_425#" "w_n29918_988#" -44.7031
+cap "first_last_1/li_3826_n604#" "first_last_1/XM4/a_n819_n1000#" -4.54747e-13
+cap "first_last_1/OUT" "first_last_1/XM4/a_n819_n1000#" 62.4407
+cap "first_last_1/OUT" "first_last_1/li_3826_n604#" 67.8513
+cap "first_last_1/OUT" "first_last_1/li_3826_n604#" 95.5362
+cap "first_last_1/OUT" "first_last_1/XM4/a_n819_n1000#" 63.3472
+cap "first_last_2/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" "first_last_1/li_3826_n604#" 0.00137577
+cap "first_last_1/XM4/a_n819_n1000#" "first_last_1/li_3826_n604#" 0.0745911
+cap "first_last_1/OUT" "first_last_2/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 0.431527
+cap "first_last_1/li_3826_n604#" "first_last_2/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 2.81073
+cap "first_last_1/li_3826_n604#" "first_last_1/OUT" 39.5663
+cap "first_last_2/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "first_last_1/OUT" 19.7085
+cap "first_last_2/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" "first_last_1/OUT" 2.10037
+cap "first_last_2/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "first_last_1/li_3826_n604#" 49.7925
+cap "first_last_1/XM4/a_129_n1000#" "first_last_1/OUT" 5.04842
+cap "first_last_2/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "m1_n23286_429#" 143.569
+cap "first_last_2/IN" "m1_n23286_429#" -92.38
+cap "w_n22118_988#" "m1_n23286_429#" -96.8942
+cap "first_last_2/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n445_n1088#" "m1_n23286_429#" 137.808
+cap "m1_n23286_429#" "first_last_2/OUT" 11.1298
+cap "m1_n23286_429#" "w_n22118_988#" -3.59893
+cap "m1_n23286_429#" "first_last_2/XM4/a_n819_n1000#" 112.828
+cap "m1_n23286_429#" "first_last_2/XM4/w_n1177_n1297#" 26.4479
+cap "first_last_2/XM4/a_n819_n1000#" "first_last_2/li_3826_n604#" -1.36424e-12
+cap "first_last_2/XM4/a_n819_n1000#" "first_last_2/OUT" 77.4541
+cap "first_last_2/OUT" "first_last_2/li_3826_n604#" 66.3656
+cap "first_last_2/OUT" "first_last_2/li_3826_n604#" 111.724
+cap "first_last_2/OUT" "first_last_3/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" 2.28662
+cap "first_last_2/OUT" "first_last_2/XM4/a_n819_n1000#" 20.0973
+cap "first_last_3/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "first_last_2/OUT" 20.3265
+cap "first_last_3/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" "first_last_2/li_3826_n604#" 0.00137577
+cap "first_last_2/XM4/a_n819_n1000#" "first_last_2/li_3826_n604#" 0.0745911
+cap "first_last_3/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "first_last_2/li_3826_n604#" 2.81073
+cap "first_last_3/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "first_last_2/OUT" 1.9428
+cap "first_last_2/li_3826_n604#" "first_last_2/OUT" -45.4829
+cap "first_last_2/li_3826_n604#" "first_last_3/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 108.748
+cap "first_last_3/IN" "m1_n15486_415#" -91.3984
+cap "m1_n15486_415#" "first_last_3/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 136.026
+cap "first_last_3/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_29_n1088#" "m1_n15486_415#" 133.623
+cap "w_n14318_988#" "m1_n15486_415#" -57.0622
+cap "m1_n15486_415#" "first_last_3/XM4/a_n819_n1000#" 64.5284
+cap "m1_n15486_415#" "first_last_3/li_3826_n604#" 54.792
+cap "m1_n15486_415#" "first_last_3/OUT" 43.3162
+cap "first_last_3/XM4/a_n819_n1000#" "first_last_3/li_3826_n604#" 0.0745911
+cap "first_last_3/OUT" "first_last_3/li_3826_n604#" 90.7045
+cap "first_last_3/XM4/a_n819_n1000#" "first_last_3/OUT" 60.5847
+cap "first_last_4/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "first_last_3/OUT" 0.431527
+cap "first_last_3/XM4/a_n187_n1000#" "first_last_3/OUT" 4.97894
+cap "first_last_3/OUT" "first_last_4/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 20.0975
+cap "first_last_3/li_3826_n604#" "first_last_4/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 30.9485
+cap "first_last_3/li_3826_n604#" "first_last_3/OUT" 67.3097
+cap "first_last_3/OUT" "first_last_4/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" 2.13401
+cap "first_last_3/li_3826_n604#" "first_last_4/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" 0.00137577
+cap "first_last_4/IN" "m1_n7686_411#" -88.8329
+cap "first_last_4/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "m1_n7686_411#" 138.836
+cap "m1_n7686_411#" "first_last_4/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 132.473
+cap "m1_n7686_411#" "w_n6518_988#" -92.3482
+cap "first_last_4/XM4/w_n1177_n1297#" "m1_n7686_411#" 17.0478
+cap "w_n6518_988#" "m1_n7686_411#" -16.7203
+cap "first_last_4/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#" "m1_n7686_411#" 118.698
+cap "m1_n7686_411#" "first_last_4/m1_1894_1202#" 65.7206
+cap "m1_n7686_411#" "first_last_4/OUT" 74.6235
+cap "m1_n7686_411#" "first_last_4/XM4/a_n819_n1000#" 57.7561
+cap "first_last_4/XM4/a_n819_n1000#" "first_last_4/m1_1894_1202#" 0.0133461
+cap "first_last_4/OUT" "m1_n7686_411#" 31.7197
+cap "cc_output_0/XM31/a_n1056_2354#" "m1_n7686_411#" 0.361771
+cap "cc_output_0/XM31/w_n1414_n4651#" "m1_n7686_411#" 62.8706
+cap "first_last_4/XM4/a_n819_n1000#" "m1_n7686_411#" 34.0291
+cap "cc_output_0/XM31/a_n1156_2257#" "m1_n7686_411#" 13.699
+cap "first_last_4/m1_1894_1202#" "cc_output_0/XM31/w_n1414_n4651#" 17.3139
+cap "first_last_4/OUT" "cc_output_0/XM31/a_n1056_2354#" 0.0029684
+cap "first_last_4/m1_1894_1202#" "first_last_4/XM4/a_n819_n1000#" 1.05485
+cap "cc_output_0/XM31/w_n1414_n4651#" "first_last_4/OUT" 0.453842
+cap "cc_output_0/XM31/a_n1156_2257#" "first_last_4/m1_1894_1202#" 18.4349
+cap "cc_output_0/XM31/a_n740_2354#" "m1_n7686_411#" 0.361771
+cap "first_last_4/m1_1894_1202#" "m1_n7686_411#" 64.3285
+cap "cc_output_0/XM31/a_n1156_2257#" "first_last_4/OUT" 1.07015
+cap "cc_output_0/XM31/w_n1414_n4651#" "m1_n7686_411#" 31.1363
+cap "cc_output_0/XM31/a_n1156_2257#" "first_last_4/m1_1894_1202#" 24.1619
+cap "cc_output_0/XM31/a_n1156_2257#" "first_last_4/OUT" 1.37796
+cap "cc_output_0/XM31/a_n1156_2257#" "m1_n7686_411#" 12.4044
+cap "first_last_4/m1_1894_1202#" "cc_output_0/XM31/w_n1414_n4651#" 12.003
+cap "cc_output_0/XM31/a_n1156_2257#" "cc_output_0/XM31/w_n1414_n4651#" -2.27374e-13
+cap "first_last_4/XM4/a_445_n1000#" "cc_output_0/XM31/a_n1156_2257#" 0.111395
+cap "first_last_0/OUT" "first_last_0/XM4/a_n503_n1000#" 5.24178
+cap "first_last_1/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" "first_last_0/OUT" 9.27042
+cap "first_last_0/li_3826_n604#" "first_last_0/OUT" 218.621
+cap "first_last_0/OUT" "first_last_1/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 45.1348
+cap "first_last_0/OUT" "first_last_1/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" 3.12925
+cap "first_last_0/li_3826_n604#" "first_last_1/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 0.0146285
+cap "first_last_0/OUT" "first_last_1/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 0.0715093
+cap "first_last_1/OUT" "first_last_1/li_3826_n604#" -1.13687e-13
+cap "first_last_1/li_3826_n604#" "first_last_1/OUT" 131.788
+cap "first_last_1/OUT" "first_last_2/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 0.0319574
+cap "first_last_1/OUT" "first_last_2/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" 11.106
+cap "first_last_1/OUT" "first_last_2/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 38.4133
+cap "first_last_1/OUT" "first_last_1/li_3826_n604#" 117.239
+cap "first_last_1/li_3826_n604#" "first_last_2/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 0.0146285
+cap "first_last_1/OUT" "first_last_1/XM4/a_129_n1000#" 6.03713
+cap "first_last_2/OUT" "first_last_2/li_3826_n604#" 4.54747e-13
+cap "first_last_3/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "first_last_2/OUT" 42.5621
+cap "first_last_2/XM4/a_n819_n1000#" "first_last_2/OUT" 5.53945
+cap "first_last_2/li_3826_n604#" "first_last_2/OUT" 213.686
+cap "first_last_3/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" "first_last_2/OUT" 8.86962
+cap "first_last_3/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "first_last_2/OUT" 0.0699118
+cap "first_last_2/li_3826_n604#" "first_last_2/OUT" 15.2564
+cap "first_last_3/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" "first_last_2/OUT" 3.0303
+cap "first_last_3/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "first_last_2/li_3826_n604#" 0.0146285
+cap "first_last_4/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "first_last_3/OUT" 0.0319574
+cap "first_last_3/li_3826_n604#" "first_last_3/OUT" 56.418
+cap "first_last_4/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "first_last_3/OUT" 39.1812
+cap "first_last_3/OUT" "first_last_3/XM4/a_n187_n1000#" 5.93717
+cap "first_last_3/li_3826_n604#" "first_last_4/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 0.0146285
+cap "first_last_3/li_3826_n604#" "first_last_3/OUT" 188.222
+cap "first_last_3/OUT" "first_last_4/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" 11.2499
+cap "cc_output_0/CCcon" "cc_output_0/XM31/w_n1414_n4651#" 33.4385
+cap "cc_output_0/XM31/a_524_2354#" "m1_n7686_411#" 0.361771
+cap "cc_output_0/CCcon" "m1_n7686_411#" 25.7145
+cap "cc_output_0/XM31/a_n424_2354#" "m1_n7686_411#" 0.361771
+cap "cc_output_0/CCcon" "first_last_4/XM4/a_n819_n1000#" 0.0290983
+cap "cc_output_0/XM31/w_n1414_n4651#" "first_last_4/OUT" 0.0329169
+cap "first_last_4/OUT" "m1_n7686_411#" 38.6676
+cap "cc_output_0/XM31/a_208_2354#" "m1_n7686_411#" 0.361771
+cap "cc_output_0/CCcon" "cc_output_0/XM31/a_n1156_2257#" 42.3659
+cap "cc_output_0/XM31/w_n1414_n4651#" "m1_n7686_411#" 87.5013
+cap "cc_output_0/XM31/a_840_2354#" "m1_n7686_411#" 0.361771
+cap "cc_output_0/XM31/a_n1156_2257#" "first_last_4/OUT" 0.0919247
+cap "first_last_4/XM4/a_n819_n1000#" "m1_n7686_411#" 5.40639
+cap "cc_output_0/CCcon" "first_last_4/OUT" 5.948
+cap "cc_output_0/XM31/a_n108_2354#" "m1_n7686_411#" 0.361771
+cap "cc_output_0/XM31/a_n1156_2257#" "m1_n7686_411#" 25.3645
+cap "cc_output_0/XM31/a_n1156_2257#" "first_last_4/OUT" 0.0868307
+cap "cc_output_0/XM31/a_n1156_2257#" "m1_n7686_411#" 23.1424
+cap "cc_output_0/CCcon" "cc_output_0/XM31/w_n1414_n4651#" 16.1101
+cap "cc_output_0/XM31/a_n1156_2257#" "first_last_4/XM4/a_445_n1000#" 0.161349
+cap "cc_output_0/CCcon" "cc_output_0/XM31/a_n1156_2257#" 52.2655
+cap "cc_output_0/XM31/w_n1414_n4651#" "m1_n7686_411#" 48.7753
+cap "first_last_1/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "first_last_0/OUT" 5.15905
+cap "first_last_0/XM4/w_n1177_n1297#" "first_last_0/OUT" 125.377
+cap "first_last_0/OUT" "first_last_1/sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_n266_n500#" 0.354376
+cap "first_last_1/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "first_last_0/OUT" 3.9615
+cap "first_last_0/XM4/w_n1177_n1297#" "first_last_1/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 0.199922
+cap "first_last_0/OUT" "first_last_1/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" 4.54747e-13
+cap "first_last_1/OUT" "first_last_2/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 0.436751
+cap "first_last_1/XM4/w_n1177_n1297#" "first_last_1/OUT" 115.545
+cap "first_last_2/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "first_last_1/OUT" 7.86385
+cap "first_last_1/XM4/w_n1177_n1297#" "first_last_2/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 0.199922
+cap "first_last_1/XM4/w_n1177_n1297#" "first_last_1/OUT" 10.6193
+cap "first_last_2/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" "first_last_1/OUT" 3.4471
+cap "first_last_2/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" "first_last_2/IN" 0.00354778
+cap "first_last_2/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "first_last_2/IN" 0.00185177
+cap "first_last_2/OUT" "first_last_2/XM4/w_n1177_n1297#" 122.806
+cap "first_last_2/OUT" "first_last_3/sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_n266_n500#" 0.00440975
+cap "first_last_2/OUT" "first_last_3/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 4.92598
+cap "first_last_3/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "first_last_2/OUT" 3.87145
+cap "first_last_2/XM4/w_n1177_n1297#" "first_last_2/OUT" 2.41924
+cap "first_last_2/XM4/w_n1177_n1297#" "first_last_3/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 0.199922
+cap "first_last_3/OUT" "first_last_4/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" 0.436751
+cap "first_last_3/OUT" "first_last_3/XM4/w_n1177_n1297#" 115.212
+cap "first_last_4/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "first_last_3/XM4/w_n1177_n1297#" 0.199922
+cap "first_last_3/XM4/w_n1177_n1297#" "first_last_3/OUT" 9.92888
+cap "first_last_4/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" "first_last_3/OUT" 3.52194
+cap "first_last_4/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "first_last_3/OUT" 7.94954
+cap "first_last_4/IN" "first_last_4/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" 4.54747e-13
+cap "cc_output_0/CCOUT" "cc_output_0/XM31/w_n1414_n4651#" 17.1903
+cap "cc_output_0/CCOUT" "cc_output_0/XM31/a_1156_2354#" 3.28429
+cap "cc_output_0/CCOUT" "cc_output_0/XM31/a_n682_2257#" 61.7698
+cap "cc_output_0/CCcon" "cc_output_0/XM31/w_n1414_n4651#" 8.14887
+cap "cc_output_0/CCOUT" "cc_output_0/XM31/a_n582_2354#" 4.09005
+cap "cc_output_0/CCOUT" "cc_output_0/CCcon" 22.0075
+cap "cc_output_0/CCcon" "cc_output_0/XM31/a_n682_2257#" 16.9059
+cap "cc_output_0/XM31/w_n1414_n4651#" "cc_output_0/CCOUT" 1.91922
+cap "cc_output_0/CCOUT" "cc_output_0/XM31/a_n582_2354#" 3.71956
+cap "cc_output_0/CCcon" "cc_output_0/XM31/w_n1414_n4651#" 3.13639
+cap "cc_output_0/CCcon" "cc_output_0/XM31/a_n582_2354#" 1.11022e-16
+cap "cc_output_0/CCcon" "cc_output_0/CCOUT" -64.7074
+cap "cc_output_0/XM31/a_n682_2257#" "cc_output_0/CCOUT" 59.2721
+cap "cc_output_0/CCcon" "cc_output_0/XM31/a_n682_2257#" 35.6219
+cap "cc_output_0/XM31/a_366_n2118#" "cc_output_0/CCcon" 1.38778e-17
+cap "cc_output_0/CCcon" "cc_output_0/XM31/a_266_2257#" 2.22045e-16
+cap "cc_output_0/CCcon" "cc_output_0/XM32/w_n1414_n1297#" 7.23828
+cap "cc_output_0/XM31/w_n1414_n4651#" "cc_output_0/CCcon" 0.252973
+cap "cc_output_0/CCcon" "cc_output_0/XM31/a_208_118#" 0.560657
+cap "cc_output_0/CCcon" "cc_output_0/XM32/a_998_n1000#" 2.8246
+cap "cc_output_0/CCcon" "cc_output_0/XM31/a_366_n2118#" 0.0470824
+cap "cc_output_0/CCcon" "cc_output_0/XM31/a_266_21#" 0.328403
+cap "cc_output_0/CCcon" "cc_output_0/XM31/a_108_n2215#" 0.0018944
+cap "cc_output_0/CCcon" "cc_output_0/OUT" 2.19817
+cap "first_last_1/OUT" "first_last_2/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" 4.31625
+cap "first_last_3/OUT" "first_last_4/sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" 4.36118
+cap "cc_output_0/CCOUT" "cc_output_0/CCcon" 0.43449
+cap "cc_output_0/CCOUT" "cc_output_0/XM31/a_740_2257#" 39.1353
+cap "cc_output_0/CCOUT" "cc_output_0/XM30/a_603_n1000#" 6.57034
+cap "cc_output_0/CCOUT" "cc_output_0/XM31/a_740_2257#" 12.6789
+cap "cc_output_0/CCOUT" "cc_output_0/CCcon" 1.7736
+cap "cc_output_0/CCOUT" "cc_output_0/CCcon" 4.54747e-13
+cap "cc_output_0/XM32/a_998_n1000#" "cc_output_0/CCcon" 2.94783
+cap "cc_output_0/CCclk2" "cc_output_0/CCcon" 29.2272
+cap "cc_output_0/CCcon" "cc_output_0/XM32/a_740_n1097#" 0.721563
+cap "cc_output_0/CCcon" "cc_output_0/XM32/a_1056_n1097#" 1.6857
+cap "cc_output_0/CCcon" "cc_output_0/CCclk2" 459.014
+cap "cc_output_0/CCcon" "cc_output_0/XM32/a_424_n1097#" 0.449797
+cap "cc_output_0/XM32/a_998_n1000#" "cc_output_0/CCcon" 0.346915
+cap "cc_output_0/CCcon" "cc_output_0/XM32/a_582_n1097#" 0.578781
+cap "cc_output_0/CCcon" "cc_output_0/XM32/a_898_n1097#" 0.921735
+cap "cc_output_0/XM32/a_998_n1000#" "cc_output_0/CCclk2" 41.8989
+cap "cc_output_0/XM32/a_n1214_n1000#" "cc_output_0/CCclk2" 5.5618
+cap "m1_10040_6671#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n8258_n7820#" 23.9515
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n8298_n7860#" "m1_10040_6671#" 3.20846
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n8258_n7820#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n8298_n7860#" 9.42155
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n8298_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n8258_n7820#" 18.5883
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n8298_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n8258_n7820#" 9.42155
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n2646_n7820#" "m1_10040_6671#" 23.0092
+cap "m1_10040_6671#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n8258_n7820#" 32.7469
+cap "m1_10040_6671#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n8298_n7860#" 17.0092
+cap "m1_10040_6671#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" 3.12771
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n2646_n7820#" 9.42155
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n2646_n7820#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" 18.5843
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n2646_n7820#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" 9.42155
+cap "m1_10040_6671#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" 17.09
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_2966_n7820#" "m1_10040_6671#" 22.0668
+cap "m1_10040_6671#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n2646_n7820#" 33.6892
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_2926_n7860#" "m1_10040_6671#" 3.04695
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_2926_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_2966_n7820#" 9.42155
+cap "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_2926_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_2966_n7820#" 14.7618
+cap "m1_n15486_415#" "stacked_mim_caps_array_3/top" 8.75103
+cap "m1_n15486_415#" "stacked_mim_caps_array_3/top" 10.5163
+cap "stacked_mim_caps_array_3/top" "m1_n15486_415#" 10.393
+cap "m1_n15486_415#" "stacked_mim_caps_array_4/stacked_mim_caps_36/top" 3.88888
+cap "m1_n15486_415#" "stacked_mim_caps_array_4/stacked_mim_caps_36/top" 10.6199
+cap "stacked_mim_caps_array_3/top" "stacked_mim_caps_array_3/stacked_mim_caps_35/bottom" 1.75533
+cap "stacked_mim_caps_array_3/top" "stacked_mim_caps_array_3/stacked_mim_caps_35/bottom" 1.96873
+cap "m1_n15486_415#" "stacked_mim_caps_array_3/top" 29.1857
+cap "m1_n15486_415#" "stacked_mim_caps_array_3/top" 28.5166
+cap "stacked_mim_caps_array_3/top" "m1_n15486_415#" 23.0984
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_36/top" 51.7382
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_36/bottom" 0.0782575
+cap "m1_n15486_415#" "stacked_mim_caps_array_4/stacked_mim_caps_36/top" 5.98848
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_36/bottom" 1.81172
+cap "m1_n15486_415#" "stacked_mim_caps_array_4/stacked_mim_caps_36/top" 28.27
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_36/bottom" 1.46339
+cap "stacked_mim_caps_array_4/stacked_mim_caps_36/bottom" "stacked_mim_caps_array_4/top" 0.421583
+cap "stacked_mim_caps_array_4/stacked_mim_caps_36/bottom" "stacked_mim_caps_array_4/top" 1.11145
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_36/top" 0.556217
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_36/bottom" 1.25946
+cap "stacked_mim_caps_array_5/stacked_mim_caps_36/top" "stacked_mim_caps_array_4/bottom" 51.182
+cap "stacked_mim_caps_array_5/stacked_mim_caps_36/bottom" "stacked_mim_caps_array_4/bottom" 2.01566
+cap "stacked_mim_caps_array_5/stacked_mim_caps_36/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_36/top" 0.440236
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_36/bottom" 0.0782575
+cap "stacked_mim_caps_array_3/stacked_mim_caps_35/top" "stacked_mim_caps_array_3/top" 0.141329
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_36/top" 503.317
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_36/bottom" 0.686927
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_36/bottom" 56.1609
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_36/bottom" 51.6078
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_36/top" 0.803424
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_36/bottom" 1.81921
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_36/bottom" 105.949
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_36/top" 502.514
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_36/bottom" 0.686927
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_36/top" 549.805
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_36/bottom" 51.9038
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_36/bottom" 51.9038
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_36/top" 549.805
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_36/bottom" 103.808
+cap "stacked_mim_caps_array_3/stacked_mim_caps_56/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_36/top" 550.183
+cap "stacked_mim_caps_array_3/stacked_mim_caps_56/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_36/bottom" 51.9291
+cap "stacked_mim_caps_array_3/stacked_mim_caps_56/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_36/bottom" 51.9291
+cap "stacked_mim_caps_array_4/stacked_mim_caps_56/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_36/bottom" 103.858
+cap "stacked_mim_caps_array_4/stacked_mim_caps_56/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_36/top" 550.183
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_36/bottom" 53.0697
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_31/top" 538.767
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_36/bottom" 0.16521
+cap "stacked_mim_caps_array_4/stacked_mim_caps_36/bottom" "stacked_mim_caps_array_3/bottom" 51.9038
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_36/bottom" 0.16521
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_36/bottom" 104.974
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_31/top" 538.767
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_31/top" 355.468
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_31/bottom" 0.599974
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_36/bottom" 17.5181
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_31/bottom" 16.0251
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_36/bottom" 0.617364
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_36/bottom" 13.1613
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_31/bottom" 12.2896
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_31/bottom" 3.07867
+cap "stacked_mim_caps_array_5/stacked_mim_caps_31/top" "stacked_mim_caps_array_4/bottom" 1.35964
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_31/top" 354.109
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_36/bottom" 30.6794
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_36/bottom" 0.617364
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_31/bottom" 25.2361
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_31/bottom" 0.599974
+cap "stacked_mim_caps_array_4/stacked_mim_caps_31/bottom" "stacked_mim_caps_array_3/bottom" 0.16521
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_31/bottom" 53.0697
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_31/top" 538.767
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_31/bottom" 51.9038
+cap "stacked_mim_caps_array_5/stacked_mim_caps_31/top" "stacked_mim_caps_array_4/bottom" 538.767
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_31/bottom" 104.974
+cap "stacked_mim_caps_array_5/stacked_mim_caps_31/bottom" "stacked_mim_caps_array_4/bottom" 0.16521
+cap "stacked_mim_caps_array_4/stacked_mim_caps_31/top" "stacked_mim_caps_array_3/stacked_mim_caps_57/bottom" 550.089
+cap "stacked_mim_caps_array_4/stacked_mim_caps_31/bottom" "stacked_mim_caps_array_3/stacked_mim_caps_57/bottom" 51.9228
+cap "stacked_mim_caps_array_4/stacked_mim_caps_31/bottom" "stacked_mim_caps_array_3/stacked_mim_caps_57/bottom" 51.9228
+cap "stacked_mim_caps_array_4/stacked_mim_caps_57/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_31/top" 550.089
+cap "stacked_mim_caps_array_5/stacked_mim_caps_31/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_57/bottom" 103.846
+cap "stacked_mim_caps_array_3/stacked_mim_caps_57/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_31/bottom" 51.9101
+cap "stacked_mim_caps_array_3/stacked_mim_caps_57/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_31/top" 549.9
+cap "stacked_mim_caps_array_4/stacked_mim_caps_31/bottom" "stacked_mim_caps_array_3/stacked_mim_caps_57/bottom" 51.9101
+cap "stacked_mim_caps_array_5/stacked_mim_caps_31/top" "stacked_mim_caps_array_4/stacked_mim_caps_57/bottom" 549.9
+cap "stacked_mim_caps_array_5/stacked_mim_caps_31/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_57/bottom" 103.82
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_31/bottom" 0.686927
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_31/bottom" 56.7515
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_26/top" 503.909
+cap "stacked_mim_caps_array_4/stacked_mim_caps_31/bottom" "stacked_mim_caps_array_3/bottom" 51.9038
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_31/bottom" 108.655
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_26/top" 503.909
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_31/bottom" 0.686927
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_26/bottom" 28.3133
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_31/bottom" 0.095648
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_31/bottom" 2.71407
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_26/top" 379.288
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_26/bottom" 0.765184
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_26/bottom" 23.4118
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_31/bottom" 2.03908
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_26/bottom" 3.07867
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_26/top" 1.35964
+cap "stacked_mim_caps_array_5/stacked_mim_caps_26/bottom" "stacked_mim_caps_array_4/bottom" 0.765184
+cap "stacked_mim_caps_array_5/stacked_mim_caps_31/bottom" "stacked_mim_caps_array_4/bottom" 4.75315
+cap "stacked_mim_caps_array_5/stacked_mim_caps_26/top" "stacked_mim_caps_array_4/bottom" 377.928
+cap "stacked_mim_caps_array_5/stacked_mim_caps_31/bottom" "stacked_mim_caps_array_4/bottom" 0.095648
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_26/bottom" 48.6464
+cap "stacked_mim_caps_array_4/stacked_mim_caps_26/top" "stacked_mim_caps_array_3/bottom" 549.805
+cap "stacked_mim_caps_array_4/stacked_mim_caps_26/bottom" "stacked_mim_caps_array_3/bottom" 51.9038
+cap "stacked_mim_caps_array_4/stacked_mim_caps_26/bottom" "stacked_mim_caps_array_3/bottom" 51.9038
+cap "stacked_mim_caps_array_5/stacked_mim_caps_26/bottom" "stacked_mim_caps_array_4/bottom" 103.808
+cap "stacked_mim_caps_array_5/stacked_mim_caps_26/top" "stacked_mim_caps_array_4/bottom" 549.805
+cap "stacked_mim_caps_array_4/stacked_mim_caps_26/top" "stacked_mim_caps_array_3/stacked_mim_caps_58/bottom" 550.183
+cap "stacked_mim_caps_array_4/stacked_mim_caps_26/bottom" "stacked_mim_caps_array_3/stacked_mim_caps_58/bottom" 51.9291
+cap "stacked_mim_caps_array_3/stacked_mim_caps_58/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_26/bottom" 51.9291
+cap "stacked_mim_caps_array_4/stacked_mim_caps_58/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_26/top" 550.183
+cap "stacked_mim_caps_array_5/stacked_mim_caps_26/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_58/bottom" 103.858
+cap "stacked_mim_caps_array_4/stacked_mim_caps_26/bottom" "stacked_mim_caps_array_3/stacked_mim_caps_58/bottom" 51.9038
+cap "stacked_mim_caps_array_3/stacked_mim_caps_58/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_26/top" 549.805
+cap "stacked_mim_caps_array_4/stacked_mim_caps_26/bottom" "stacked_mim_caps_array_3/stacked_mim_caps_58/bottom" 51.9038
+cap "stacked_mim_caps_array_4/stacked_mim_caps_58/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_26/top" 549.805
+cap "stacked_mim_caps_array_5/stacked_mim_caps_26/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_58/bottom" 103.808
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_26/bottom" 0.782575
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_26/bottom" 48.3433
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_21/top" 460.999
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_26/bottom" 42.8206
+cap "stacked_mim_caps_array_5/stacked_mim_caps_26/bottom" "stacked_mim_caps_array_4/bottom" 91.1639
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_26/bottom" 0.782575
+cap "stacked_mim_caps_array_5/stacked_mim_caps_21/top" "stacked_mim_caps_array_4/bottom" 460.999
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_21/bottom" 39.4355
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_21/top" 422.198
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_21/bottom" 0.765184
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_21/bottom" 34.5341
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_21/bottom" 3.07867
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_21/top" 1.35964
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_21/bottom" 70.8909
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_21/bottom" 0.765184
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_21/top" 420.838
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_21/top" 549.805
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_21/bottom" 51.9038
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_21/bottom" 51.9038
+cap "stacked_mim_caps_array_5/stacked_mim_caps_21/bottom" "stacked_mim_caps_array_4/bottom" 103.808
+cap "stacked_mim_caps_array_5/stacked_mim_caps_21/top" "stacked_mim_caps_array_4/bottom" 549.805
+cap "stacked_mim_caps_array_4/stacked_mim_caps_21/bottom" "stacked_mim_caps_array_3/stacked_mim_caps_59/bottom" 51.9291
+cap "stacked_mim_caps_array_3/stacked_mim_caps_59/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_21/top" 550.183
+cap "stacked_mim_caps_array_3/stacked_mim_caps_59/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_21/bottom" 51.9291
+cap "stacked_mim_caps_array_4/stacked_mim_caps_59/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_21/top" 550.183
+cap "stacked_mim_caps_array_4/stacked_mim_caps_59/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_21/bottom" 103.858
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_21/top" 549.805
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_21/bottom" 51.9038
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_21/bottom" 51.9038
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_21/top" 549.805
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_21/bottom" 103.808
+cap "stacked_mim_caps_array_4/stacked_mim_caps_21/bottom" "stacked_mim_caps_array_3/bottom" 37.2211
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_16/top" 409.314
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_21/bottom" 0.782575
+cap "stacked_mim_caps_array_4/stacked_mim_caps_21/bottom" "stacked_mim_caps_array_3/bottom" 31.6984
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_21/bottom" 68.9195
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_16/top" 409.314
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_21/bottom" 0.782575
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_16/bottom" 50.5578
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_16/top" 473.883
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_16/bottom" 0.765184
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_16/bottom" 45.6563
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_16/top" 1.35964
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_16/bottom" 3.07867
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_16/top" 472.523
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_16/bottom" 93.1354
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_16/bottom" 0.765184
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_16/top" 549.805
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_16/bottom" 51.9038
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_16/bottom" 51.9038
+cap "stacked_mim_caps_array_5/stacked_mim_caps_16/top" "stacked_mim_caps_array_4/bottom" 549.805
+cap "stacked_mim_caps_array_5/stacked_mim_caps_16/bottom" "stacked_mim_caps_array_4/bottom" 103.808
+cap "stacked_mim_caps_array_3/stacked_mim_caps_60/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_16/bottom" 51.9291
+cap "stacked_mim_caps_array_3/stacked_mim_caps_60/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_16/top" 550.183
+cap "stacked_mim_caps_array_3/stacked_mim_caps_60/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_16/bottom" 51.9291
+cap "stacked_mim_caps_array_4/stacked_mim_caps_60/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_16/bottom" 103.858
+cap "stacked_mim_caps_array_4/stacked_mim_caps_60/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_16/top" 550.183
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_16/bottom" 51.9038
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_11/top" 549.805
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_16/bottom" 51.9038
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_11/top" 549.805
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_16/bottom" 103.808
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_16/bottom" 26.0988
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_11/bottom" 6.15579
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_11/top" 367.669
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_11/bottom" 0.252163
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_16/bottom" 0.782575
+cap "stacked_mim_caps_array_4/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_3/bottom" 4.87477
+cap "stacked_mim_caps_array_4/stacked_mim_caps_16/bottom" "stacked_mim_caps_array_3/bottom" 20.5762
+cap "stacked_mim_caps_array_5/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_4/bottom" 3.07867
+cap "stacked_mim_caps_array_5/stacked_mim_caps_11/top" "stacked_mim_caps_array_4/bottom" 1.35964
+cap "stacked_mim_caps_array_5/stacked_mim_caps_11/top" "stacked_mim_caps_array_4/bottom" 366.309
+cap "stacked_mim_caps_array_5/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_4/bottom" 7.95189
+cap "stacked_mim_caps_array_5/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_4/bottom" 0.252163
+cap "stacked_mim_caps_array_5/stacked_mim_caps_16/bottom" "stacked_mim_caps_array_4/bottom" 46.675
+cap "stacked_mim_caps_array_5/stacked_mim_caps_16/bottom" "stacked_mim_caps_array_4/bottom" 0.782575
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_11/bottom" 0.513021
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_11/top" 515.528
+cap "stacked_mim_caps_array_4/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_3/bottom" 55.5242
+cap "stacked_mim_caps_array_4/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_3/bottom" 51.9038
+cap "stacked_mim_caps_array_5/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_4/bottom" 0.513021
+cap "stacked_mim_caps_array_5/stacked_mim_caps_11/top" "stacked_mim_caps_array_4/bottom" 515.528
+cap "stacked_mim_caps_array_5/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_4/bottom" 107.428
+cap "stacked_mim_caps_array_4/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_3/bottom" 51.9079
+cap "stacked_mim_caps_array_4/stacked_mim_caps_11/top" "stacked_mim_caps_array_3/bottom" 549.866
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_11/bottom" 51.9079
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_11/bottom" 103.816
+cap "stacked_mim_caps_array_5/stacked_mim_caps_11/top" "stacked_mim_caps_array_4/bottom" 549.866
+cap "stacked_mim_caps_array_4/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_3/stacked_mim_caps_61/bottom" 51.925
+cap "stacked_mim_caps_array_3/stacked_mim_caps_61/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_11/top" 550.122
+cap "stacked_mim_caps_array_4/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_3/stacked_mim_caps_61/bottom" 51.925
+cap "stacked_mim_caps_array_4/stacked_mim_caps_61/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_11/top" 550.122
+cap "stacked_mim_caps_array_5/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_61/bottom" 103.85
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_6/top" 527.148
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_11/bottom" 0.339116
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_11/bottom" 54.297
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_11/bottom" 51.9038
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_6/top" 527.148
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_11/bottom" 0.339116
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_11/bottom" 106.201
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_11/bottom" 12.5834
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_6/bottom" 0.765184
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_6/bottom" 20.8984
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_11/bottom" 0.443459
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_6/top" 356.049
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_6/bottom" 15.997
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_11/bottom" 9.45391
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_6/top" 1.35964
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_6/bottom" 3.07867
+cap "stacked_mim_caps_array_5/stacked_mim_caps_11/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_6/top" 7.10543e-15
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_11/bottom" 0.443459
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_6/top" 354.69
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_6/bottom" 33.8168
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_6/bottom" 0.765184
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_11/bottom" 22.0373
+cap "stacked_mim_caps_array_4/stacked_mim_caps_6/top" "stacked_mim_caps_array_3/bottom" 549.805
+cap "stacked_mim_caps_array_4/stacked_mim_caps_6/bottom" "stacked_mim_caps_array_3/bottom" 51.9038
+cap "stacked_mim_caps_array_4/stacked_mim_caps_6/bottom" "stacked_mim_caps_array_3/bottom" 51.9038
+cap "stacked_mim_caps_array_5/stacked_mim_caps_6/bottom" "stacked_mim_caps_array_4/bottom" 103.808
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_6/top" 549.805
+cap "stacked_mim_caps_array_3/stacked_mim_caps_62/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_6/top" 550.183
+cap "stacked_mim_caps_array_4/stacked_mim_caps_6/bottom" "stacked_mim_caps_array_3/stacked_mim_caps_62/bottom" 51.9291
+cap "stacked_mim_caps_array_4/stacked_mim_caps_6/bottom" "stacked_mim_caps_array_3/stacked_mim_caps_62/bottom" 51.9291
+cap "stacked_mim_caps_array_5/stacked_mim_caps_6/top" "stacked_mim_caps_array_4/stacked_mim_caps_62/bottom" 550.183
+cap "stacked_mim_caps_array_4/stacked_mim_caps_62/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_6/bottom" 103.858
+cap "stacked_mim_caps_array_4/stacked_mim_caps_6/bottom" "stacked_mim_caps_array_3/stacked_mim_caps_62/bottom" 51.9038
+cap "stacked_mim_caps_array_4/stacked_mim_caps_6/top" "stacked_mim_caps_array_3/stacked_mim_caps_62/bottom" 549.805
+cap "stacked_mim_caps_array_3/stacked_mim_caps_62/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_6/bottom" 51.9038
+cap "stacked_mim_caps_array_4/stacked_mim_caps_62/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_6/bottom" 103.808
+cap "stacked_mim_caps_array_4/stacked_mim_caps_62/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_6/top" 549.805
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_6/bottom" 0.782575
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_6/bottom" 55.7581
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_0/top" 491.611
+cap "stacked_mim_caps_array_4/stacked_mim_caps_6/bottom" "stacked_mim_caps_array_3/bottom" 50.2355
+cap "stacked_mim_caps_array_5/stacked_mim_caps_6/bottom" "stacked_mim_caps_array_4/bottom" 105.994
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_0/top" 491.611
+cap "stacked_mim_caps_array_5/stacked_mim_caps_6/bottom" "stacked_mim_caps_array_4/bottom" 0.782575
+cap "stacked_mim_caps_array_4/stacked_mim_caps_0/top" "stacked_mim_caps_array_3/bottom" 391.586
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_0/bottom" 32.0207
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_0/bottom" 0.765184
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_0/bottom" 27.1193
+cap "stacked_mim_caps_array_5/stacked_mim_caps_0/top" "stacked_mim_caps_array_4/bottom" 1.35964
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_0/bottom" 3.07867
+cap "stacked_mim_caps_array_5/stacked_mim_caps_0/top" "stacked_mim_caps_array_4/bottom" 390.226
+cap "stacked_mim_caps_array_5/stacked_mim_caps_0/bottom" "stacked_mim_caps_array_4/bottom" 0.765184
+cap "stacked_mim_caps_array_5/stacked_mim_caps_0/bottom" "stacked_mim_caps_array_4/bottom" 56.0613
+cap "stacked_mim_caps_array_4/stacked_mim_caps_0/top" "stacked_mim_caps_array_3/bottom" 549.805
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_0/bottom" 51.9038
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_0/bottom" 51.9038
+cap "stacked_mim_caps_array_5/stacked_mim_caps_0/bottom" "stacked_mim_caps_array_4/bottom" 103.808
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_0/top" 549.805
+cap "stacked_mim_caps_array_3/stacked_mim_caps_63/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_0/top" 550.183
+cap "stacked_mim_caps_array_3/stacked_mim_caps_63/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_0/bottom" 51.9291
+cap "stacked_mim_caps_array_4/stacked_mim_caps_0/bottom" "stacked_mim_caps_array_3/stacked_mim_caps_63/bottom" 51.9291
+cap "stacked_mim_caps_array_5/stacked_mim_caps_0/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_63/bottom" 103.858
+cap "stacked_mim_caps_array_4/stacked_mim_caps_63/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_0/top" 550.183
+cap "stacked_mim_caps_array_4/stacked_mim_caps_0/bottom" "stacked_mim_caps_array_3/stacked_mim_caps_63/bottom" 51.9038
+cap "stacked_mim_caps_array_3/stacked_mim_caps_63/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_0/top" 549.805
+cap "stacked_mim_caps_array_3/stacked_mim_caps_63/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_0/bottom" 51.9038
+cap "stacked_mim_caps_array_5/stacked_mim_caps_0/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_63/bottom" 103.808
+cap "stacked_mim_caps_array_4/stacked_mim_caps_63/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_0/top" 549.805
+cap "stacked_mim_caps_array_3/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_0/bottom" 0.782575
+cap "stacked_mim_caps_array_3/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_0/bottom" 44.6359
+cap "stacked_mim_caps_array_3/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_71/top" 447.757
+cap "stacked_mim_caps_array_3/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_0/bottom" 39.1132
+cap "stacked_mim_caps_array_4/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_71/top" 447.757
+cap "stacked_mim_caps_array_5/stacked_mim_caps_0/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_64/bottom" 0.782575
+cap "stacked_mim_caps_array_5/stacked_mim_caps_0/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_64/bottom" 83.7491
+cap "stacked_mim_caps_array_3/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_71/top" 442.971
+cap "stacked_mim_caps_array_3/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_71/bottom" 43.1429
+cap "stacked_mim_caps_array_3/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_71/bottom" 0.765184
+cap "stacked_mim_caps_array_3/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_71/bottom" 38.2415
+cap "stacked_mim_caps_array_5/stacked_mim_caps_71/top" "stacked_mim_caps_array_4/stacked_mim_caps_64/bottom" 1.35964
+cap "stacked_mim_caps_array_5/stacked_mim_caps_71/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_64/bottom" 3.07867
+cap "stacked_mim_caps_array_5/stacked_mim_caps_71/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_64/bottom" 0.765184
+cap "stacked_mim_caps_array_5/stacked_mim_caps_71/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_64/bottom" 78.3058
+cap "stacked_mim_caps_array_5/stacked_mim_caps_71/top" "stacked_mim_caps_array_4/stacked_mim_caps_64/bottom" 441.611
+cap "stacked_mim_caps_array_4/stacked_mim_caps_71/bottom" "stacked_mim_caps_array_3/stacked_mim_caps_64/bottom" 51.9038
+cap "stacked_mim_caps_array_3/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_71/top" 549.805
+cap "stacked_mim_caps_array_4/stacked_mim_caps_71/bottom" "stacked_mim_caps_array_3/stacked_mim_caps_64/bottom" 51.9038
+cap "stacked_mim_caps_array_5/stacked_mim_caps_71/top" "stacked_mim_caps_array_4/stacked_mim_caps_64/bottom" 549.805
+cap "stacked_mim_caps_array_5/stacked_mim_caps_71/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_64/bottom" 103.808
+cap "stacked_mim_caps_array_4/stacked_mim_caps_71/top" "stacked_mim_caps_array_3/stacked_mim_caps_64/bottom" 550.183
+cap "stacked_mim_caps_array_4/stacked_mim_caps_71/bottom" "stacked_mim_caps_array_3/stacked_mim_caps_64/bottom" 51.9291
+cap "stacked_mim_caps_array_4/stacked_mim_caps_71/bottom" "stacked_mim_caps_array_3/stacked_mim_caps_64/bottom" 51.9291
+cap "stacked_mim_caps_array_4/stacked_mim_caps_64/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_71/top" 550.183
+cap "stacked_mim_caps_array_5/stacked_mim_caps_71/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_64/bottom" 103.858
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_71/top" 549.805
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_71/bottom" 51.9038
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_71/bottom" 51.9038
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_71/bottom" 103.808
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_71/top" 549.805
+cap "stacked_mim_caps_array_4/stacked_mim_caps_71/bottom" "stacked_mim_caps_array_3/bottom" 33.5136
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_71/top" 281.232
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_71/bottom" 0.782575
+cap "stacked_mim_caps_array_3/bottom" "stacked_mim_caps_array_4/stacked_mim_caps_71/bottom" 27.991
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_71/top" 281.232
+cap "stacked_mim_caps_array_5/stacked_mim_caps_71/bottom" "stacked_mim_caps_array_4/bottom" 61.5046
+cap "stacked_mim_caps_array_4/bottom" "stacked_mim_caps_array_5/stacked_mim_caps_71/bottom" 0.782575
+merge "stacked_mim_caps_array_5/VSUBS" "stacked_mim_caps_array_4/VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "stacked_mim_caps_array_4/VSUBS" "stacked_mim_caps_array_3/VSUBS"
+merge "stacked_mim_caps_array_3/VSUBS" "cc_output_0/VSUBS"
+merge "cc_output_0/VSUBS" "first_last_4/VSUBS"
+merge "first_last_4/VSUBS" "first_last_3/VSUBS"
+merge "first_last_3/VSUBS" "first_last_2/VSUBS"
+merge "first_last_2/VSUBS" "first_last_1/VSUBS"
+merge "first_last_1/VSUBS" "first_last_0/VSUBS"
+merge "first_last_0/VSUBS" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/VSUBS"
+merge "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/VSUBS" "stacked_mim_caps_array_2/VSUBS"
+merge "stacked_mim_caps_array_2/VSUBS" "stacked_mim_caps_array_0/VSUBS"
+merge "stacked_mim_caps_array_0/VSUBS" "stacked_mim_caps_array_1/VSUBS"
+merge "stacked_mim_caps_array_1/VSUBS" "VSUBS"
+merge "stacked_mim_caps_array_5/stacked_mim_caps_36/top" "stacked_mim_caps_array_5/top" -7843.65 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -691957 -7828 -3262936 -14632 0 0 0 0 -136120 -1486 0 0
+merge "stacked_mim_caps_array_5/top" "cc_output_0/CCcon"
+merge "cc_output_0/CCcon" "m1_6669_4134#"
+merge "m1_6669_4134#" "first_last_4/m1_1894_1202#"
+merge "first_last_4/m1_1894_1202#" "m1_269_1311#"
+merge "first_last_3/IN" "first_last_3/w_n2796_n910#" -14935.6 -16832520 -18634 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1540938 -12515 -5474496 -37660 0 0 0 0 -105336 -1300 0 0
+merge "first_last_3/w_n2796_n910#" "w_n14318_988#"
+merge "w_n14318_988#" "first_last_2/OUT"
+merge "first_last_2/OUT" "first_last_1/m1_1894_1202#"
+merge "first_last_1/m1_1894_1202#" "first_last_1/li_3826_n604#"
+merge "first_last_1/li_3826_n604#" "stacked_mim_caps_array_0/top"
+merge "stacked_mim_caps_array_0/top" "stacked_mim_caps_array_0/stacked_mim_caps_36/top"
+merge "stacked_mim_caps_array_0/stacked_mim_caps_36/top" "m1_n23286_429#"
+merge "cc_output_0/CCOUT" "cc_output_0/w_1474_1512#" -8303 -5395488 -9352 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1998170 -17904 -1672778 -11380 0 0 0 0 -98696 -1260 0 0
+merge "cc_output_0/w_1474_1512#" "w_1226_4658#"
+merge "w_1226_4658#" "first_last_4/OUT"
+merge "first_last_4/OUT" "first_last_3/m1_1894_1202#"
+merge "first_last_3/m1_1894_1202#" "first_last_3/li_3826_n604#"
+merge "first_last_3/li_3826_n604#" "stacked_mim_caps_array_2/top"
+merge "stacked_mim_caps_array_2/top" "stacked_mim_caps_array_2/stacked_mim_caps_36/top"
+merge "stacked_mim_caps_array_2/stacked_mim_caps_36/top" "m1_n7686_411#"
+merge "stacked_mim_caps_array_3/top" "first_last_2/IN" -6211.45 -18225720 -19234 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1188584 -10461 -776620 -6464 0 0 0 0 -104960 -1296 0 0
+merge "first_last_2/IN" "first_last_2/w_n2796_n910#"
+merge "first_last_2/w_n2796_n910#" "w_n22118_988#"
+merge "w_n22118_988#" "first_last_1/OUT"
+merge "first_last_1/OUT" "first_last_0/li_3826_n604#"
+merge "first_last_0/li_3826_n604#" "m1_n31086_425#"
+merge "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_2926_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" -33231.4 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2303382 -38445 -1047700 -9662 0 0
+merge "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n2686_n7860#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n8298_n7860#"
+merge "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/m3_n8298_n7860#" "stacked_mim_caps_array_2/bottom"
+merge "stacked_mim_caps_array_2/bottom" "stacked_mim_caps_array_2/stacked_mim_caps_56/bottom"
+merge "stacked_mim_caps_array_2/stacked_mim_caps_56/bottom" "m4_105296_n8310#"
+merge "m4_105296_n8310#" "stacked_mim_caps_array_0/bottom"
+merge "stacked_mim_caps_array_0/bottom" "m5_58396_n73690#"
+merge "m5_58396_n73690#" "stacked_mim_caps_array_1/bottom"
+merge "stacked_mim_caps_array_1/bottom" "m5_2278_n73690#"
+merge "stacked_mim_caps_array_4/stacked_mim_caps_37/top" "stacked_mim_caps_array_4/stacked_mim_caps_36/top" -14202 -18690120 -19434 0 0 0 0 0 0 0 0 0 0 0 0 -129920 -4480 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -131936 -2544 -1526401 -12238 -4622736 -32026 0 0 0 0 -104000 -1290 0 0
+merge "stacked_mim_caps_array_4/stacked_mim_caps_36/top" "stacked_mim_caps_array_4/top"
+merge "stacked_mim_caps_array_4/top" "first_last_4/IN"
+merge "first_last_4/IN" "first_last_4/w_n2796_n910#"
+merge "first_last_4/w_n2796_n910#" "w_n6518_988#"
+merge "w_n6518_988#" "first_last_3/OUT"
+merge "first_last_3/OUT" "first_last_2/li_3826_n604#"
+merge "first_last_2/li_3826_n604#" "m1_n15486_415#"
+merge "stacked_mim_caps_array_5/bottom" "stacked_mim_caps_array_4/bottom" -3684.24 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1180622 -9812 0 0
+merge "stacked_mim_caps_array_4/bottom" "m5_59458_73178#"
+merge "m5_59458_73178#" "stacked_mim_caps_array_3/bottom"
+merge "stacked_mim_caps_array_3/bottom" "m5_2416_73178#"
+merge "first_last_1/IN" "first_last_1/w_n2796_n910#" -2227.81 -16368120 -18434 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -112346 -1946 -334654 -2544 0 0 0 0 -104960 -1296 0 0
+merge "first_last_1/w_n2796_n910#" "w_n29918_988#"
+merge "w_n29918_988#" "first_last_0/OUT"
+merge "first_last_0/OUT" "stacked_mim_caps_array_1/top"
+merge "stacked_mim_caps_array_1/top" "stacked_mim_caps_array_1/stacked_mim_caps_39/top"
+merge "stacked_mim_caps_array_1/stacked_mim_caps_39/top" "m1_n31428_3440#"
+merge "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_2966_n7820#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n2646_n7820#" -5314.67 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -189225 -1740 -107010 -927 0 0 -2113923 -11253 0 0 0 0
+merge "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n2646_n7820#" "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n8258_n7820#"
+merge "sky130_fd_pr__cap_mim_m3_1_SKCAD2_0/c1_n8258_n7820#" "cc_output_0/CCclk2"
+merge "cc_output_0/CCclk2" "m1_10040_6671#"
+merge "first_last_0/IN" "first_last_0/w_n2796_n910#" -619.233 -18154624 -20388 0 0 0 0 0 0 0 0 0 0 -26448 -1086 -66236 -2284 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -96480 -2562 0 0 -82608 -4248 -143348 -3466 0 0 0 0 0 0 0 0 0 0
+merge "first_last_0/w_n2796_n910#" "w_n37718_988#"

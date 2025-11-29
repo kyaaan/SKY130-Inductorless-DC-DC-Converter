@@ -1,0 +1,32 @@
+v {xschem version=3.4.7 file_version=1.2}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=x1"
+}
+V {}
+S {}
+E {}
+L 4 -40 -50 -40 -30 {}
+L 4 -150 -20 -130 -20 {}
+L 4 -150 0 -130 0 {}
+L 4 80 0 100 0 {}
+L 4 -150 20 -130 20 {}
+L 4 -40 30 -40 50 {}
+L 4 -40 50 -40 70 {}
+L 4 -40 -70 -40 -50 {}
+B 5 -42.5 -72.5 -37.5 -67.5 {name=VDD dir=in}
+B 5 -152.5 -22.5 -147.5 -17.5 {name=Mp_starve dir=in}
+B 5 -152.5 -2.5 -147.5 2.5 {name=In dir=in}
+B 5 97.5 -2.5 102.5 2.5 {name=Out dir=out}
+B 5 -152.5 17.5 -147.5 22.5 {name=Mn_starve dir=in}
+B 5 -42.5 67.5 -37.5 72.5 {name=VSS dir=in}
+P 4 5 80 0 -130 -50 -130 50 80 0 80 0 {}
+T {@symname} -35 34 0 0 0.3 0.3 {}
+T {@name} -25 -42 0 0 0.2 0.2 {}
+T {VDD} -55 -24 0 0 0.2 0.2 {}
+T {Mp_starve} -125 -24 0 0 0.2 0.2 {}
+T {In} -125 -4 0 0 0.2 0.2 {}
+T {Out} 35 -4 0 1 0.2 0.2 {}
+T {Mn_starve} -125 16 0 0 0.2 0.2 {}
+T {VSS} -55 16 0 0 0.2 0.2 {}

@@ -1,0 +1,6 @@
+* NGSPICE file created from PUMPCELL.ext - technology: sky130A
+
+X0 IN IN OUT IN sky130_fd_pr__nfet_g5v0d10v5 ad=5.8 pd=40.58 as=5.8 ps=40.58 w=20 l=0.5
+X1 OUT m1_n2358_1202# IN IN sky130_fd_pr__nfet_g5v0d10v5 ad=11.6 pd=81.16 as=13.05 ps=91.74 w=20 l=0.5
+X2 m1_n2358_1202# OUT CON CON sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=2.9 ps=20.58 w=10 l=0.5
+X3 m1_n2358_1202# OUT IN IN sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.58 as=1.45 ps=10.58 w=5 l=0.5

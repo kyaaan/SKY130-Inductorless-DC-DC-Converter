@@ -1,0 +1,29 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1759324409
+<< locali >>
+rect 46 236 190 444
+rect 48 -358 182 -214
+<< metal1 >>
+rect 82 238 146 708
+rect 178 512 244 566
+rect 238 244 354 456
+rect 178 45 244 172
+rect -1 -21 244 45
+rect 178 -156 244 -21
+rect 306 32 354 244
+rect 306 -16 424 32
+rect 86 -588 150 -212
+rect 306 -214 354 -16
+rect 240 -370 354 -214
+rect 178 -458 244 -402
+use sky130_fd_pr__nfet_01v8_TUFCW8  sky130_fd_pr__nfet_01v8_TUFCW8_0
+timestamp 1759324409
+transform 1 0 211 0 1 -286
+box -211 -294 211 294
+use sky130_fd_pr__pfet_01v8_Y6DCL2  sky130_fd_pr__pfet_01v8_Y6DCL2_0 nand
+timestamp 1759324409
+transform 1 0 211 0 1 349
+box -211 -339 211 339
+<< end >>

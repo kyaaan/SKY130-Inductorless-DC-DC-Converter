@@ -1,0 +1,8 @@
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/charge_pump_v6_nan/first_last.sch
+.subckt first_last OUT IN CON
+*.PININFO IN:I OUT:O CON:O
+XM3 net1 OUT IN IN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=30 nf=6 m=1
+XM4 net1 OUT CON CON sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=60 nf=6 m=1
+XM2 OUT IN IN IN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=25 nf=5 m=1
+XM1 OUT net1 IN IN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=100 nf=10 m=1
+.ends

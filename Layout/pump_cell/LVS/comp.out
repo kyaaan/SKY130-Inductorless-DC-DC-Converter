@@ -1,0 +1,25 @@
+
+Circuit 1 cell sky130_fd_pr__nfet_g5v0d10v5 and Circuit 2 cell sky130_fd_pr__nfet_g5v0d10v5 are black boxes.
+Equate elements:  no current cell.
+Device classes sky130_fd_pr__nfet_g5v0d10v5 and sky130_fd_pr__nfet_g5v0d10v5 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__pfet_g5v0d10v5 and Circuit 2 cell sky130_fd_pr__pfet_g5v0d10v5 are black boxes.
+Equate elements:  no current cell.
+Device classes sky130_fd_pr__pfet_g5v0d10v5 and sky130_fd_pr__pfet_g5v0d10v5 are equivalent.
+
+Class pumpcell_layout.spice (0):  Merged 54 parallel devices.
+Class pumpcell.spice (1):  Merged 54 parallel devices.
+Subcircuit summary:
+Circuit 1: pumpcell_layout.spice           |Circuit 2: pumpcell.spice                  
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_g5v0d10v5 (46->3)       |sky130_fd_pr__nfet_g5v0d10v5 (46->3)       
+sky130_fd_pr__pfet_g5v0d10v5 (12->1)       |sky130_fd_pr__pfet_g5v0d10v5 (12->1)       
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 5                          |Number of nets: 5                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+Cells have no pins;  pin matching not needed.
+Device classes pumpcell_layout.spice and pumpcell.spice are equivalent.
+
+Final result: Circuits match uniquely.
+.

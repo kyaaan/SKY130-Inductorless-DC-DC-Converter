@@ -1,0 +1,40 @@
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/charge_pump_v3/x_charge_pump.sch
+.subckt x_charge_pump Vin Vout CLKA CLKB
+*.PININFO Vin:I CLKA:I CLKB:I Vout:O
+XC8 net6 CLKA sky130_fd_pr__cap_mim_m3_1 W=16 L=16 m=16
+XC1 net1 CLKB sky130_fd_pr__cap_mim_m3_1 W=16 L=16 m=16
+XC2 net2 CLKA sky130_fd_pr__cap_mim_m3_1 W=16 L=16 m=16
+XC3 net3 CLKB sky130_fd_pr__cap_mim_m3_1 W=16 L=16 m=16
+XC4 net4 CLKA sky130_fd_pr__cap_mim_m3_1 W=16 L=16 m=16
+XC5 net7 CLKA sky130_fd_pr__cap_mim_m3_1 W=16 L=16 m=16
+XC6 net5 CLKB sky130_fd_pr__cap_mim_m3_1 W=16 L=16 m=16
+x1 net6 Vin net1 PUMPCELL
+x2 net1 net6 net2 PUMPCELL
+x3 net2 net1 net3 PUMPCELL
+x4 net3 net2 net4 PUMPCELL
+x5 net4 net3 net5 PUMPCELL
+x6 net4 net5 Vout net7 CC_CELL
+.ends
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/Schematic/charge_pump_v3/PUMPCELL.sym # of pins=3
+** sym_path: /foss/designs/charge_pump_thesis/Schematic/charge_pump_v3/PUMPCELL.sym
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/charge_pump_v3/PUMPCELL.sch
+.subckt PUMPCELL OUT IN CON
+*.PININFO IN:I OUT:O CON:O
+XM11 net1 OUT IN IN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=5 nf=1 m=1
+XM1 OUT IN IN IN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=20 nf=1 m=1
+XM2 OUT net1 IN IN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=20 nf=1 m=1
+XM3 net1 OUT CON CON sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=10 nf=1 m=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/Schematic/charge_pump_v3/CC_CELL.sym # of pins=4
+** sym_path: /foss/designs/charge_pump_thesis/Schematic/charge_pump_v3/CC_CELL.sym
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/charge_pump_v3/CC_CELL.sch
+.subckt CC_CELL CCout CCcon OUT CCclk2
+*.PININFO CCcon:I CCclk2:I OUT:O CCout:I
+XM1 CCcon CCclk2 CCout CCout sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=65 nf=1 m=1
+XM2 CCcon CCclk2 OUT OUT sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=75 nf=1 m=4
+XM3 OUT CCcon CCclk2 CCclk2 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=75 nf=1 m=1
+.ends
+

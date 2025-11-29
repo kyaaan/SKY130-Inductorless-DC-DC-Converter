@@ -1,0 +1,140 @@
+* NGSPICE file created from single_stage_comparator.ext - technology: sky130A
+
+.subckt sky130_fd_pr__nfet_01v8_KS77BF a_n175_n224# a_n73_n50# a_n33_n138# a_15_n50#
+X0 a_15_n50# a_n33_n138# a_n73_n50# a_n175_n224# sky130_fd_pr__nfet_01v8 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=0.15
+C0 a_15_n50# a_n33_n138# 0.02159f
+C1 a_n33_n138# a_n73_n50# 0.02159f
+C2 a_15_n50# a_n73_n50# 0.08265f
+C3 a_15_n50# a_n175_n224# 0.08098f
+C4 a_n73_n50# a_n175_n224# 0.08098f
+C5 a_n33_n138# a_n175_n224# 0.33865f
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_9WV6P8 a_n73_n100# a_15_n100# w_n211_n319# a_n33_n197#
++ VSUBS
+X0 a_15_n100# a_n33_n197# a_n73_n100# w_n211_n319# sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+C0 a_15_n100# w_n211_n319# 0.08169f
+C1 a_15_n100# a_n73_n100# 0.16211f
+C2 a_15_n100# a_n33_n197# 0.02364f
+C3 a_n73_n100# w_n211_n319# 0.08169f
+C4 w_n211_n319# a_n33_n197# 0.23883f
+C5 a_n73_n100# a_n33_n197# 0.02364f
+C6 a_15_n100# VSUBS 0.04976f
+C7 a_n73_n100# VSUBS 0.04976f
+C8 a_n33_n197# VSUBS 0.11689f
+C9 w_n211_n319# VSUBS 1.2304f
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_9DT9KF a_15_n200# a_n175_n374# a_n73_n200# a_n33_n288#
+X0 a_15_n200# a_n33_n288# a_n73_n200# a_n175_n374# sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.15
+C0 a_15_n200# a_n33_n288# 0.03122f
+C1 a_n33_n288# a_n73_n200# 0.03122f
+C2 a_15_n200# a_n73_n200# 0.32105f
+C3 a_15_n200# a_n175_n374# 0.23315f
+C4 a_n73_n200# a_n175_n374# 0.23315f
+C5 a_n33_n288# a_n175_n374# 0.3471f
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_WY8YY9 a_n73_n400# a_15_n400# w_n211_n619# a_n33_n497#
++ VSUBS
+X0 a_15_n400# a_n33_n497# a_n73_n400# w_n211_n619# sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=0.15
+C0 a_15_n400# w_n211_n619# 0.26461f
+C1 a_15_n400# a_n73_n400# 0.63892f
+C2 a_15_n400# a_n33_n497# 0.03853f
+C3 a_n73_n400# w_n211_n619# 0.26461f
+C4 w_n211_n619# a_n33_n497# 0.24144f
+C5 a_n73_n400# a_n33_n497# 0.03853f
+C6 a_15_n400# VSUBS 0.17118f
+C7 a_n73_n400# VSUBS 0.17118f
+C8 a_n33_n497# VSUBS 0.12139f
+C9 w_n211_n619# VSUBS 2.28132f
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_2LRMWB a_n178_n224# a_n76_n50# a_n33_n138# a_18_n50#
+X0 a_18_n50# a_n33_n138# a_n76_n50# a_n178_n224# sky130_fd_pr__nfet_01v8 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=0.18
+C0 a_18_n50# a_n33_n138# 0.01622f
+C1 a_n33_n138# a_n76_n50# 0.01622f
+C2 a_18_n50# a_n76_n50# 0.0774f
+C3 a_18_n50# a_n178_n224# 0.08359f
+C4 a_n76_n50# a_n178_n224# 0.08359f
+C5 a_n33_n138# a_n178_n224# 0.33992f
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_AS8FFY a_n33_n147# a_n76_n50# w_n214_n269# a_18_n50#
++ VSUBS
+X0 a_18_n50# a_n33_n147# a_n76_n50# w_n214_n269# sky130_fd_pr__pfet_01v8 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=0.18
+C0 a_18_n50# w_n214_n269# 0.05276f
+C1 a_18_n50# a_n76_n50# 0.0774f
+C2 a_18_n50# a_n33_n147# 0.01517f
+C3 a_n76_n50# w_n214_n269# 0.05276f
+C4 w_n214_n269# a_n33_n147# 0.23527f
+C5 a_n76_n50# a_n33_n147# 0.01517f
+C6 a_18_n50# VSUBS 0.03049f
+C7 a_n76_n50# VSUBS 0.03049f
+C8 a_n33_n147# VSUBS 0.11811f
+C9 w_n214_n269# VSUBS 1.06806f
+.ends
+
+.subckt single_stage_comparator Vdd Vout Vinm Vinp Vbias Vss
+XXM1 Vss Vss m1_744_n906# m1_2366_n420# sky130_fd_pr__nfet_01v8_KS77BF
+XXM2 Vdd m1_2366_n420# Vdd m1_744_n906# Vss sky130_fd_pr__pfet_01v8_9WV6P8
+XXM3 Vout Vss Vss m1_2366_n420# sky130_fd_pr__nfet_01v8_9DT9KF
+XXM4 Vout Vdd Vdd m1_2366_n420# Vss sky130_fd_pr__pfet_01v8_WY8YY9
+XXM5 Vss m1_656_n244# Vinm m1_284_n894# sky130_fd_pr__nfet_01v8_2LRMWB
+XXM6 m1_656_n244# Vdd Vdd m1_656_n244# Vss sky130_fd_pr__pfet_01v8_AS8FFY
+XXM9 m1_656_n244# Vdd Vdd m1_744_n906# Vss sky130_fd_pr__pfet_01v8_AS8FFY
+XXM8 Vss m1_284_n894# Vinp m1_744_n906# sky130_fd_pr__nfet_01v8_2LRMWB
+XXM10 Vbias Vss Vbias m1_284_n894# sky130_fd_pr__nfet_01v8_KS77BF
+C0 m1_2366_n420# m1_284_n894# 0
+C1 Vinm Vdd 0.02531f
+C2 Vout m1_744_n906# 0.00104f
+C3 Vbias m1_284_n894# 0.18995f
+C4 Vss Vinp 0.09663f
+C5 m1_284_n894# m1_744_n906# 0
+C6 Vss m1_2366_n420# 0.12868f
+C7 m1_284_n894# m1_656_n244# 0.04102f
+C8 Vss Vbias 0.41147f
+C9 Vinm Vinp 0.13401f
+C10 Vss m1_744_n906# 0.2008f
+C11 Vss m1_656_n244# 0.05162f
+C12 Vinp Vdd 0.01833f
+C13 Vinm m1_2366_n420# 0
+C14 m1_2366_n420# Vdd 0.2829f
+C15 Vinm Vbias 0.00147f
+C16 Vss Vout 0.05999f
+C17 Vbias Vdd 0.00105f
+C18 Vinm m1_744_n906# 0
+C19 Vinm m1_656_n244# 0.10282f
+C20 Vdd m1_744_n906# 0.34974f
+C21 Vss m1_284_n894# 0.17994f
+C22 Vdd m1_656_n244# 0.47026f
+C23 m1_2366_n420# Vinp 0
+C24 Vbias dw_76_n2116# 1.0908f
+C25 Vout Vdd 0.16183f
+C26 Vbias Vinp 0.08167f
+C27 Vinm m1_284_n894# 0.03181f
+C28 Vinp m1_744_n906# 0.04946f
+C29 m1_284_n894# Vdd 0.00961f
+C30 Vinp m1_656_n244# 0.01441f
+C31 m1_2366_n420# m1_744_n906# 0.2195f
+C32 m1_2366_n420# m1_656_n244# 0
+C33 Vinm Vss 0.05536f
+C34 Vout Vinp 0
+C35 Vbias m1_656_n244# 0
+C36 Vss Vdd 0.46918f
+C37 Vout m1_2366_n420# 0.19912f
+C38 m1_744_n906# m1_656_n244# 0.0652f
+C39 Vinp m1_284_n894# 0.19058f
+C40 Vinp 0 0.61838f
+C41 Vinm 0 0.4178f
+C42 m1_744_n906# 0 0.46765f
+C43 m1_2366_n420# 0 0.53383f
+C44 Vbias 0 0.11974f
+C45 Vdd 0 6.40464f
+C46 dw_76_n2116# 0 1.0908f $ **FLOATING
+C47 m1_284_n894# 0 0.38387f
+C48 m1_656_n244# 0 0.26855f
+C49 Vout 0 0.60104f
+C50 Vss 0 0.87686f
+.ends
+

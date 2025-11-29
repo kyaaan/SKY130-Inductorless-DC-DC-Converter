@@ -1,0 +1,14 @@
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/charge_pump_v3/cc_cell.sch
+**.subckt cc_cell CCout CCcon OUT CCclk2
+*.ipin CCcon
+*.ipin CCclk2
+*.opin OUT
+*.ipin CCout
+XM1 CCcon CCclk2 CCout CCout sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=65 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+XM2 CCcon CCclk2 OUT OUT sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=75 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=4 m=4
+XM3 CCclk2 CCcon OUT OUT sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=75 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+**.ends
+.end

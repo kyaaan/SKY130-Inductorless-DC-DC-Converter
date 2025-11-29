@@ -1,0 +1,17 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1757608770
+<< checkpaint >>
+rect -1260 -20020 4832 4660
+rect -1260 -26020 8752 -20020
+rect 2312 -51340 8752 -26020
+use sky130_fd_pr__cap_mim_m3_1_5YM8BP  XC1
+timestamp 0
+transform 1 0 1786 0 1 -10680
+box -1786 -14080 1786 14080
+use sky130_fd_pr__cap_mim_m3_2_5YM8BP  XC2
+timestamp 0
+transform 1 0 5521 0 1 -35680
+box -1949 -14400 1971 14400
+<< end >>

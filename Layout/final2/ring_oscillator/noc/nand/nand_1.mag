@@ -1,0 +1,78 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1759324409
+<< locali >>
+rect 186 168 330 410
+rect 406 166 532 412
+rect 594 -420 742 -274
+<< metal1 >>
+rect -60 592 782 660
+rect -53 444 192 506
+rect -14 404 52 406
+rect -14 170 132 404
+rect 332 394 400 592
+rect 534 448 602 504
+rect 188 180 542 394
+rect 594 176 710 392
+rect -14 -22 52 170
+rect 596 166 710 176
+rect 129 123 187 129
+rect 533 71 539 133
+rect 601 71 607 133
+rect 129 59 187 65
+rect 654 -22 710 166
+rect -18 -78 780 -22
+rect -14 -276 52 -78
+rect 129 -170 187 -164
+rect 539 -168 601 -162
+rect 124 -226 129 -170
+rect 187 -226 192 -170
+rect 129 -234 187 -228
+rect 534 -230 539 -168
+rect 601 -230 602 -168
+rect 539 -236 601 -230
+rect -14 -424 130 -276
+rect 182 -420 542 -272
+rect 596 -276 710 -264
+rect 594 -424 710 -276
+rect 596 -434 710 -424
+rect 541 -466 597 -464
+rect 124 -520 192 -466
+rect 534 -520 602 -466
+rect 541 -556 597 -520
+rect -54 -612 597 -556
+rect 640 -642 708 -434
+rect -56 -710 786 -642
+<< via1 >>
+rect 129 65 187 123
+rect 539 71 601 133
+rect 129 -228 187 -170
+rect 539 -230 601 -168
+<< metal2 >>
+rect 539 133 601 139
+rect 123 65 129 123
+rect 187 65 193 123
+rect 129 -170 187 65
+rect 539 -168 601 71
+rect 123 -228 129 -170
+rect 187 -228 193 -170
+rect 533 -230 539 -168
+rect 601 -230 607 -168
+use sky130_fd_pr__nfet_01v8_VGBCXC  sky130_fd_pr__nfet_01v8_VGBCXC_0
+timestamp 1759324409
+transform 1 0 158 0 1 -348
+box -211 -294 211 294
+use sky130_fd_pr__nfet_01v8_VGBCXC  sky130_fd_pr__nfet_01v8_VGBCXC_1
+timestamp 1759324409
+transform 1 0 568 0 1 -348
+box -211 -294 211 294
+use sky130_fd_pr__pfet_01v8_Y6DCL2  sky130_fd_pr__pfet_01v8_Y6DCL2_0
+timestamp 1759324409
+transform 1 0 158 0 1 286
+box -211 -339 211 339
+use sky130_fd_pr__pfet_01v8_Y6DCL2  sky130_fd_pr__pfet_01v8_Y6DCL2_1
+timestamp 1759324409
+transform 1 0 568 0 1 286
+box -211 -339 211 339
+<< end >>

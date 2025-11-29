@@ -1,0 +1,34 @@
+v {xschem version=3.4.8RC file_version=1.2}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname WidthN=@WidthN LenN=@LenN WidthP=@WidthP LenP=@LenP"
+template="name=x1 WidthN=15 LenN=0.25 WidthP=15 LenP=0.25"
+}
+V {}
+S {}
+F {}
+E {}
+L 4 90 60 90 80 {}
+L 4 90 140 90 160 {}
+L 4 40 90 70 90 {}
+L 4 40 130 70 130 {}
+L 4 70 80 70 140 {}
+L 4 70 140 105 140 {}
+L 4 70 80 105 80 {}
+L 4 145 110 160 110 {}
+B 5 87.5 57.5 92.5 62.5 {name=Vdd dir=in}
+B 5 157.5 107.5 162.5 112.5 {name=Vout dir=out}
+B 5 37.5 87.5 42.5 92.5 {name=CLK dir=in}
+B 5 37.5 127.5 42.5 132.5 {name=Comp_OUT dir=in}
+B 5 87.5 157.5 92.5 162.5 {name=Vss dir=in}
+A 4 105 110 30 270 180 {}
+A 4 140 110 5 0 360 {}
+T {@symname} 144 174 0 0 0.3 0.3 {}
+T {@name} 145 198 0 0 0.2 0.2 {}
+T {Vdd} 95 66 0 0 0.15 0.15 {}
+T {Vout} 145 96 0 0 0.15 0.15 {}
+T {CLK} 75 86 0 0 0.15 0.15 {}
+T {Comp_OUT} 75 126 0 0 0.15 0.15 {}
+T {Vss} 95 146 0 0 0.15 0.15 {}
+T {N:@WidthN / @LenN } 114 14 0 0 0.3 0.3 {}
+T {P: @WidthP / @LenP} 114 34 0 0 0.3 0.3 {}

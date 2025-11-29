@@ -1,0 +1,24 @@
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/std_cells/NEW_BUFFER.sch
+.subckt NEW_BUFFER VDD Vout Vin VSS
+*.PININFO Vout:O VDD:I VSS:I Vin:I
+XM19 Vout Vin VSS net1 sky130_fd_pr__nfet_01v8 L=0.15 W=600 nf=10 m=1
+XM23 Vout Vin VDD net2 sky130_fd_pr__pfet_01v8 L=0.15 W=2400 nf=20 m=1
+XM1 net2 Vin VDD net1 sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 m=1
+XM2 net1 Vin net2 net2 sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 m=1
+XM3 net4 Vin net1 net1 sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 m=1
+XM4 net1 net3 Vout net1 sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 m=1
+XM5 net4 net3 Vout net2 sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 m=1
+XM6 net1 Vin VSS net2 sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 m=1
+x1 Vout net3 VDD VSS INVERTER WidthN=0.42 LenN=0.15 WidthP=0.84 LenP=0.15 m=1
+XM7 net2 net1 net2 net2 sky130_fd_pr__pfet_01v8 L=0.15 W=100 nf=1 m=1
+.ends
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/Schematic/std_cells/INVERTER.sym # of pins=2
+** sym_path: /foss/designs/charge_pump_thesis/Schematic/std_cells/INVERTER.sym
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/std_cells/INVERTER.sch
+.subckt INVERTER x y VDDPIN VSSPIN  WidthN=1 LenN=0.15 WidthP=2 LenP=0.15
+*.PININFO y:O x:I
+XM1 y x VSSPIN VSSPIN sky130_fd_pr__nfet_01v8 L=LenN W=WidthN nf=1 m=1
+XM2 y x VDDPIN VDDPIN sky130_fd_pr__pfet_01v8 L=LenP W=WidthP nf=1 m=1
+.ends
+

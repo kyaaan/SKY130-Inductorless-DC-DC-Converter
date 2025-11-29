@@ -1,0 +1,180 @@
+timestamp 1759394893
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use sky130_fd_pr__pfet_g5v0d10v5_TUNYG9 XM4 1 0 1477 0 1 397
+use sky130_fd_pr__nfet_g5v0d10v5_KUKVJU XM3 1 0 -843 0 1 2468
+use sky130_fd_pr__nfet_g5v0d10v5_ERS84V sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0 1 0 -2132 0 1 2464
+use sky130_fd_pr__nfet_g5v0d10v5_52J7DW sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0 1 0 -1747 0 1 406
+port "CON" 0 1968 -600 2268 1390 m1
+port "OUT" 2 -212 1638 1934 1936 m1
+port "IN" 1 -2899 -592 -2512 1402 m1
+node "m1_n2514_n770#" 7 1572.43 -2514 -770 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 354237 7498 115070 3258 0 0 0 0 0 0 0 0
+node "CON" 3 1623.99 1968 -600 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 678344 5468 56448 2128 0 0 0 0 0 0 0 0
+node "m1_n2506_1440#" 8 194.823 -2506 1440 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 206248 4052 168580 5792 0 0 0 0 0 0 0 0
+node "OUT" 12 1852.43 -212 1638 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1216600 16744 196928 5652 0 0 0 0 0 0 0 0
+node "IN" 15 2062.03 -2899 -592 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1294414 18642 217468 6940 0 0 0 0 0 0 0 0
+node "li_1952_n594#" 186 1037.9 1952 -594 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 269008 4228 0 0 0 0 0 0 0 0 0 0 0 0
+node "li_870_n592#" 186 1013.77 870 -592 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 269008 4228 0 0 0 0 0 0 0 0 0 0 0 0
+node "li_n962_n586#" 159 117.992 -962 -586 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 318720 4304 0 0 0 0 0 0 0 0 0 0 0 0
+node "li_n2682_n588#" 159 317.215 -2682 -588 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 318720 4304 0 0 0 0 0 0 0 0 0 0 0 0
+node "li_n370_1960#" 83 190.531 -370 1960 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 157872 2336 0 0 0 0 0 0 0 0 0 0 0 0
+node "li_n1464_1962#" 83 20.5406 -1464 1962 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 157872 2336 0 0 0 0 0 0 0 0 0 0 0 0
+node "li_n2674_1974#" 86 160.135 -2674 1974 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 143080 2252 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_n2796_n910#" 6865 0 -2796 -910 pw 11006464 13600 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dw_n2796_n910#" 3433 33019.4 -2796 -910 dnw 0 0 11006464 13600 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "m1_n2514_n770#" "w_n2796_n910#" 642.284
+cap "w_n2796_n910#" "li_n1464_1962#" 532.51
+cap "IN" "m1_n2514_n770#" 188.83
+cap "IN" "li_n1464_1962#" 425.656
+cap "OUT" "li_870_n592#" 8.78936
+cap "IN" "w_n2796_n910#" 2219.83
+cap "m1_n2514_n770#" "li_1952_n594#" 5.07518
+cap "OUT" "li_n370_1960#" 15.2881
+cap "m1_n2514_n770#" "li_n962_n586#" 20.9066
+cap "li_n370_1960#" "m1_n2506_1440#" 8.13786
+cap "CON" "m1_n2514_n770#" 24.7992
+cap "w_n2796_n910#" "li_n962_n586#" 1008.36
+cap "CON" "w_n2796_n910#" 1.10708
+cap "OUT" "li_n2682_n588#" 6.12848
+cap "li_n2674_1974#" "li_n2682_n588#" 6.22575
+cap "IN" "li_n962_n586#" 41.9833
+cap "m1_n2514_n770#" "li_870_n592#" 36.5764
+cap "OUT" "m1_n2506_1440#" 1086.51
+cap "OUT" "li_n2674_1974#" 4.75526
+cap "li_n2674_1974#" "m1_n2506_1440#" 0.150901
+cap "w_n2796_n910#" "li_870_n592#" 24.1261
+cap "li_n370_1960#" "li_n1464_1962#" 26.6615
+cap "CON" "li_1952_n594#" 1064.61
+cap "w_n2796_n910#" "li_n370_1960#" 394.115
+cap "w_n2796_n910#" "li_n2682_n588#" 800.759
+cap "IN" "li_n370_1960#" 28.0828
+cap "li_1952_n594#" "li_870_n592#" 51.7331
+cap "OUT" "li_n1464_1962#" 44.6504
+cap "m1_n2506_1440#" "li_n1464_1962#" 15.5031
+cap "CON" "li_870_n592#" 50.357
+cap "dw_n2796_n910#" "w_n2796_n910#" 33019.4
+cap "li_n2674_1974#" "li_n1464_1962#" 22.8846
+cap "IN" "li_n2682_n588#" 1208.13
+cap "OUT" "w_n2796_n910#" 1572.62
+cap "w_n2796_n910#" "m1_n2506_1440#" 958.292
+cap "w_n2796_n910#" "li_n2674_1974#" 390.488
+cap "li_n2682_n588#" "li_n962_n586#" 31.9553
+cap "IN" "OUT" 520.499
+cap "IN" "m1_n2506_1440#" 214.871
+cap "IN" "li_n2674_1974#" 417.32
+cap "OUT" "li_n962_n586#" 73.9978
+cap "CON" "OUT" 68.2989
+cap "li_n962_n586#" "m1_n2506_1440#" 1.026
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_603_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_445_n1000#" 221.233
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_603_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#" 81.6363
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_445_n1000#" 524.318
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_445_n1000#" "XM4/a_n187_n1000#" 0.374418
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_603_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#" 56.0938
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_445_n1000#" 312.598
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_603_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_445_n1000#" 139.001
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_445_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#" -0.0963075
+cap "XM4/a_129_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_603_n1000#" -0.766215
+cap "XM4/a_129_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#" 111.555
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_603_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#" 123.296
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_445_n1000#" "XM4/a_129_n1000#" 1.51766
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_445_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_603_n1000#" 0.771936
+cap "XM4/a_345_n1097#" "XM4/a_129_n1000#" -3.87307
+cap "XM4/a_287_n1000#" "XM4/a_345_n1097#" 111.122
+cap "XM4/a_287_n1000#" "XM4/a_129_n1000#" 109.997
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_445_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_603_n1000#" -14.5458
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_445_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#" 430.37
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_603_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#" 249.341
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_603_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_445_n1000#" 362.049
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_445_n1000#" "XM4/a_n187_n1000#" 0.322586
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_445_n1000#" 218.256
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_603_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#" 173.075
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#" "XM4/a_129_n1000#" 55.1499
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_603_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_445_n1000#" 0.365206
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_603_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#" 7.80363
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_603_n1000#" "XM4/a_129_n1000#" 192.175
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_445_n1000#" "XM4/a_129_n1000#" 0.581729
+cap "XM4/a_287_n1000#" "XM4/a_129_n1000#" 107.764
+cap "XM4/a_287_n1000#" "XM4/a_345_n1097#" 15.9315
+cap "XM4/a_345_n1097#" "XM4/a_129_n1000#" 261.662
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#" "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_366_n500#" 3.11089
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n953_n1222#" -7.46237
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n953_n1222#" "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_366_n500#" 26.2398
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n953_n1222#" "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_366_n500#" 793.429
+cap "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n953_n1222#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#" 83.782
+cap "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_366_n500#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#" 126.018
+merge "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_50_n500#" "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_n266_n500#" -2065.94 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -101780 -7644 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_n266_n500#" "XM4/a_345_n1097#"
+merge "XM4/a_345_n1097#" "XM4/a_187_n1097#"
+merge "XM4/a_187_n1097#" "XM4/a_29_n1097#"
+merge "XM4/a_29_n1097#" "XM4/a_n129_n1097#"
+merge "XM4/a_n129_n1097#" "XM4/a_n287_n1097#"
+merge "XM4/a_n287_n1097#" "XM4/a_n445_n1097#"
+merge "XM4/a_n445_n1097#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_603_n1000#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_603_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_287_n1000#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_287_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n29_n1000#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n29_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n345_n1000#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n345_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n661_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_366_n500#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_366_n500#" "XM3/a_345_n588#"
+merge "XM3/a_345_n588#" "XM3/a_187_n588#"
+merge "XM3/a_187_n588#" "XM3/a_29_n588#"
+merge "XM3/a_29_n588#" "XM3/a_n129_n588#"
+merge "XM3/a_n129_n588#" "XM3/a_n287_n588#"
+merge "XM3/a_n287_n588#" "XM3/a_n445_n588#"
+merge "XM3/a_n445_n588#" "OUT"
+merge "XM4/a_129_n1000#" "XM4/a_n187_n1000#" -4343.18 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -142416 -15968 -89560 -4768 0 0 0 0 0 0 0 0 0 0
+merge "XM4/a_n187_n1000#" "XM4/a_445_n1000#"
+merge "XM4/a_445_n1000#" "li_1952_n594#"
+merge "li_1952_n594#" "XM4/a_n503_n1000#"
+merge "XM4/a_n503_n1000#" "CON"
+merge "CON" "XM4/w_n703_n1297#"
+merge "XM4/w_n703_n1297#" "li_870_n592#"
+merge "XM4/VSUBS" "VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_266_n588#" "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_108_n588#" -7891.21 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -385272 -28476 -199148 -12128 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_108_n588#" "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_n50_n588#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_n50_n588#" "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_n208_n588#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_n208_n588#" "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_n366_n588#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_n366_n588#" "XM3/a_129_n500#"
+merge "XM3/a_129_n500#" "XM3/a_n187_n500#"
+merge "XM3/a_n187_n500#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_445_n1000#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_445_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_129_n1000#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_129_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n187_n1000#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n187_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n503_n1000#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n503_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n819_n1000#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n819_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_761_n1000#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_761_n1000#" "li_n962_n586#"
+merge "li_n962_n586#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n953_n1222#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n953_n1222#" "li_n2682_n588#"
+merge "li_n2682_n588#" "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_208_n500#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_208_n500#" "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_n108_n500#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_n108_n500#" "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_n424_n500#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_n424_n500#" "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_n558_n722#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_ERS84V_0/a_n558_n722#" "li_n2674_1974#"
+merge "li_n2674_1974#" "XM3/a_n503_n500#"
+merge "XM3/a_n503_n500#" "IN"
+merge "IN" "XM3/a_445_n500#"
+merge "XM3/a_445_n500#" "li_n370_1960#"
+merge "li_n370_1960#" "XM3/a_n637_n722#"
+merge "XM3/a_n637_n722#" "li_n1464_1962#"
+merge "li_n1464_1962#" "w_n2796_n910#"
+merge "XM4/a_287_n1000#" "XM4/a_n29_n1000#" -2350.93 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -100564 -6848 0 0 0 0 0 0 0 0 0 0
+merge "XM4/a_n29_n1000#" "XM4/a_n345_n1000#"
+merge "XM4/a_n345_n1000#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_661_n1088#" "m1_n2514_n770#"
+merge "m1_n2514_n770#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_503_n1088#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_503_n1088#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_345_n1088#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_345_n1088#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_187_n1088#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_187_n1088#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_29_n1088#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_29_n1088#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n129_n1088#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n129_n1088#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n287_n1088#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n287_n1088#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n445_n1088#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n445_n1088#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n603_n1088#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n603_n1088#" "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#"
+merge "sky130_fd_pr__nfet_g5v0d10v5_52J7DW_0/a_n761_n1088#" "XM3/a_287_n500#"
+merge "XM3/a_287_n500#" "XM3/a_n29_n500#"
+merge "XM3/a_n29_n500#" "XM3/a_n345_n500#"
+merge "XM3/a_n345_n500#" "m1_n2506_1440#"

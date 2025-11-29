@@ -1,0 +1,51 @@
+** sch_path: /home/ttuser/Documents/Thesis/Schematic/charge_pump_v1/charge_pump.sch
+.subckt charge_pump CLKA CLKB VIN VOUT
+*.PININFO VIN:I VOUT:B CLKA:I CLKB:I
+XM1 A1 B1 VIN VIN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=150 nf=20 m=1
+XM2 B1 A1 VIN VIN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=150 nf=20 m=1
+XM6 A1 net1 A2 A2 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=300 nf=40 m=1
+XM9 B1 net2 B2 B2 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=300 nf=40 m=1
+XM12 A2 net3 A3 A3 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=300 nf=40 m=1
+XM15 B2 net10 B3 B3 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=300 nf=40 m=1
+XM16 A3 net4 A4 A4 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=300 nf=40 m=1
+XM17 B3 net5 B4 B4 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=300 nf=40 m=1
+XM21 A6 B6 VOUT VOUT sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=300 nf=40 m=1
+XM22 B6 A6 VOUT VOUT sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=300 nf=40 m=1
+XM3 net1 A1 B1 B1 sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=20 nf=1 m=1
+XM4 net1 B2 B3 B3 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=36 nf=1 m=1
+XM5 net2 B1 A1 A1 sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=20 nf=1 m=1
+XM7 net2 A2 A3 A3 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=36 nf=1 m=1
+XM8 net3 A2 B2 B2 sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=20 nf=1 m=1
+XM10 net3 B3 B4 B4 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=36 nf=1 m=1
+XM11 net10 B2 A2 A2 sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=20 nf=1 m=1
+XM13 net10 A3 A4 A4 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=36 nf=1 m=1
+XM14 net4 A3 B3 B3 sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=20 nf=1 m=1
+XM18 net4 B4 B5 B5 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=36 nf=1 m=1
+XM19 net5 B3 A3 A3 sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=20 nf=1 m=1
+XM20 net5 A4 A5 A5 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=36 nf=1 m=1
+XM23 A4 net6 A5 A5 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=300 nf=40 m=1
+XM24 B4 net7 B5 B5 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=300 nf=40 m=1
+XM25 net6 A4 B4 B4 sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=20 nf=1 m=1
+XM26 net6 B5 B6 B6 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=36 nf=1 m=1
+XM27 net7 B4 A4 A4 sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=20 nf=1 m=1
+XM28 net7 A5 A6 A6 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=36 nf=1 m=1
+XM29 A5 net8 A6 A6 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=300 nf=40 m=1
+XM30 B5 net9 B6 B6 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=300 nf=40 m=1
+XM31 net8 A5 B5 B5 sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=20 nf=1 m=1
+XM32 net8 B6 A6 A6 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=36 nf=1 m=1
+XM33 net9 B5 A5 A5 sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=20 nf=1 m=1
+XM34 net9 A6 B6 B6 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=36 nf=1 m=1
+XC1 A1 CLKA sky130_fd_pr__cap_mim_m3_1 W=230 L=230 m=1
+XC2 B1 CLKB sky130_fd_pr__cap_mim_m3_1 W=230 L=230 m=1
+XC3 A2 CLKB sky130_fd_pr__cap_mim_m3_1 W=230 L=230 m=1
+XC4 B2 CLKA sky130_fd_pr__cap_mim_m3_1 W=230 L=230 m=1
+XC5 A3 CLKA sky130_fd_pr__cap_mim_m3_1 W=230 L=230 m=1
+XC6 B3 CLKB sky130_fd_pr__cap_mim_m3_1 W=230 L=230 m=1
+XC8 A4 CLKB sky130_fd_pr__cap_mim_m3_1 W=230 L=230 m=1
+XC9 B4 CLKA sky130_fd_pr__cap_mim_m3_1 W=230 L=230 m=1
+XC10 A5 CLKA sky130_fd_pr__cap_mim_m3_1 W=230 L=230 m=1
+XC11 B5 CLKB sky130_fd_pr__cap_mim_m3_1 W=230 L=230 m=1
+XC12 A6 CLKB sky130_fd_pr__cap_mim_m3_1 W=230 L=230 m=1
+XC13 B6 CLKA sky130_fd_pr__cap_mim_m3_1 W=230 L=230 m=1
+.ends
+.end

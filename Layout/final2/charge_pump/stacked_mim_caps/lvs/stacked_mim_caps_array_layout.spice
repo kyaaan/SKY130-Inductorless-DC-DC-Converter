@@ -1,0 +1,50 @@
+* NGSPICE file created from stacked_mim_caps_array.ext - technology: sky130A
+
+.subckt stacked_mim_caps top bottom
+X0 top bottom sky130_fd_pr__cap_mim_m3_1 l=25 w=25
+X1 bottom top sky130_fd_pr__cap_mim_m3_2 l=25 w=25
+.ends
+
+.subckt stacked_mim_caps_array bottom top
+Xstacked_mim_caps_7 top bottom stacked_mim_caps
+Xstacked_mim_caps_9 top bottom stacked_mim_caps
+Xstacked_mim_caps_8 top bottom stacked_mim_caps
+Xstacked_mim_caps_30 top bottom stacked_mim_caps
+Xstacked_mim_caps_31 top bottom stacked_mim_caps
+Xstacked_mim_caps_20 top bottom stacked_mim_caps
+Xstacked_mim_caps_32 top bottom stacked_mim_caps
+Xstacked_mim_caps_21 top bottom stacked_mim_caps
+Xstacked_mim_caps_10 top bottom stacked_mim_caps
+Xstacked_mim_caps_33 top bottom stacked_mim_caps
+Xstacked_mim_caps_22 top bottom stacked_mim_caps
+Xstacked_mim_caps_11 top bottom stacked_mim_caps
+Xstacked_mim_caps_34 top bottom stacked_mim_caps
+Xstacked_mim_caps_23 top bottom stacked_mim_caps
+Xstacked_mim_caps_12 top bottom stacked_mim_caps
+Xstacked_mim_caps_35 top bottom stacked_mim_caps
+Xstacked_mim_caps_24 top bottom stacked_mim_caps
+Xstacked_mim_caps_13 top bottom stacked_mim_caps
+Xstacked_mim_caps_36 top bottom stacked_mim_caps
+Xstacked_mim_caps_25 top bottom stacked_mim_caps
+Xstacked_mim_caps_14 top bottom stacked_mim_caps
+Xstacked_mim_caps_37 top bottom stacked_mim_caps
+Xstacked_mim_caps_26 top bottom stacked_mim_caps
+Xstacked_mim_caps_15 top bottom stacked_mim_caps
+Xstacked_mim_caps_16 top bottom stacked_mim_caps
+Xstacked_mim_caps_38 top bottom stacked_mim_caps
+Xstacked_mim_caps_39 top bottom stacked_mim_caps
+Xstacked_mim_caps_28 top bottom stacked_mim_caps
+Xstacked_mim_caps_27 top bottom stacked_mim_caps
+Xstacked_mim_caps_17 top bottom stacked_mim_caps
+Xstacked_mim_caps_29 top bottom stacked_mim_caps
+Xstacked_mim_caps_18 top bottom stacked_mim_caps
+Xstacked_mim_caps_0 top bottom stacked_mim_caps
+Xstacked_mim_caps_19 top bottom stacked_mim_caps
+Xstacked_mim_caps_1 top bottom stacked_mim_caps
+Xstacked_mim_caps_2 top bottom stacked_mim_caps
+Xstacked_mim_caps_3 top bottom stacked_mim_caps
+Xstacked_mim_caps_4 top bottom stacked_mim_caps
+Xstacked_mim_caps_5 top bottom stacked_mim_caps
+Xstacked_mim_caps_6 top bottom stacked_mim_caps
+.ends
+

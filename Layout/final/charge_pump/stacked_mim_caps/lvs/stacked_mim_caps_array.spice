@@ -1,0 +1,6 @@
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/stacked_mim_caps/stacked_mim_caps.sch
+.subckt stacked_mim_caps top bottom
+*.PININFO top:B bottom:B
+XC10 top bottom sky130_fd_pr__cap_mim_m3_1 W=25 L=25 MF=40 m=40
+XC7 bottom top sky130_fd_pr__cap_mim_m3_2 W=25 L=25 MF=40 m=40
+.ends

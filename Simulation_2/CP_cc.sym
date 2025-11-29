@@ -1,0 +1,25 @@
+v {xschem version=3.4.8RC file_version=1.2}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=x1"
+}
+V {}
+S {}
+F {}
+E {}
+L 4 10 50 30 50 {}
+L 4 10 90 30 90 {}
+L 4 140 50 160 50 {}
+L 4 120 120 120 140 {}
+B 5 7.5 47.5 12.5 52.5 {name=CCout dir=in}
+B 5 7.5 87.5 12.5 92.5 {name=CCcon dir=in}
+B 5 157.5 47.5 162.5 52.5 {name=OUT dir=out}
+B 5 117.5 137.5 122.5 142.5 {name=CCclk2 dir=in}
+P 4 5 140 40 30 40 30 120 140 120 140 40 {}
+T {@symname} 24.5 4 0 0 0.3 0.3 {}
+T {@name} 35 128 0 0 0.2 0.2 {}
+T {CCout} 35 46 0 0 0.2 0.2 {}
+T {CCcon} 35 86 0 0 0.2 0.2 {}
+T {OUT} 105 46 0 0 0.2 0.2 {}
+T {CCclk2} 95 106 0 0 0.2 0.2 {}

@@ -1,0 +1,50 @@
+** sch_path: /foss/designs/charge_pump_thesis/FINAL SUBMISSION/tb_Runs/tb_FINAL_1.sch
+**.subckt tb_FINAL_1
+x1 Vout Vinm Vinp Vin Vss charge_pump_reg
+VIN net2 GND 1.15
+Vss Vss GND 0
+Vmeas net2 Vin 0
+.save i(vmeas)
+C7 Vout GND 250p m=1
+RLOAD Vout Vinp 800k m=1
+VLOAD Vout net1 0
+RLOAD1 Vinp GND 200k m=1
+VIN1 net3 GND 1
+Vmeas1 net3 Vinm 0
+.save i(vmeas1)
+RLOAD2 net1 GND 5k m=1
+**** begin user architecture code
+
+* Output power (average of instantaneous V*I)
+
+.include /foss/designs/charge_pump_thesis/Layout/final2/charge_pump_reg_postlayout.spice
+
+.measure tran Pout_avg AVG PAR('V(VOUT) * -I(VLOAD)') FROM=8u TO=10u
+
+* Inputs
+.measure tran Pin_avg    AVG PAR('V(VIN)  * -I(VIN)')    FROM=8u TO=10u
+
+.measure tran ETA PARAM = 'Pout_avg / ( Pin_avg)'
+
+.measure tran VOUT_avg AVG V(VOUT) FROM=8u TO=10u
+
+.control
+  tran 0.1n 10u uic
+  plot V(VOUT)
+<<<<<<< HEAD
+
+=======
+>>>>>> 263a745 (Post Layout FF Corner)
+
+  set wr_singlescale
+  set wr_vecnames
+  wrdata Combined_postlayout_1v1_5.csv Vout i(vload) Vin i(Vin) vinp vinm
+.endc
+
+.save all
+
+.lib /foss/pdks/sky130A/libs.tech/combined/sky130.lib.spice ff
+**** end user architecture code
+**.ends
+.GLOBAL GND
+.end

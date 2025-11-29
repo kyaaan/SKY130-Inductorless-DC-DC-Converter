@@ -1,0 +1,35 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1758991198
+<< checkpaint >>
+rect 2390 -1550 6888 3486
+<< error_s >>
+rect 1252 1451 1310 1567
+rect 1186 -29 1310 1451
+rect 1386 137 1397 1567
+rect 2468 1255 2526 1407
+rect 1186 -65 1299 -29
+rect 1252 -83 1299 -65
+rect 2509 -94 2526 1255
+rect 2527 1255 2592 1291
+rect 2527 1197 2678 1255
+rect 2527 -94 2621 1197
+rect 2527 -160 2592 -94
+use sky130_fd_pr__nfet_g5v0d10v5_52J7DW  XM1
+timestamp 0
+transform 1 0 4639 0 1 968
+box -989 -1258 989 1258
+use sky130_fd_pr__nfet_g5v0d10v5_ERS84V  XM2
+timestamp 0
+transform 1 0 3121 0 1 533
+box -594 -758 594 758
+use sky130_fd_pr__nfet_g5v0d10v5_KUKVJU  XM3
+timestamp 0
+transform 1 0 608 0 1 693
+box -673 -758 673 758
+use sky130_fd_pr__pfet_g5v0d10v5_TUNYG9  XM4
+timestamp 0
+transform 1 0 1889 0 1 1137
+box -703 -1297 703 1297
+<< end >>

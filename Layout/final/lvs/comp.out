@@ -1,0 +1,510 @@
+
+Circuit 1 cell sky130_fd_pr__nfet_01v8 and Circuit 2 cell sky130_fd_pr__nfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_01v8         |Circuit 2: sky130_fd_pr__nfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_01v8 and sky130_fd_pr__nfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__pfet_01v8 and Circuit 2 cell sky130_fd_pr__pfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pfet_01v8         |Circuit 2: sky130_fd_pr__pfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pfet_01v8 and sky130_fd_pr__pfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__cap_mim_m3_1 and Circuit 2 cell sky130_fd_pr__cap_mim_m3_1 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_1 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__cap_mim_m3_1      |Circuit 2: sky130_fd_pr__cap_mim_m3_1      
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__cap_mim_m3_1 and sky130_fd_pr__cap_mim_m3_1 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__cap_mim_m3_2 and Circuit 2 cell sky130_fd_pr__cap_mim_m3_2 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_2 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__cap_mim_m3_2      |Circuit 2: sky130_fd_pr__cap_mim_m3_2      
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__cap_mim_m3_2 and sky130_fd_pr__cap_mim_m3_2 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__nfet_g5v0d10v5 and Circuit 2 cell sky130_fd_pr__nfet_g5v0d10v5 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_g5v0d10v5 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_g5v0d10v5 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_g5v0d10v5    |Circuit 2: sky130_fd_pr__nfet_g5v0d10v5    
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_g5v0d10v5 and sky130_fd_pr__nfet_g5v0d10v5 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__pfet_g5v0d10v5 and Circuit 2 cell sky130_fd_pr__pfet_g5v0d10v5 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_g5v0d10v5 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_g5v0d10v5 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pfet_g5v0d10v5    |Circuit 2: sky130_fd_pr__pfet_g5v0d10v5    
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pfet_g5v0d10v5 and sky130_fd_pr__pfet_g5v0d10v5 are equivalent.
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_BX2BHM in circuit NAND (0)(2 instances)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_9DT9KF in circuit NAND (0)(2 instances)
+
+Subcircuit summary:
+Circuit 1: NAND                            |Circuit 2: NAND                            
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8 (2)                |sky130_fd_pr__pfet_01v8 (2)                
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely with property errors.
+sky130_fd_pr__nfet_01v8_9DT9KF_1/sky130_fd_pr__nfet_01v8:0 vs. sky130_fd_pr__nfet_01v8:M4:
+ w circuit1: 2   circuit2: 1   (delta=66.7%, cutoff=1%)
+sky130_fd_pr__nfet_01v8_9DT9KF_0/sky130_fd_pr__nfet_01v8:0 vs. sky130_fd_pr__nfet_01v8:M3:
+ w circuit1: 2   circuit2: 1   (delta=66.7%, cutoff=1%)
+sky130_fd_pr__pfet_01v8_BX2BHM:XM1/sky130_fd_pr__pfet_01v8:0 vs. sky130_fd_pr__pfet_01v8:M1:
+ w circuit1: 2   circuit2: 1   (delta=66.7%, cutoff=1%)
+sky130_fd_pr__pfet_01v8_BX2BHM:XM2/sky130_fd_pr__pfet_01v8:0 vs. sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 2   circuit2: 1   (delta=66.7%, cutoff=1%)
+
+Subcircuit pins:
+Circuit 1: NAND                            |Circuit 2: NAND                            
+-------------------------------------------|-------------------------------------------
+VDDPIN                                     |VDDPIN                                     
+B                                          |B                                          
+A                                          |A                                          
+Y                                          |Y                                          
+VSUBS                                      |VSSPIN **Mismatch**                        
+---------------------------------------------------------------------------------------
+Cell pin lists for NAND and NAND altered to match.
+Device classes NAND and NAND are equivalent.
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_ACQTMB in circuit INVERTER (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_MAFYDU in circuit INVERTER (0)(1 instance)
+
+Subcircuit summary:
+Circuit 1: INVERTER                        |Circuit 2: INVERTER                        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (1)                |sky130_fd_pr__nfet_01v8 (1)                
+sky130_fd_pr__pfet_01v8 (1)                |sky130_fd_pr__pfet_01v8 (1)                
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: INVERTER                        |Circuit 2: INVERTER                        
+-------------------------------------------|-------------------------------------------
+y                                          |y                                          
+x                                          |x                                          
+VSUBS                                      |VSSPIN **Mismatch**                        
+VDDPIN                                     |VDDPIN                                     
+---------------------------------------------------------------------------------------
+Cell pin lists for INVERTER and INVERTER altered to match.
+Device classes INVERTER and INVERTER are equivalent.
+Flattening unmatched subcell sky130_fd_pr__nfet_g5v0d10v5_52J7DW in circuit first_last (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__nfet_g5v0d10v5_KUKVJU in circuit first_last (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__pfet_g5v0d10v5_TUNYG9 in circuit first_last (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__nfet_g5v0d10v5_ERS84V in circuit first_last (0)(1 instance)
+
+Class first_last (0):  Merged 23 parallel devices.
+Subcircuit summary:
+Circuit 1: first_last                      |Circuit 2: first_last                      
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_g5v0d10v5 (21->3)       |sky130_fd_pr__nfet_g5v0d10v5 (3)           
+sky130_fd_pr__pfet_g5v0d10v5 (6->1)        |sky130_fd_pr__pfet_g5v0d10v5 (1)           
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: first_last                      |Circuit 2: first_last                      
+-------------------------------------------|-------------------------------------------
+CON                                        |CON                                        
+OUT                                        |OUT                                        
+IN                                         |IN                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes first_last and first_last are equivalent.
+Flattening unmatched subcell sky130_fd_pr__nfet_g5v0d10v5_52J7DW in circuit middle (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__nfet_g5v0d10v5_ERS84V in circuit middle (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__nfet_g5v0d10v5_8UU7FS in circuit middle (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__pfet_g5v0d10v5_TCEKZB in circuit middle (0)(1 instance)
+
+Class middle (0):  Merged 21 parallel devices.
+Subcircuit summary:
+Circuit 1: middle                          |Circuit 2: middle                          
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_g5v0d10v5 (20->3)       |sky130_fd_pr__nfet_g5v0d10v5 (3)           
+sky130_fd_pr__pfet_g5v0d10v5 (5->1)        |sky130_fd_pr__pfet_g5v0d10v5 (1)           
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: middle                          |Circuit 2: middle                          
+-------------------------------------------|-------------------------------------------
+CON                                        |CON                                        
+OUT                                        |OUT                                        
+IN                                         |IN                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes middle and middle are equivalent.
+Flattening unmatched subcell sky130_fd_pr__nfet_g5v0d10v5_ANGSNE in circuit cc_output (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__pfet_g5v0d10v5_RSF3XT in circuit cc_output (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__pfet_g5v0d10v5_QUC9MY in circuit cc_output (0)(1 instance)
+
+Class cc_output (0):  Merged 49 parallel devices.
+Subcircuit summary:
+Circuit 1: cc_output                       |Circuit 2: cc_output                       
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_g5v0d10v5 (8->1)        |sky130_fd_pr__nfet_g5v0d10v5 (1)           
+sky130_fd_pr__pfet_g5v0d10v5 (44->2)       |sky130_fd_pr__pfet_g5v0d10v5 (5->2)        
+Number of devices: 3                       |Number of devices: 3                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: cc_output                       |Circuit 2: cc_output                       
+-------------------------------------------|-------------------------------------------
+CCout                                      |CCout                                      
+CCclk2                                     |CCclk2                                     
+CCcon                                      |CCcon                                      
+OUT                                        |OUT                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes cc_output and cc_output are equivalent.
+Flattening unmatched subcell inverter_2 in circuit NOC (0)(8 instances)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_LELCNA in circuit NOC (0)(8 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_CNF2ZZ in circuit NOC (0)(8 instances)
+Flattening unmatched subcell nand_1 in circuit NOC (0)(2 instances)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_VGBCXC in circuit NOC (0)(4 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_Y6DCL2 in circuit NOC (0)(4 instances)
+Flattening unmatched subcell inverter_1 in circuit NOC (0)(2 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_Y6DCL2 in circuit NOC (0)(2 instances)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_TUFCW8 in circuit NOC (0)(2 instances)
+
+Flattening instances of NAND in cell NOC (1) makes a better match
+Flattening instances of INVERTER in cell NOC (1) makes a better match
+Making another compare attempt.
+
+Subcircuit summary:
+Circuit 1: NOC                             |Circuit 2: NOC                             
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (14)               |sky130_fd_pr__nfet_01v8 (14)               
+sky130_fd_pr__pfet_01v8 (14)               |sky130_fd_pr__pfet_01v8 (14)               
+Number of devices: 28                      |Number of devices: 28                      
+Number of nets: 17                         |Number of nets: 17                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely with property errors.
+nand_1_0//sky130_fd_pr__pfet_01v8_Y6DCL2_0/sky130_fd_pr__pfet_01v8:0 vs. NAND:3/sky130_fd_pr__pfet_01v8:M1:
+ l circuit1: 0.15   circuit2: 0.35   (delta=80%, cutoff=1%)
+ w circuit1: 1.2   circuit2: 1   (delta=18.2%, cutoff=1%)
+nand_1_1//sky130_fd_pr__pfet_01v8_Y6DCL2_1/sky130_fd_pr__pfet_01v8:0 vs. NAND:4/sky130_fd_pr__pfet_01v8:M2:
+ l circuit1: 0.15   circuit2: 0.35   (delta=80%, cutoff=1%)
+ w circuit1: 1.2   circuit2: 1   (delta=18.2%, cutoff=1%)
+nand_1_1//sky130_fd_pr__pfet_01v8_Y6DCL2_0/sky130_fd_pr__pfet_01v8:0 vs. NAND:4/sky130_fd_pr__pfet_01v8:M1:
+ l circuit1: 0.15   circuit2: 0.35   (delta=80%, cutoff=1%)
+ w circuit1: 1.2   circuit2: 1   (delta=18.2%, cutoff=1%)
+nand_1_0//sky130_fd_pr__pfet_01v8_Y6DCL2_1/sky130_fd_pr__pfet_01v8:0 vs. NAND:3/sky130_fd_pr__pfet_01v8:M2:
+ l circuit1: 0.15   circuit2: 0.35   (delta=80%, cutoff=1%)
+ w circuit1: 1.2   circuit2: 1   (delta=18.2%, cutoff=1%)
+inverter_1_0//sky130_fd_pr__pfet_01v8_Y6DCL2_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:1/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 1.2   circuit2: 2   (delta=50%, cutoff=1%)
+inverter_2_4//sky130_fd_pr__pfet_01v8_CNF2ZZ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:5/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 1   circuit2: 2   (delta=66.7%, cutoff=1%)
+inverter_2_0//sky130_fd_pr__pfet_01v8_CNF2ZZ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:7/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 1   circuit2: 2   (delta=66.7%, cutoff=1%)
+inverter_2_5//sky130_fd_pr__pfet_01v8_CNF2ZZ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:6/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 1   circuit2: 2   (delta=66.7%, cutoff=1%)
+inverter_2_1//sky130_fd_pr__pfet_01v8_CNF2ZZ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:8/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 1   circuit2: 2   (delta=66.7%, cutoff=1%)
+inverter_1_1//sky130_fd_pr__pfet_01v8_Y6DCL2_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:2/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 1.2   circuit2: 2   (delta=50%, cutoff=1%)
+inverter_2_6//sky130_fd_pr__pfet_01v8_CNF2ZZ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:9/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 1   circuit2: 2   (delta=66.7%, cutoff=1%)
+inverter_2_2//sky130_fd_pr__pfet_01v8_CNF2ZZ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:11/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 1   circuit2: 2   (delta=66.7%, cutoff=1%)
+inverter_2_7//sky130_fd_pr__pfet_01v8_CNF2ZZ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:10/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 1   circuit2: 2   (delta=66.7%, cutoff=1%)
+inverter_2_3//sky130_fd_pr__pfet_01v8_CNF2ZZ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:12/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 1   circuit2: 2   (delta=66.7%, cutoff=1%)
+nand_1_0//sky130_fd_pr__nfet_01v8_VGBCXC_0/sky130_fd_pr__nfet_01v8:0 vs. NAND:3/sky130_fd_pr__nfet_01v8:M3:
+ w circuit1: 0.84   circuit2: 1   (delta=17.4%, cutoff=1%)
+nand_1_1//sky130_fd_pr__nfet_01v8_VGBCXC_0/sky130_fd_pr__nfet_01v8:0 vs. NAND:4/sky130_fd_pr__nfet_01v8:M3:
+ w circuit1: 0.84   circuit2: 1   (delta=17.4%, cutoff=1%)
+nand_1_1//sky130_fd_pr__nfet_01v8_VGBCXC_1/sky130_fd_pr__nfet_01v8:0 vs. NAND:4/sky130_fd_pr__nfet_01v8:M4:
+ w circuit1: 0.84   circuit2: 1   (delta=17.4%, cutoff=1%)
+nand_1_0//sky130_fd_pr__nfet_01v8_VGBCXC_1/sky130_fd_pr__nfet_01v8:0 vs. NAND:3/sky130_fd_pr__nfet_01v8:M4:
+ w circuit1: 0.84   circuit2: 1   (delta=17.4%, cutoff=1%)
+inverter_1_0//sky130_fd_pr__nfet_01v8_TUFCW8_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:1/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 0.84   circuit2: 1   (delta=17.4%, cutoff=1%)
+inverter_2_4//sky130_fd_pr__nfet_01v8_LELCNA_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:5/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 0.42   circuit2: 1   (delta=81.7%, cutoff=1%)
+inverter_2_0//sky130_fd_pr__nfet_01v8_LELCNA_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:7/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 0.42   circuit2: 1   (delta=81.7%, cutoff=1%)
+inverter_2_5//sky130_fd_pr__nfet_01v8_LELCNA_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:6/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 0.42   circuit2: 1   (delta=81.7%, cutoff=1%)
+inverter_2_1//sky130_fd_pr__nfet_01v8_LELCNA_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:8/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 0.42   circuit2: 1   (delta=81.7%, cutoff=1%)
+inverter_1_1//sky130_fd_pr__nfet_01v8_TUFCW8_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:2/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 0.84   circuit2: 1   (delta=17.4%, cutoff=1%)
+inverter_2_6//sky130_fd_pr__nfet_01v8_LELCNA_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:9/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 0.42   circuit2: 1   (delta=81.7%, cutoff=1%)
+inverter_2_2//sky130_fd_pr__nfet_01v8_LELCNA_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:11/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 0.42   circuit2: 1   (delta=81.7%, cutoff=1%)
+inverter_2_7//sky130_fd_pr__nfet_01v8_LELCNA_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:10/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 0.42   circuit2: 1   (delta=81.7%, cutoff=1%)
+inverter_2_3//sky130_fd_pr__nfet_01v8_LELCNA_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:12/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 0.42   circuit2: 1   (delta=81.7%, cutoff=1%)
+
+Subcircuit pins:
+Circuit 1: NOC                             |Circuit 2: NOC                             
+-------------------------------------------|-------------------------------------------
+In                                         |In                                         
+CLKA                                       |CLKA                                       
+CLKB                                       |CLKB                                       
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes NOC and NOC are equivalent.
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_QV9AKQ in circuit POWERBUFFER (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_QMVBKQ in circuit POWERBUFFER (0)(3 instances)
+Flattening unmatched subcell inv_3 in circuit POWERBUFFER (0)(4 instances)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_HAZST4 in circuit POWERBUFFER (0)(4 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_69KLJH in circuit POWERBUFFER (0)(4 instances)
+Flattening unmatched subcell inv_1 in circuit POWERBUFFER (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_ZVGUWA in circuit POWERBUFFER (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_U5N683 in circuit POWERBUFFER (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_X29K25 in circuit POWERBUFFER (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_F2NHG7 in circuit POWERBUFFER (0)(3 instances)
+Flattening unmatched subcell inv_4 in circuit POWERBUFFER (0)(2 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_HNA5WZ in circuit POWERBUFFER (0)(2 instances)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_8WGCGU in circuit POWERBUFFER (0)(2 instances)
+Flattening unmatched subcell inv_2 in circuit POWERBUFFER (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_7265WZ in circuit POWERBUFFER (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_TGBCXP in circuit POWERBUFFER (0)(1 instance)
+
+Flattening instances of INVERTER in cell POWERBUFFER (1) makes a better match
+Making another compare attempt.
+
+Class POWERBUFFER (0):  Merged 72 parallel devices.
+Subcircuit summary:
+Circuit 1: POWERBUFFER                     |Circuit 2: POWERBUFFER                     
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8 (48->12)           |sky130_fd_pr__pfet_01v8 (12)               
+sky130_fd_pr__nfet_01v8 (48->12)           |sky130_fd_pr__nfet_01v8 (12)               
+Number of devices: 24                      |Number of devices: 24                      
+Number of nets: 16                         |Number of nets: 16                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely with property errors.
+inv_3_1//sky130_fd_pr__nfet_01v8_HAZST4_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:3/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 16   circuit2: 1   (delta=176%, cutoff=1%)
+inv_3_0//sky130_fd_pr__nfet_01v8_HAZST4_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:7/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 16   circuit2: 1   (delta=176%, cutoff=1%)
+inv_3_3//sky130_fd_pr__nfet_01v8_HAZST4_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:4/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 16   circuit2: 1   (delta=176%, cutoff=1%)
+inv_3_2//sky130_fd_pr__nfet_01v8_HAZST4_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:2/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 16   circuit2: 1   (delta=176%, cutoff=1%)
+inv_2_0//sky130_fd_pr__nfet_01v8_TGBCXP_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:1/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 4   circuit2: 1   (delta=120%, cutoff=1%)
+inv_1_0//sky130_fd_pr__nfet_01v8_ZVGUWA_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:8/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 2   circuit2: 1   (delta=66.7%, cutoff=1%)
+inv_4_1//sky130_fd_pr__nfet_01v8_8WGCGU_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:6/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 8   circuit2: 1   (delta=156%, cutoff=1%)
+inv_4_0//sky130_fd_pr__nfet_01v8_8WGCGU_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:5/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 8   circuit2: 1   (delta=156%, cutoff=1%)
+inv_3_1//sky130_fd_pr__pfet_01v8_69KLJH_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:3/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 32   circuit2: 2   (delta=176%, cutoff=1%)
+inv_3_0//sky130_fd_pr__pfet_01v8_69KLJH_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:7/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 32   circuit2: 2   (delta=176%, cutoff=1%)
+inv_3_3//sky130_fd_pr__pfet_01v8_69KLJH_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:4/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 32   circuit2: 2   (delta=176%, cutoff=1%)
+inv_3_2//sky130_fd_pr__pfet_01v8_69KLJH_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:2/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 32   circuit2: 2   (delta=176%, cutoff=1%)
+inv_2_0//sky130_fd_pr__pfet_01v8_7265WZ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:1/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 8   circuit2: 2   (delta=120%, cutoff=1%)
+inv_1_0//sky130_fd_pr__pfet_01v8_U5N683_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:8/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 4   circuit2: 2   (delta=66.7%, cutoff=1%)
+inv_4_1//sky130_fd_pr__pfet_01v8_HNA5WZ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:6/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 16   circuit2: 2   (delta=156%, cutoff=1%)
+inv_4_0//sky130_fd_pr__pfet_01v8_HNA5WZ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:5/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 16   circuit2: 2   (delta=156%, cutoff=1%)
+
+Subcircuit pins:
+Circuit 1: POWERBUFFER                     |Circuit 2: POWERBUFFER                     
+-------------------------------------------|-------------------------------------------
+VOUT                                       |VOUT                                       
+VIN                                        |VIN                                        
+VSUBS                                      |VSSPIN **Mismatch**                        
+VCCPIN                                     |VCCPIN                                     
+---------------------------------------------------------------------------------------
+Cell pin lists for POWERBUFFER and POWERBUFFER altered to match.
+Device classes POWERBUFFER and POWERBUFFER are equivalent.
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_KS77BF in circuit single_stage_comparator (0)(2 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_9WV6P8 in circuit single_stage_comparator (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_9DT9KF in circuit single_stage_comparator (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_WY8YY9 in circuit single_stage_comparator (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_2LRMWB in circuit single_stage_comparator (0)(2 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_AS8FFY in circuit single_stage_comparator (0)(2 instances)
+
+Subcircuit summary:
+Circuit 1: single_stage_comparator         |Circuit 2: single_stage_comparator         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (5)                |sky130_fd_pr__nfet_01v8 (5)                
+sky130_fd_pr__pfet_01v8 (4)                |sky130_fd_pr__pfet_01v8 (4)                
+Number of devices: 9                       |Number of devices: 9                       
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: single_stage_comparator         |Circuit 2: single_stage_comparator         
+-------------------------------------------|-------------------------------------------
+Vinp                                       |Vinp                                       
+Vinm                                       |Vinm                                       
+Vbias                                      |Vbias                                      
+Vout                                       |Vout                                       
+Vdd                                        |Vdd                                        
+Vss                                        |Vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes single_stage_comparator and single_stage_comparator are equivalent.
+Flattening unmatched subcell stacked_mim_caps_array in circuit Charge_Pump_Max_Eff (0)(8 instances)
+Flattening unmatched subcell stacked_mim_caps in circuit Charge_Pump_Max_Eff (0)(320 instances)
+
+Class Charge_Pump_Max_Eff (0):  Merged 624 parallel devices.
+Subcircuit summary:
+Circuit 1: Charge_Pump_Max_Eff             |Circuit 2: Charge_Pump_Max_Eff             
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__cap_mim_m3_1 (320->8)        |sky130_fd_pr__cap_mim_m3_1 (320->8)        
+sky130_fd_pr__cap_mim_m3_2 (320->8)        |sky130_fd_pr__cap_mim_m3_2 (320->8)        
+first_last (2)                             |first_last (2)                             
+middle (3)                                 |middle (3)                                 
+cc_output (1)                              |cc_output (1)                              
+Number of devices: 22                      |Number of devices: 22                      
+Number of nets: 13                         |Number of nets: 13                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely with port errors.
+
+Subcircuit pins:
+Circuit 1: Charge_Pump_Max_Eff             |Circuit 2: Charge_Pump_Max_Eff             
+-------------------------------------------|-------------------------------------------
+cc_output_0/OUT                            |Vout **Mismatch**                          
+Vin                                        |Vin                                        
+CLKB                                       |CLKB                                       
+middle_2/CON                               |(no pin, node is net4)                     
+middle_1/IN                                |(no pin, node is net1)                     
+middle_2/IN                                |(no pin, node is net2)                     
+middle_2/OUT                               |(no pin, node is net3)                     
+CLKA                                       |CLKA                                       
+middle_0/IN                                |(no pin, node is net6)                     
+---------------------------------------------------------------------------------------
+Cell pin lists for Charge_Pump_Max_Eff and Charge_Pump_Max_Eff altered to match.
+Device classes Charge_Pump_Max_Eff and Charge_Pump_Max_Eff are equivalent.
+Flattening unmatched subcell sky130_fd_pr__cap_mim_m3_1_FN2JLY in circuit ring_oscillator (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__cap_mim_m3_1_FGZHLY in circuit ring_oscillator (0)(1 instance)
+
+Subcircuit summary:
+Circuit 1: ring_oscillator                 |Circuit 2: ring_oscillator                 
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__cap_mim_m3_1 (5)             |sky130_fd_pr__cap_mim_m3_1 (5)             
+NOC (1)                                    |NOC (1)                                    
+NAND (1)                                   |NAND (1)                                   
+INVERTER (4)                               |INVERTER (4)                               
+Number of devices: 11                      |Number of devices: 11                      
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely with property errors.
+Circuit 2 ring_oscillator instance INVERTER:4 property "LenP" has no match in circuit 1.
+Circuit 2 ring_oscillator instance INVERTER:3 property "LenP" has no match in circuit 1.
+Circuit 2 ring_oscillator instance INVERTER:2 property "LenP" has no match in circuit 1.
+Circuit 2 ring_oscillator instance INVERTER:5 property "LenP" has no match in circuit 1.
+Circuit 2 ring_oscillator instance NAND:1 property "LenP" has no match in circuit 1.
+
+Subcircuit pins:
+Circuit 1: ring_oscillator                 |Circuit 2: ring_oscillator                 
+-------------------------------------------|-------------------------------------------
+En                                         |En                                         
+CLKB                                       |CLKB                                       
+CLKA                                       |CLKA                                       
+Vdd                                        |Vdd                                        
+Vss                                        |Vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes ring_oscillator and ring_oscillator are equivalent.
+
+Subcircuit summary:
+Circuit 1: charge_pump_reg                 |Circuit 2: charge_pump_reg                 
+-------------------------------------------|-------------------------------------------
+POWERBUFFER (2)                            |POWERBUFFER (2)                            
+single_stage_comparator (1)                |single_stage_comparator (1)                
+Charge_Pump_Max_Eff (1)                    |Charge_Pump_Max_Eff (1)                    
+ring_oscillator (1)                        |ring_oscillator (1)                        
+Number of devices: 5                       |Number of devices: 5                       
+Number of nets: 16                         |Number of nets: 16                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: charge_pump_reg                 |Circuit 2: charge_pump_reg                 
+-------------------------------------------|-------------------------------------------
+Vout                                       |Vout                                       
+Vinm                                       |Vinm                                       
+Vinp                                       |Vinp                                       
+Vbias                                      |Vbias                                      
+Vss                                        |Vss                                        
+Vin                                        |Vin                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes charge_pump_reg and charge_pump_reg are equivalent.
+
+Final result: Circuits match uniquely.
+.
+
+The following cells had property errors:
+ NAND
+ NOC
+ POWERBUFFER
+ ring_oscillator

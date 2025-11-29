@@ -1,0 +1,28 @@
+v {xschem version=3.4.5 file_version=1.2
+}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=X1"}
+V {}
+S {type=subcircuit
+format="@name @pinlist @symname"
+template="name=X1"}
+E {}
+L 4 0 -70 0 -10 {}
+L 4 180 -70 180 -10 {}
+L 4 0 -10 180 -10 {}
+L 4 0 -70 180 -70 {}
+B 5 -2.5 -52.5 2.5 -47.5 {name=Vdd
+dir=in}
+B 5 -2.5 -22.5 2.5 -17.5 {name=Vss
+dir=in}
+B 5 177.5 -52.5 182.5 -47.5 {name=CLKA
+dir=out}
+B 5 177.5 -22.5 182.5 -17.5 {name=CLKB
+dir=out}
+T {CLKA} 140 -60 0 0 0.2 0.2 {}
+T {CLKB} 140 -30 0 0 0.2 0.2 {}
+T {Vss} 10 -30 0 0 0.2 0.2 {}
+T {Vdd} 10 -60 0 0 0.2 0.2 {}
+T {@name} 65 -86 0 0 0.2 0.2 {}

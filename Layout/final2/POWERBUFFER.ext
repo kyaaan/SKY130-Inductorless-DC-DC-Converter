@@ -1,0 +1,1497 @@
+timestamp 1760527684
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use sky130_fd_pr__nfet_01v8_4RF2RR sky130_fd_pr__nfet_01v8_4RF2RR_0 1 0 7727 0 1 -6797
+use sky130_fd_pr__nfet_01v8_LELCNA sky130_fd_pr__nfet_01v8_LELCNA_0 1 0 1591 0 1 -6755
+use sky130_fd_pr__nfet_01v8_LELCNA sky130_fd_pr__nfet_01v8_LELCNA_1 1 0 1591 0 1 -7255
+use sky130_fd_pr__nfet_01v8_LELCNA sky130_fd_pr__nfet_01v8_LELCNA_2 1 0 1591 0 1 -6255
+use sky130_fd_pr__nfet_01v8_LELCNA sky130_fd_pr__nfet_01v8_LELCNA_3 1 0 1591 0 1 -5228
+use sky130_fd_pr__pfet_01v8_QVWFKQ sky130_fd_pr__pfet_01v8_QVWFKQ_0 1 0 647 0 1 -2691
+use sky130_fd_pr__pfet_01v8_RCZQRH sky130_fd_pr__pfet_01v8_RCZQRH_1 1 0 1591 0 1 -3649
+use sky130_fd_pr__pfet_01v8_XM5RRH sky130_fd_pr__pfet_01v8_XM5RRH_0 1 0 1591 0 1 -4673
+use sky130_fd_pr__pfet_01v8_RCZQRH sky130_fd_pr__pfet_01v8_RCZQRH_0 1 0 1591 0 1 -3129
+use sky130_fd_pr__pfet_01v8_RCZQRH sky130_fd_pr__pfet_01v8_RCZQRH_2 1 0 1591 0 1 -2609
+use sky130_fd_pr__pfet_01v8_M8SSUL sky130_fd_pr__pfet_01v8_M8SSUL_0 1 0 7727 0 1 -1691
+port "Vin" 1 -4 -166 1764 464 m1
+port "Vout" 2 13233 -6090 13459 -3880 m1
+port "VDD" 0 -1 572 13607 771 m1
+port "VSS" 3 -1 -7723 13649 -7524 m1
+node "m1_1558_n7386#" 0 25.5647 1558 -7386 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3828 248 0 0 0 0 0 0 0 0 0 0
+node "m1_1619_n7290#" 2 345.154 1619 -7290 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 22836 1088 36960 1252 0 0 0 0 0 0 0 0
+node "m1_1558_n6881#" 0 8.76557 1558 -6881 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3432 236 0 0 0 0 0 0 0 0 0 0
+node "m1_1557_n6680#" 1 59.2801 1557 -6680 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 23450 834 0 0 0 0 0 0 0 0 0 0
+node "m1_1558_n3800#" 6 1011.95 1558 -3800 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 229119 6906 0 0 0 0 0 0 0 0 0 0
+node "m1_182_n3800#" 8 1052.67 182 -3800 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 174774 4534 244205 5916 0 0 0 0 0 0 0 0
+node "m1_1556_n3570#" 1 45.6756 1556 -3570 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 26270 882 0 0 0 0 0 0 0 0 0 0
+node "m1_1320_n7295#" 5 972.509 1320 -7295 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 23132 966 11338 610 296934 9130 0 0 0 0 0 0
+node "m1_1558_n3053#" 0 13.1239 1558 -3053 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4554 270 0 0 0 0 0 0 0 0 0 0
+node "m1_1612_n6796#" 4 1582.7 1612 -6796 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 43171 1370 17476 754 356114 8652 0 0 0 0 0 0
+node "m1_1557_n2525#" 0 12.5907 1557 -2525 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3740 246 0 0 0 0 0 0 0 0 0 0
+node "m1_1445_n2378#" 3 354.123 1445 -2378 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 41426 1538 65758 1862 0 0 0 0 0 0 0 0
+node "m1_24_n3513#" 4 3012.65 24 -3513 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2455545 10342 322520 6084 0 0 0 0 0 0 0 0
+node "m1_279_n1662#" 2 89.9494 279 -1662 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 55374 1810 0 0 0 0 0 0 0 0 0 0
+node "Vin" 10 3245.12 -4 -166 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2498090 28214 0 0 0 0 0 0 0 0 0 0
+node "li_1443_n7284#" 26 7.99361e-15 1443 -7284 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7198 362 0 0 0 0 0 0 0 0 0 0 0 0
+node "li_1427_n6785#" 29 4.44089e-15 1427 -6785 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 8618 402 0 0 0 0 0 0 0 0 0 0 0 0
+node "li_n1_n7509#" 2324 9866.98 -1 -7509 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4601363 58132 0 0 0 0 0 0 0 0 0 0 0 0
+node "li_42_n3682#" 193 1008.58 42 -3682 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 258856 4214 0 0 0 0 0 0 0 0 0 0 0 0
+node "li_35_n1535#" 151 7323.08 35 -1535 li 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5029719 16730 0 0 0 0 0 0 0 0 0 0 0 0
+node "a_1518_n5270#" 885 1409.05 1518 -5270 ndif 0 0 0 0 0 0 0 0 4872 284 9744 452 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9112 672 189820 5292 208208 5716 0 0 0 0 0 0 0 0
+node "Vout" 1393 12105 13233 -6090 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 28164 1652 0 0 8976 800 2801555 104562 29304 1020 0 0 0 0 0 0 0 0
+node "VDD" 6678 15699.7 -1 572 m1 0 0 0 0 0 0 0 0 55488 3264 9744 452 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 72912 3558 3849912 64102 1029942 30088 0 0 0 0 0 0 0 0
+node "a_200_n1684#" 144 157.393 200 -1684 p 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 10368 470 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_359_n7507#" 39308 5091.15 359 -7507 pw 19881322 29638 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_1274_n3912#" 9441 752.76 1274 -3912 nw 0 0 0 0 250920 3476 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "dw_359_n7507#" 19654 59644 359 -7507 dnw 0 0 19881322 29638 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSS" 0 0 -1 -7723 m1 0 0 0 0 0 0 0 0 4872 284 48552 2856 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 56459 3152 3231348 47868 655959 25692 162936 5610 31632 1172 0 0 0 0
+cap "m1_24_n3513#" "a_200_n1684#" 11.0572
+cap "m1_24_n3513#" "li_n1_n7509#" 1237.63
+cap "Vout" "li_35_n1535#" 1.7866
+cap "li_1443_n7284#" "w_359_n7507#" 29.7474
+cap "a_1518_n5270#" "m1_1619_n7290#" 3.7036
+cap "m1_1558_n7386#" "li_n1_n7509#" 17.2346
+cap "w_359_n7507#" "m1_1612_n6796#" 99.2043
+cap "m1_1556_n3570#" "Vout" 0.166964
+cap "w_359_n7507#" "m1_1558_n3800#" 60.0726
+cap "m1_1556_n3570#" "li_35_n1535#" 131.23
+cap "VDD" "m1_1619_n7290#" 0.0694989
+cap "m1_1558_n6881#" "li_n1_n7509#" 15.3852
+cap "m1_1320_n7295#" "m1_1445_n2378#" 8.50334
+cap "m1_24_n3513#" "m1_1320_n7295#" 231.423
+cap "a_1518_n5270#" "VDD" 477.906
+cap "m1_24_n3513#" "m1_279_n1662#" 256.361
+cap "li_n1_n7509#" "m1_1557_n6680#" 140.14
+cap "m1_1558_n3053#" "m1_1445_n2378#" 0.174253
+cap "m1_24_n3513#" "m1_1558_n3053#" 14.0142
+cap "m1_1558_n7386#" "m1_1320_n7295#" 2.96629
+cap "m1_182_n3800#" "w_359_n7507#" 30.7233
+cap "m1_24_n3513#" "w_1274_n3912#" 0.172478
+cap "m1_24_n3513#" "Vin" 9.99903
+cap "w_359_n7507#" "li_1427_n6785#" 33.2083
+cap "Vout" "li_n1_n7509#" 5321.04
+cap "a_200_n1684#" "li_35_n1535#" 21.2485
+cap "m1_1612_n6796#" "m1_1445_n2378#" 61.7438
+cap "m1_24_n3513#" "m1_1612_n6796#" 36.0089
+cap "m1_1558_n6881#" "m1_1320_n7295#" 2.04992
+cap "a_1518_n5270#" "li_42_n3682#" 0.00433606
+cap "li_1443_n7284#" "m1_1558_n7386#" 0.381853
+cap "m1_24_n3513#" "m1_1558_n3800#" 1.53124
+cap "m1_1445_n2378#" "m1_1558_n3800#" 0.829345
+cap "m1_1557_n2525#" "m1_1445_n2378#" 36.4797
+cap "m1_1320_n7295#" "m1_1557_n6680#" 13.9683
+cap "w_359_n7507#" "m1_1619_n7290#" 111.436
+cap "Vout" "m1_1320_n7295#" 19.6648
+cap "m1_1558_n6881#" "m1_1612_n6796#" 6.36145
+cap "m1_182_n3800#" "m1_1445_n2378#" 0.0238439
+cap "m1_182_n3800#" "m1_24_n3513#" 621
+cap "a_1518_n5270#" "w_359_n7507#" 139.942
+cap "li_35_n1535#" "m1_1320_n7295#" 123.365
+cap "m1_1612_n6796#" "m1_1557_n6680#" 22.3249
+cap "li_35_n1535#" "m1_279_n1662#" 187.59
+cap "Vout" "m1_1558_n3053#" 0.0233092
+cap "m1_1557_n6680#" "m1_1558_n3800#" 13.3128
+cap "w_359_n7507#" "VDD" 32.9813
+cap "li_35_n1535#" "m1_1558_n3053#" 21.1673
+cap "m1_1556_n3570#" "m1_1320_n7295#" 41.3838
+cap "li_35_n1535#" "Vin" 3934.9
+cap "w_1274_n3912#" "li_35_n1535#" 229.573
+cap "Vout" "m1_1612_n6796#" 77.4513
+cap "m1_182_n3800#" "m1_1558_n6881#" 3.7561
+cap "li_35_n1535#" "m1_1612_n6796#" 254.848
+cap "Vout" "m1_1558_n3800#" 639.688
+cap "m1_1556_n3570#" "m1_1558_n3053#" 8.26396
+cap "m1_1558_n6881#" "li_1427_n6785#" 0.401661
+cap "li_35_n1535#" "m1_1558_n3800#" 100.311
+cap "m1_182_n3800#" "m1_1557_n6680#" 7.93408
+cap "m1_1556_n3570#" "w_1274_n3912#" 4.33527e-16
+cap "a_1518_n5270#" "m1_1445_n2378#" 52.8219
+cap "m1_24_n3513#" "a_1518_n5270#" 304.356
+cap "m1_1557_n2525#" "li_35_n1535#" 20.3045
+cap "li_1427_n6785#" "m1_1557_n6680#" 0.686685
+cap "m1_1558_n7386#" "m1_1619_n7290#" 2.5
+cap "m1_1556_n3570#" "m1_1612_n6796#" 17.5442
+cap "m1_1556_n3570#" "m1_1558_n3800#" 10.4155
+cap "m1_182_n3800#" "Vout" 13.0204
+cap "VDD" "m1_1445_n2378#" 152.706
+cap "m1_24_n3513#" "VDD" 75.2843
+cap "m1_1558_n7386#" "a_1518_n5270#" 13.8442
+cap "li_n1_n7509#" "m1_1320_n7295#" 387.642
+cap "a_200_n1684#" "m1_279_n1662#" 12.6002
+cap "Vout" "li_1427_n6785#" 0.00215155
+cap "m1_182_n3800#" "li_35_n1535#" 280.372
+cap "a_1518_n5270#" "m1_1558_n6881#" 22.5047
+cap "a_200_n1684#" "Vin" 0.0939166
+cap "li_1443_n7284#" "li_n1_n7509#" 66.7959
+cap "m1_1556_n3570#" "m1_182_n3800#" 6.42697
+cap "a_1518_n5270#" "m1_1557_n6680#" 74.7308
+cap "m1_24_n3513#" "li_42_n3682#" 1077.01
+cap "li_n1_n7509#" "m1_1612_n6796#" 193.264
+cap "Vout" "m1_1619_n7290#" 2.14901
+cap "li_n1_n7509#" "m1_1558_n3800#" 261.167
+cap "VDD" "m1_1557_n6680#" 2.77895
+cap "a_1518_n5270#" "Vout" 337.807
+cap "m1_1558_n3053#" "m1_1320_n7295#" 17.3155
+cap "a_1518_n5270#" "li_35_n1535#" 237.154
+cap "li_1443_n7284#" "m1_1320_n7295#" 23.4282
+cap "w_1274_n3912#" "m1_1320_n7295#" 1.2196
+cap "VDD" "Vout" 357.744
+cap "m1_24_n3513#" "w_359_n7507#" 26.9355
+cap "Vin" "m1_279_n1662#" 24.9465
+cap "m1_1612_n6796#" "m1_1320_n7295#" 597.735
+cap "m1_182_n3800#" "li_n1_n7509#" 410.363
+cap "VDD" "li_35_n1535#" 918.373
+cap "m1_1556_n3570#" "a_1518_n5270#" 80.2957
+cap "li_n1_n7509#" "li_1427_n6785#" 86.1477
+cap "m1_1320_n7295#" "m1_1558_n3800#" 9.86858
+cap "m1_1557_n2525#" "m1_1320_n7295#" 0.495543
+cap "dw_359_n7507#" "w_359_n7507#" 59644
+cap "m1_1558_n7386#" "w_359_n7507#" 11.9372
+cap "m1_1612_n6796#" "m1_1558_n3053#" 3.30321
+cap "m1_1556_n3570#" "VDD" 49.9652
+cap "w_1274_n3912#" "m1_1612_n6796#" 0.223863
+cap "w_359_n7507#" "m1_1558_n6881#" 12.2155
+cap "w_1274_n3912#" "m1_1558_n3800#" 0.409706
+cap "li_35_n1535#" "li_42_n3682#" 68.5116
+cap "m1_182_n3800#" "m1_1320_n7295#" 650.924
+cap "li_n1_n7509#" "m1_1619_n7290#" 87.1942
+cap "m1_1612_n6796#" "m1_1558_n3800#" 195.331
+cap "w_359_n7507#" "m1_1557_n6680#" 38.2591
+cap "m1_1320_n7295#" "li_1427_n6785#" 0.0168216
+cap "m1_24_n3513#" "m1_1445_n2378#" 62.8069
+cap "m1_1557_n2525#" "m1_1612_n6796#" 3.41748
+cap "a_1518_n5270#" "li_n1_n7509#" 248.144
+cap "m1_182_n3800#" "w_1274_n3912#" 3.55208
+cap "w_359_n7507#" "Vout" 2677.03
+cap "a_200_n1684#" "VDD" 0.00869594
+cap "VDD" "li_n1_n7509#" 61.0642
+cap "m1_182_n3800#" "m1_1612_n6796#" 50.3322
+cap "m1_1320_n7295#" "m1_1619_n7290#" 43.3093
+cap "m1_1612_n6796#" "li_1427_n6785#" 4.55928
+cap "m1_182_n3800#" "m1_1558_n3800#" 52.381
+cap "a_1518_n5270#" "m1_1320_n7295#" 523.539
+cap "li_1443_n7284#" "m1_1619_n7290#" 3.85985
+cap "a_1518_n5270#" "m1_1558_n3053#" 24.7605
+cap "VDD" "m1_1320_n7295#" 68.7695
+cap "li_1443_n7284#" "a_1518_n5270#" 3.07494
+cap "m1_1612_n6796#" "m1_1619_n7290#" 28.1447
+cap "Vout" "m1_1445_n2378#" 1.76286
+cap "a_1518_n5270#" "w_1274_n3912#" 1.0327
+cap "m1_24_n3513#" "Vout" 0.723237
+cap "VDD" "m1_279_n1662#" 3.41246
+cap "m1_182_n3800#" "li_1427_n6785#" 29.2434
+cap "m1_1619_n7290#" "m1_1558_n3800#" 1.28873
+cap "li_35_n1535#" "m1_1445_n2378#" 306.841
+cap "m1_24_n3513#" "li_35_n1535#" 1710.28
+cap "a_1518_n5270#" "m1_1612_n6796#" 156.904
+cap "VDD" "m1_1558_n3053#" 8.49123
+cap "m1_1558_n6881#" "m1_1557_n6680#" 10.392
+cap "w_1274_n3912#" "VDD" 0.0685627
+cap "a_1518_n5270#" "m1_1558_n3800#" 145.024
+cap "VDD" "Vin" 5050.49
+cap "a_1518_n5270#" "m1_1557_n2525#" 12.2791
+cap "w_359_n7507#" "li_n1_n7509#" 8642.87
+cap "m1_1320_n7295#" "li_42_n3682#" 0.00873942
+cap "VDD" "m1_1612_n6796#" 629.818
+cap "m1_1556_n3570#" "m1_1445_n2378#" 0.281291
+cap "m1_1556_n3570#" "m1_24_n3513#" 53.2519
+cap "Vout" "m1_1558_n6881#" 0.0177664
+cap "VDD" "m1_1558_n3800#" 469.546
+cap "VDD" "m1_1557_n2525#" 7.03488
+cap "m1_182_n3800#" "a_1518_n5270#" 600.616
+cap "Vout" "m1_1557_n6680#" 0.180206
+cap "li_42_n3682#" "Vin" 0.035611
+cap "a_1518_n5270#" "li_1427_n6785#" 5.62287
+cap "w_359_n7507#" "m1_1320_n7295#" 81.7428
+cap "m1_182_n3800#" "VDD" 205.369
+cap "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n175_n216#" "sky130_fd_pr__nfet_01v8_LELCNA_0/a_15_n42#" 0.195675
+cap "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n175_n216#" "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n73_n84#" 1.65496
+cap "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n175_n216#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n73_n42#" -3.08087e-15
+cap "sky130_fd_pr__nfet_01v8_LELCNA_3/a_15_n42#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n175_n216#" 8.47409
+cap "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n175_n216#" "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n33_n181#" 8.78894
+cap "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n175_n216#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n33_n130#" 20.6085
+cap "sky130_fd_pr__nfet_01v8_LELCNA_2/a_15_n42#" "sky130_fd_pr__nfet_01v8_LELCNA_0/a_15_n42#" 0.0619492
+cap "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n175_n216#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n73_n42#" 0.0804556
+cap "sky130_fd_pr__nfet_01v8_LELCNA_3/a_15_n42#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n175_n216#" -594.444
+cap "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n73_n84#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n33_n130#" 29.6838
+cap "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n33_n130#" "sky130_fd_pr__nfet_01v8_LELCNA_0/a_15_n42#" 18.4615
+cap "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n175_n216#" "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n33_n181#" -114.042
+cap "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n73_n84#" "sky130_fd_pr__nfet_01v8_LELCNA_0/a_15_n42#" 0.399068
+cap "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n33_n130#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n73_n42#" 1.36374
+cap "sky130_fd_pr__nfet_01v8_LELCNA_3/a_15_n42#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n33_n130#" 339.199
+cap "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n73_n84#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n73_n42#" 0.121937
+cap "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n175_n216#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_15_n42#" -0.73034
+cap "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n33_n181#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n33_n130#" 66.5618
+cap "sky130_fd_pr__nfet_01v8_LELCNA_3/a_15_n42#" "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n73_n84#" 12.9963
+cap "sky130_fd_pr__nfet_01v8_LELCNA_3/a_15_n42#" "sky130_fd_pr__nfet_01v8_LELCNA_0/a_15_n42#" 19.3178
+cap "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n73_n84#" "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n33_n181#" 10.3861
+cap "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n175_n216#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n33_n130#" 790.11
+cap "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n33_n181#" "sky130_fd_pr__nfet_01v8_LELCNA_0/a_15_n42#" 19.9414
+cap "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n33_n130#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_15_n42#" -0.298484
+cap "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n175_n216#" "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n73_n84#" 106.171
+cap "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n73_n84#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_15_n42#" 0.0550452
+cap "sky130_fd_pr__nfet_01v8_LELCNA_3/a_15_n42#" "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n33_n181#" 255.21
+cap "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n175_n216#" "sky130_fd_pr__nfet_01v8_LELCNA_0/a_15_n42#" -86.027
+cap "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n33_n130#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n175_n216#" 953.656
+cap "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n33_n181#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n33_n130#" 11.5796
+cap "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n33_n130#" "sky130_fd_pr__nfet_01v8_LELCNA_3/a_15_n42#" 452.708
+cap "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n33_n181#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n175_n216#" 5.97811
+cap "sky130_fd_pr__nfet_01v8_LELCNA_3/a_15_n42#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n175_n216#" -485.528
+cap "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n33_n181#" "sky130_fd_pr__nfet_01v8_LELCNA_3/a_15_n42#" 354.257
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n609_n500#" -299.86
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n705_n500#" 12.5494
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" 950.732
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n705_n500#" "VSS" -16.1062
+cap "w_359_n7507#" "VSS" -154.189
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n609_n500#" 99.8921
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n705_n500#" 5.27534
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n609_n500#" "VSS" -16.6247
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n705_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n609_n500#" 332.361
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "VSS" 350.577
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_735_n500#" "VSS" -18.1955
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_831_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_735_n500#" 318.769
+cap "VSS" "w_359_n7507#" -153.777
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_735_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" 92.1703
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_831_n500#" "w_359_n7507#" 5.25161
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" 954.277
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_831_n500#" "VSS" -15.503
+cap "VSS" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" 350.577
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_735_n500#" "w_359_n7507#" -302.087
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_831_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" 11.9247
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2079_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2175_n500#" 349.539
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "VSS" 350.577
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2079_n500#" -316.816
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2175_n500#" 5.54455
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2079_n500#" "VSS" -17.1191
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2079_n500#" 107.467
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2175_n500#" "VSS" -15.8753
+cap "w_359_n7507#" "VSS" -154.146
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2175_n500#" 11.9384
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" 947.847
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3615_n500#" -297.933
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3615_n500#" "VSS" -16.5147
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3519_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3615_n500#" 349.902
+cap "w_359_n7507#" "VSS" -154.36
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3615_n500#" 99.5085
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3519_n500#" 5.70891
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" 950.879
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3519_n500#" "VSS" -16.0789
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "VSS" 350.577
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3519_n500#" 12.0704
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5055_n500#" 5.25161
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5055_n500#" "VSS" -15.4437
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5055_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4959_n500#" 320.305
+cap "w_359_n7507#" "VSS" -154.105
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4959_n500#" -314.565
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5055_n500#" 11.8227
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" 952.145
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4959_n500#" "VSS" -17.9898
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "VSS" 350.577
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4959_n500#" 96.9348
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "w_359_n7507#" 949.676
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5631_n500#" 12.2663
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5727_n500#" "w_359_n7507#" -452.52
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5727_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5631_n500#" 304.38
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5631_n500#" "w_359_n7507#" 5.25161
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5727_n500#" 450.599
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5727_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5631_n500#" 215.552
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5727_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" 299.285
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5727_n500#" -415.072
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5631_n500#" 3.75115
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5631_n500#" 7.29642
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" 600.88
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" 2.41552
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.00776317
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 1.31272
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#" -8.88178e-16
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" 1.67917
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.121872
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" 0.00390602
+cap "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n73_n84#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" -2.84217e-14
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#" 0.254575
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 6.66792
+cap "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n73_n84#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 3.28474
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" 5.44831
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#" 0.289592
+cap "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n73_n84#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#" -20.5456
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#" 19.8366
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n73_n84#" -104.284
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 3.99643
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#" 34.3794
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 8.11872
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__nfet_01v8_LELCNA_0/a_15_n42#" 2.01416
+cap "sky130_fd_pr__nfet_01v8_LELCNA_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 1.93886
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#" -80.396
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" -4.04797
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5601_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#" 0.32765
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n73_n84#" 10.5252
+cap "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n73_n84#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" -5.51572
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" -18.6721
+cap "sky130_fd_pr__nfet_01v8_LELCNA_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#" 0.480276
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 3.29304
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 285.375
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5697_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#" 0.32765
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" "sky130_fd_pr__nfet_01v8_LELCNA_0/a_15_n42#" 0.400768
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#" -57.3053
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#" 1.58872
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.378383
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" 1.69388
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__nfet_01v8_LELCNA_0/a_15_n42#" 1.12689
+cap "sky130_fd_pr__nfet_01v8_LELCNA_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" -1.40916
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n73_n84#" 6.11651
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#" 73.2598
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" 28.3458
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 209.035
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#" -154.806
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 1.33227e-14
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#" 33.698
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n705_n500#" "VSS" -16.1062
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n609_n500#" 28.2652
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n609_n500#" 1.33227e-14
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" 219.675
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n705_n500#" -150.629
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n705_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n609_n500#" 51.683
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n705_n500#" 77.0635
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_735_n500#" 6.21725e-15
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_831_n500#" -147.072
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_831_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_735_n500#" 56.33
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_831_n500#" 72.326
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_735_n500#" 32.7553
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" 208.429
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_831_n500#" "VSS" -15.503
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2079_n500#" 1.33227e-14
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "w_359_n7507#" 216.277
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2175_n500#" 76.1973
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2079_n500#" "w_359_n7507#" 27.8029
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2175_n500#" "VSS" -15.8753
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2079_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2175_n500#" 48.0935
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2175_n500#" "w_359_n7507#" -150.494
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3615_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3519_n500#" 48.0519
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3615_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" 1.33227e-14
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3615_n500#" 27.624
+cap "VSS" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3519_n500#" -16.0789
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3519_n500#" 75.2784
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3519_n500#" -152.096
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" 213.258
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4959_n500#" 31.2181
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5055_n500#" "VSS" -15.4437
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" 211.447
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5055_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4959_n500#" 52.5577
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5055_n500#" 73.2598
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5055_n500#" -145.476
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4959_n500#" 9.76996e-15
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" 219.675
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5727_n500#" 33.5439
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5727_n500#" 28.3743
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5727_n500#" 9.76996e-15
+cap "w_359_n7507#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" -146.806
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" 75.8726
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5727_n500#" 16.8871
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5727_n500#" 20.2433
+cap "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5727_n500#" 7.99361e-15
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "w_359_n7507#" -94.8923
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" 49.0114
+cap "w_359_n7507#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" 134.41
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_399_1031#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.431535
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" 1.41968
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n369_1031#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" 0.326027
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" 0.00709406
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" 252.47
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" 11.5601
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_15_1031#" 2.37875
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" 0.527534
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_15_1031#" 1.64472
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_207_1031#" 0.733157
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 1.03039
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n369_1031#" 2.34662
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_399_1031#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" 0.910958
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" 13.4889
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.269832
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n369_1031#" 2.12155
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n177_1031#" 0.425754
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.473423
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" 0.0147839
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_207_1031#" 2.42453
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_399_1031#" 2.66349
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_399_1031#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" 0.00318506
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_207_1031#" 1.52907
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_399_1031#" 3.18453
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n177_1031#" 2.35774
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" 3.26429
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" 30.9451
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n177_1031#" 1.8427
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_15_1031#" 0.561473
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" 6.63221
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.1348
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.47231
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" 0.723174
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0752246
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4641_n2000#" 0.0159008
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 3.66833
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.214378
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5409_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.162124
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" -97.4612
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 1.88455
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5601_n2000#" 0.216436
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.239141
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.033435
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.0729883
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5217_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" 0.19795
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5409_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.122797
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" 6.61487
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.530745
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 1.01498
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" 0.113752
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5217_n2000#" 0.0411762
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.52797
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5601_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.295295
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" 29.2139
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0015731
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_15_1031#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" 0.214642
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" 0.0505573
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 3.5701
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" -0.0287721
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.296431
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 11.4811
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5601_n2000#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" 1.87975
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4641_n2000#" 0.0214074
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.0883408
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.379246
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4833_n2000#" 0.522175
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" 3.02976
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0587984
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 1.16444
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.115631
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5217_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" 45.1163
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 1.5171
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0260418
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" 0.0662594
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 3.20932
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" 9.34756
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0517505
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" 0.0810091
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5217_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.0683092
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.422272
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.774303
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4833_n2000#" 0.0864676
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" 0.0284743
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5409_n2000#" 1.65901
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.13612
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n175_n216#" -0.0285306
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" 16.8481
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 15.2547
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5601_n2000#" 2.83706
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.775531
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.195573
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4449_n2000#" 0.0161727
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.0610921
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" 0.313095
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" -21.3184
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.169548
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" 0.902262
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4641_n2000#" 0.392836
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.885363
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.086046
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" 10.9904
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n369_1031#" 0.108156
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.268947
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" 94.8743
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5409_n2000#" 0.224986
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" -156.413
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_207_1031#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" 0.326706
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.41824
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5601_n2000#" 0.350122
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0383237
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.0431836
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.23952
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4833_n2000#" 0.0208389
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" -0.408003
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_399_1031#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" 0.519075
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" 1.42509
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.599227
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5217_n2000#" 1.05672
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4641_n2000#" 0.0411684
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0992729
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.326945
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" 160.77
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4257_n2000#" 0.0126261
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" 0.508568
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n177_1031#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" 0.148796
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5601_n2000#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" 0.00554415
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 5.86965
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0443163
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" 3.0752
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.108394
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5409_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4449_n2000#" 0.305253
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.679688
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 47.6357
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" -29.8284
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0662747
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 1.33319
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5217_n2000#" 0.155781
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5409_n2000#" 0.0645756
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 24.0626
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 1.70649
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5601_n2000#" 0.114736
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" 34.0065
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0294023
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4833_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.0295602
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4065_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 1.26128
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3873_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.401637
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4641_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4449_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3873_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3681_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4449_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4257_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3681_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" 0.174339
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4833_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4257_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4065_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4833_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4641_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 387.755
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2529_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3297_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2529_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" 387.284
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3105_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" 0.401637
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2337_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3105_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2337_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" 4.52797
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2913_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2913_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3489_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2721_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3489_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2145_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" 1.66898
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2721_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2145_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.015646
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3297_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1953_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.52797
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2145_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.344212
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" 4.52797
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n993_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1377_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1761_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" 374.112
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" 0.401637
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1185_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1953_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n801_n2000#" 10.9904
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1569_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n993_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1761_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2145_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" 9.49575
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1377_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n801_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.652921
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1185_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1569_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n417_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_159_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.27669
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" 387.404
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n417_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.401637
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n225_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_351_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n225_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n33_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_351_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_543_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n801_n2000#" 0.174339
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n609_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n33_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_159_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_543_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n609_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1695_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_927_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1887_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1119_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 3.02027
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1887_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1119_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1311_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" 387.549
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1503_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2079_n2000#" 0.174339
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_735_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1311_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1503_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1695_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_735_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_927_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.401637
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3039_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2463_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3423_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.265982
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 1.90934
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3231_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2463_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 374.046
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3231_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 0.401637
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2655_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2655_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2079_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 10.9904
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2847_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2079_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2847_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2271_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3039_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3423_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 7.62459
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2271_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 4.52797
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 4.52797
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3999_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3999_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4767_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" 373.941
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3423_n2000#" -0.0938761
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4767_n2000#" 10.9904
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4191_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3423_n2000#" 3.54015
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4191_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3615_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3615_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4383_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.41701
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4383_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.52797
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3807_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.52797
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3807_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4575_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.401637
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4575_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.512601
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5151_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5727_n2000#" -3.07196
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4959_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5535_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 6.01267
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" 0.401637
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5343_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5151_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5727_n2000#" 26.9213
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 5.97657
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" 257.934
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5727_n2000#" 0.0696197
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5343_n2000#" -0.359858
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 5.61104
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4767_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" 0.174339
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.92961
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4959_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5535_n2000#" 11.1647
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4929_n2000#" 0.162414
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" 7.95718
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" -81.5274
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" 2.77556e-17
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" -0.0287185
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" 0.212464
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.38169
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" -0.0305981
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" 0.367634
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" 0.12368
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" -49.883
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.019279
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5601_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" -0.695388
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" 0.0618618
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5601_n2000#" 0.0686762
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 1.3177
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5409_n2000#" 10.7149
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 8.448
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" -3.69605
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.00808841
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4449_n2000#" 1.80612
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0949563
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 55.3208
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" 2.77464
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" 0.0260313
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" 0.0186262
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.538461
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4833_n2000#" 0.297341
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 3.74904
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0231183
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5217_n2000#" 0.101735
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.397232
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 5.61241
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" 1.32711
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5601_n2000#" -0.578745
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4257_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" 0.0934682
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 1.5897
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 11.6466
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5601_n2000#" 17.1812
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 11.9985
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" 0.923457
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.00915058
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 2.60253
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4641_n2000#" 0.0392484
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.111717
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" 2.7759
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" 30.698
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.611205
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.315319
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" 4.29103
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" 0.0483886
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5409_n2000#" 0.0404854
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.939678
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5217_n2000#" 1.1725
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 6.44907
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5601_n2000#" 3.11268
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 11.4012
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" 0.179846
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 11.509
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" 37.5784
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4833_n2000#" 0.0137398
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4641_n2000#" 0.189502
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 2.92526
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" -1.2182
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.016276
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" 0.990203
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4065_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" 0.071114
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0431946
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 1.10626
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.71625
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5409_n2000#" 9.91105
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.00719732
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 2.08898
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" 38.172
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 1.45603
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" -21.355
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0138953
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.477698
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.204399
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4833_n2000#" 3.09419
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5217_n2000#" 0.0265358
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.89026
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" 0.0707309
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0544596
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5409_n2000#" 1.97833
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5601_n2000#" 0.283943
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 1.06558
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 9.54417
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" 0.568725
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4641_n2000#" 0.0105267
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 2.32635
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4449_n2000#" 0.127851
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" 0.00351144
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" 52.8123
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" -36.4045
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4833_n2000#" 0.750739
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" 0.0703222
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.252304
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 4.2734
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5409_n2000#" -3.55271e-15
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3873_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" 0.0314945
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0280916
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.806688
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.499286
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5217_n2000#" 6.28442
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" 0.0815653
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 1.94401
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5601_n2000#" 76.9041
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 10.5979
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" 1.38327
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 11.5535
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0104288
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4641_n2000#" 2.32573
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.132974
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" 77.9399
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.699166
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" 0.515195
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" 0.0545226
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0346065
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5217_n2000#" 1.36132
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5409_n2000#" 0.159649
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.613913
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 7.40026
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" 0.485744
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 2.40994
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" 0.183816
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" -2.08331
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" 1.23391
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0119833
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4641_n2000#" 0.374114
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4833_n2000#" 0.0514492
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.167867
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 3.3038
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3489_n2000#" -2.27374e-13
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n801_n2000#" -2.27374e-13
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2145_n2000#" -8.52651e-14
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2079_n2000#" -2.27374e-13
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4767_n2000#" -1.13687e-13
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5727_n2000#" 106.826
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/w_n211_n261#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_304_n1096#" 0.858816
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/w_n211_n261#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n272_n1096#" 0.858816
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/w_n211_n261#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n80_n1096#" 0.858816
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_399_1031#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_304_n1096#" 2.17505
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_399_1031#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n272_n1096#" 2.17505
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_399_1031#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n80_n1096#" 2.17505
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5313_n2000#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_399_1031#" 0.0229738
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/w_n211_n261#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0448907
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/w_n211_n261#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_112_n1096#" 0.858816
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_399_1031#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/w_n211_n261#" 111.175
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4833_n2000#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/w_n211_n261#" 1.74603
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_399_1031#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_112_n1096#" 2.17505
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5121_n2000#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_399_1031#" 0.0176308
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_399_1031#" 0.0757329
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4833_n2000#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_399_1031#" 0.170125
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n272_n1096#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3489_n2000#" 0.0110825
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/w_n211_n261#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3489_n2000#" -86.6277
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3489_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#" -1.36424e-12
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/w_n211_n261#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#" -0.0138532
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3489_n2000#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_304_n1096#" 0.0279636
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n80_n1096#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3489_n2000#" 0.0144452
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_399_1031#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3489_n2000#" 0.114139
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3489_n2000#" 6.39488e-14
+cap "sky130_fd_pr__pfet_01v8_RCZQRH_2/w_n211_n261#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" -0.0291045
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3489_n2000#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_112_n1096#" 0.0195811
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1953_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4929_n2000#" -1.13687e-13
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1953_n2000#" -4.26326e-14
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3585_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1953_n2000#" -8.52651e-14
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2241_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n609_n2000#" -1.13687e-13
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n609_n2000#" -7.10543e-14
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_735_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" -5.32907e-14
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2079_n2000#" -4.26326e-14
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2079_n2000#" -1.13687e-13
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3615_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" -4.26326e-14
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3615_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1983_n2000#" -2.27374e-13
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4959_n2000#" -4.26326e-14
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5727_n2000#" -5.32907e-14
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5727_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" 106.826
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4863_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5727_n2000#" -1.13687e-13
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5727_n2000#" 5.68434e-14
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/w_n647_n1219#" 2.41264
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_399_1031#" 0.0372277
+cap "VDD" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/w_n647_n1219#" -2.84217e-14
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4737_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.0194101
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/w_n647_n1219#" -52.2098
+cap "VDD" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 16.1332
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4929_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.00197565
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5121_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 65.7613
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/w_n647_n1219#" "VDD" 41.8802
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5313_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.728368
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5697_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 7.08923
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5697_n2000#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/w_n647_n1219#" -0.371379
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4737_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0014208
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4929_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.272822
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/w_n647_n1219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 93.5478
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5121_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" -0.029735
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5313_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 60.2576
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5697_n2000#" 122.501
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 85.7103
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4545_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.00107045
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/w_n647_n1219#" "VDD" 55.9178
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4161_n2000#" 0.184636
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4929_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.830837
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4161_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 64.0136
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4929_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 56.6653
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "VDD" 28.4465
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3201_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.0110384
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3777_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.669709
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3777_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 59.1839
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4737_n2000#" -0.0389149
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4737_n2000#" 66.856
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3585_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.650231
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5697_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.0484663
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3585_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 45.8571
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/w_n647_n1219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 72.3308
+cap "sky130_fd_pr__pfet_01v8_QVWFKQ_0/w_n647_n1219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 14.6408
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4353_n2000#" 0.291775
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3009_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.00466719
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5121_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.0774841
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4353_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 63.4568
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 55.4104
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4545_n2000#" 0.446456
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4545_n2000#" 62.2815
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3969_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.291109
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5313_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.0443788
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3969_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 62.5589
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" 0.0145003
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.345403
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2241_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" 62.3898
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2817_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" 63.9984
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3201_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.507881
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" 62.6425
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2625_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.182329
+cap "VDD" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 28.4465
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 56.4317
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2433_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.182329
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3201_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" 60.5619
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3585_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" -0.249688
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 72.3306
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2625_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" 62.3898
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3009_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.507881
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2433_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" 62.3898
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3585_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" 16.5516
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2241_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.182329
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "VDD" 55.9178
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" 13.1312
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3009_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" 61.3999
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2817_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.182329
+cap "VDD" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" 55.9178
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3681_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n897_n2000#" 61.2922
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1473_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.345403
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 72.3308
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3681_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2433_n2000#" 0.0144565
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n897_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.507881
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1281_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.554573
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3681_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1857_n2000#" 57.639
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3681_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2625_n2000#" 0.011009
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3681_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 47.1955
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1857_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.830837
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3681_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1089_n2000#" 67.3352
+cap "VDD" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 28.4465
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3681_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" 1.56445
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3681_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1665_n2000#" 64.8199
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3681_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2241_n2000#" 0.0197511
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1089_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" -0.0932863
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1665_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0764644
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3681_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" 62.4182
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3681_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2817_n2000#" 0.00450701
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3681_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n513_n2000#" 0.0446048
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3681_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1473_n2000#" 61.979
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3681_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" 13.9272
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.182329
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3681_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1281_n2000#" 61.4605
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2337_n2000#" 99.1739
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_639_n2000#" -0.0608207
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1089_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2337_n2000#" 0.0446048
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "VDD" 55.9178
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_255_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2337_n2000#" 67.7832
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n513_n2000#" 0.230131
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_63_n2000#" -0.0463233
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" 0.615842
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n321_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2337_n2000#" 65.6892
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n129_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2337_n2000#" 69.0803
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_255_n2000#" 0.00777145
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n897_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2337_n2000#" 0.0780096
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2337_n2000#" 20.1663
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "VDD" 28.4465
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n321_n2000#" 0.278309
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_447_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2337_n2000#" 67.343
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_639_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2337_n2000#" 29.6136
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n129_n2000#" -0.154787
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n513_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2337_n2000#" 65.0784
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 72.3306
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_63_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2337_n2000#" 68.1994
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2337_n2000#" 59.321
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_447_n2000#" 0.0620041
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_639_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" -0.0941638
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n801_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1407_n2000#" 67.8313
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1215_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.00749579
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n801_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" 66.9898
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n801_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" 21.327
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1983_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.00749579
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n801_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1023_n2000#" 68.2362
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1407_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.00749579
+cap "VDD" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" 55.9178
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.108002
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n801_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1599_n2000#" 65.6892
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 72.3307
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n801_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1791_n2000#" 67.8313
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1023_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" -0.0465272
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n801_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 104.024
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n801_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_639_n2000#" 39.505
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n801_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1215_n2000#" 67.8313
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1599_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.278309
+cap "VDD" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 28.4465
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1791_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.00749579
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n801_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1983_n2000#" 63.5643
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_543_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2751_n2000#" 65.6892
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_543_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" 67.4428
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3327_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" -0.0468668
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2751_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.278309
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0537035
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_543_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2367_n2000#" 67.9091
+cap "VDD" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 28.4465
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_543_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2943_n2000#" 67.4428
+cap "VDD" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" 55.9178
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_543_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 98.3546
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2367_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" -0.000659051
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_543_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3135_n2000#" 67.9091
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_543_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" 21.433
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2943_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0537035
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_543_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1983_n2000#" 4.26701
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3135_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" -0.000659051
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_543_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2559_n2000#" 70.4397
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" 72.3307
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2559_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" -0.31768
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_543_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3327_n2000#" 68.2976
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1887_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4095_n2000#" 65.7826
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3711_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.17693
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4479_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" -0.0468668
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4863_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.00544031
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1887_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" 65.6081
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4095_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.123367
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1887_n2000#" 75.0307
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1887_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4287_n2000#" 67.4428
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1887_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4671_n2000#" 67.8313
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1887_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3903_n2000#" 62.3113
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.176421
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1887_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3711_n2000#" 65.5168
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 72.3306
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4287_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0537035
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4671_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.00749579
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1887_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4479_n2000#" 68.2976
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1887_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4863_n2000#" 6.63922
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1887_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 122.135
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3903_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.50055
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3231_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4863_n2000#" 61.5998
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4863_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" -0.0519675
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3231_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" 67.383
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.0617944
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3231_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" 213.987
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 47.4491
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3231_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4671_n2000#" 0.00195372
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3231_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4479_n2000#" 0.00140739
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3231_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 92.4078
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3231_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" 62.1025
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3231_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5247_n2000#" 67.8402
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.338058
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5247_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" 0.00749579
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3231_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5439_n2000#" 68.2589
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5439_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" -0.0465272
+cap "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3231_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4287_n2000#" 0.00106167
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5631_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5697_n2000#" -5726.53 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -28164 -1652 0 0 -8976 -800 -93936 -15932 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5697_n2000#" "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n73_n42#"
+merge "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n73_n42#" "m1_1445_n2378#"
+merge "m1_1445_n2378#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5439_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5439_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5247_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5247_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5055_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4863_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4863_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4671_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4671_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4479_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4479_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4287_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4287_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4095_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4095_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3903_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3903_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3711_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3711_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3519_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3327_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3327_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3135_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3135_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2943_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2943_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2751_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2751_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2559_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2559_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2367_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2367_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2175_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1983_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1983_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1791_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1791_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1599_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1599_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1407_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1407_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1215_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1215_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1023_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1023_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_831_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_639_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_639_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_447_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_447_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_255_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_255_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_63_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_63_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n129_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n129_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n321_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n321_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n513_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n513_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n705_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n897_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n897_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1089_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1089_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1281_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1281_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1473_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1473_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1665_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1665_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1857_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1857_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2049_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2241_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2241_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2433_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2433_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2625_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2625_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2817_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2817_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3009_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3009_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3201_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3201_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3393_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3585_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3585_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3777_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3777_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3969_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3969_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4161_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4161_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4353_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4353_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4545_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4545_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4737_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4737_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5505_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4929_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4929_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5121_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5121_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5313_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5313_n2000#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5631_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5631_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5439_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5439_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5247_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5247_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5055_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5055_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4863_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4863_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4671_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4671_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4479_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4479_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4287_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4287_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4095_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4095_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3903_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3903_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3711_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3711_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3519_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3519_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3327_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3327_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3135_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3135_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2943_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2943_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2751_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2751_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2559_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2559_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2367_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2367_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2175_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2175_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1983_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1983_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1791_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1791_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1599_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1599_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1407_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1407_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1215_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1215_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1023_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1023_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_831_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_831_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_639_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_639_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_447_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_447_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_255_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_255_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_63_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_63_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n129_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n129_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n321_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n321_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n513_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n513_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n705_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n705_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n897_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n897_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1089_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1089_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1281_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1281_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1473_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1473_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1665_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1665_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1857_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1857_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2049_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2049_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2241_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2241_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2433_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2433_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2625_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2625_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2817_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2817_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3009_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3009_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3201_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3201_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3393_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3393_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3585_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3585_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3777_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3777_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3969_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3969_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4161_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4161_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4353_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4353_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4545_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4545_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4737_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4737_n500#" "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n33_n181#"
+merge "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n33_n181#" "sky130_fd_pr__nfet_01v8_LELCNA_3/a_n33_n130#"
+merge "sky130_fd_pr__nfet_01v8_LELCNA_3/a_n33_n130#" "sky130_fd_pr__nfet_01v8_LELCNA_1/a_15_n42#"
+merge "sky130_fd_pr__nfet_01v8_LELCNA_1/a_15_n42#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5505_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5505_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5697_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5697_n500#" "m1_1619_n7290#"
+merge "m1_1619_n7290#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4929_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4929_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5121_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5121_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5313_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5313_n500#" "Vout"
+merge "sky130_fd_pr__pfet_01v8_RCZQRH_2/VSUBS" "sky130_fd_pr__pfet_01v8_M8SSUL_0/VSUBS" -4450.33 0 0 0 0 0 0 0 0 -4872 -284 -48552 -2856 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -51680 -3108 -1616679 -31608 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/VSUBS" "sky130_fd_pr__pfet_01v8_RCZQRH_0/VSUBS"
+merge "sky130_fd_pr__pfet_01v8_RCZQRH_0/VSUBS" "sky130_fd_pr__pfet_01v8_RCZQRH_1/VSUBS"
+merge "sky130_fd_pr__pfet_01v8_RCZQRH_1/VSUBS" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#"
+merge "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_15_n42#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/VSUBS"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/VSUBS" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5727_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5727_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5535_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5535_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5343_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5343_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5151_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_5151_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4959_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4959_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4767_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4767_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4575_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4575_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4383_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4383_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4191_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_4191_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3999_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3999_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3807_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3807_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3615_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3615_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3423_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3423_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3231_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3231_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3039_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_3039_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2847_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2847_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2655_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2655_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2463_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2463_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2271_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2271_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2079_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_2079_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1887_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1887_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1695_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1695_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1503_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1503_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1311_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1311_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1119_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_1119_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_927_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_927_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_735_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_735_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_543_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_543_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_351_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_351_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_159_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_159_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n33_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n33_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n225_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n225_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n417_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n417_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n609_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n609_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n801_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n801_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n993_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n993_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1185_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1185_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1377_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1377_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1569_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1569_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1761_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1761_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1953_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n1953_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2145_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2145_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2337_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2337_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2529_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2529_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2721_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2721_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2913_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n2913_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3105_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3105_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3297_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3297_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3489_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3489_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3681_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3681_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3873_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n3873_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4065_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4065_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4257_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4257_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4449_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4449_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4641_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4641_n500#" "sky130_fd_pr__pfet_01v8_XM5RRH_0/VSUBS"
+merge "sky130_fd_pr__pfet_01v8_XM5RRH_0/VSUBS" "sky130_fd_pr__nfet_01v8_LELCNA_3/a_15_n42#"
+merge "sky130_fd_pr__nfet_01v8_LELCNA_3/a_15_n42#" "sky130_fd_pr__nfet_01v8_LELCNA_3/a_n175_n216#"
+merge "sky130_fd_pr__nfet_01v8_LELCNA_3/a_n175_n216#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4833_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n4833_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5025_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5025_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5217_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5217_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5409_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5409_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5601_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5601_n500#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5789_n500#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5789_n500#" "VSS"
+merge "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_15_n42#" "sky130_fd_pr__nfet_01v8_LELCNA_0/a_15_n42#" -314.849 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6795 -494 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__nfet_01v8_LELCNA_0/a_15_n42#" "m1_1612_n6796#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5535_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5343_n2000#" -15257 0 0 0 0 0 0 0 0 -55488 -3264 -9744 -452 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -61472 -3684 -3455722 -63502 -854201 -24204 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5343_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5151_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5151_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4959_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4959_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4767_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4767_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4575_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4575_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4383_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4383_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4191_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_4191_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3999_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3999_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3807_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3807_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3615_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3615_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3423_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3423_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3231_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3231_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3039_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_3039_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2847_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2847_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2655_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2655_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2463_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2463_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2271_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2271_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2079_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_2079_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1887_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1887_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1695_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1695_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1503_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1503_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1311_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1311_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1119_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_1119_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_927_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_927_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_735_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_735_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_543_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_543_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_351_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_351_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_159_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_159_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n33_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n33_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n225_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n225_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n417_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n417_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n609_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n609_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n801_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n801_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n993_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n993_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1185_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1185_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1377_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1377_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1569_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1569_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1761_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1761_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1953_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n1953_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2145_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2145_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2337_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2337_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2529_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2529_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2721_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2721_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2913_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n2913_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3105_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3105_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3297_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3297_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3489_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3489_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3681_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3681_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3873_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n3873_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4065_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4065_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4257_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4257_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4449_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4449_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4641_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4641_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4833_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n4833_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5025_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5217_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5217_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5409_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5409_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5601_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5601_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5727_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_5727_n2000#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5789_n2000#" "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_15_n84#"
+merge "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_15_n84#" "sky130_fd_pr__pfet_01v8_XM5RRH_0/w_n211_n303#"
+merge "sky130_fd_pr__pfet_01v8_XM5RRH_0/w_n211_n303#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_15_n42#"
+merge "sky130_fd_pr__nfet_01v8_LELCNA_2/a_15_n42#" "VDD"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_399_1031#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_207_1031#" -7696.3 -14157588 -20470 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -4926 -362 0 0 -1980148 -59671 -39862 -3058 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_207_1031#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_15_1031#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_15_1031#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n177_1031#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n177_1031#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#"
+merge "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_15_n42#" "m1_279_n1662#"
+merge "m1_279_n1662#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n369_1031#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n369_1031#" "a_200_n1684#"
+merge "a_200_n1684#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#"
+merge "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n73_n42#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_304_n1096#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_304_n1096#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_112_n1096#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_112_n1096#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n80_n1096#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n80_n1096#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n272_n1096#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n272_n1096#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n464_n1096#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n464_n1096#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n175_n216#"
+merge "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n175_n216#" "sky130_fd_pr__nfet_01v8_LELCNA_1/a_n73_n42#"
+merge "sky130_fd_pr__nfet_01v8_LELCNA_1/a_n73_n42#" "m1_1320_n7295#"
+merge "m1_1320_n7295#" "sky130_fd_pr__nfet_01v8_LELCNA_1/a_n175_n216#"
+merge "sky130_fd_pr__nfet_01v8_LELCNA_1/a_n175_n216#" "li_1443_n7284#"
+merge "li_1443_n7284#" "sky130_fd_pr__nfet_01v8_LELCNA_0/a_n73_n42#"
+merge "sky130_fd_pr__nfet_01v8_LELCNA_0/a_n73_n42#" "m1_182_n3800#"
+merge "m1_182_n3800#" "sky130_fd_pr__nfet_01v8_LELCNA_0/a_n175_n216#"
+merge "sky130_fd_pr__nfet_01v8_LELCNA_0/a_n175_n216#" "li_1427_n6785#"
+merge "li_1427_n6785#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5891_n674#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5891_n674#" "li_n1_n7509#"
+merge "li_n1_n7509#" "w_359_n7507#"
+merge "sky130_fd_pr__pfet_01v8_RCZQRH_2/w_n211_n261#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_n73_n42#" -9632.13 0 0 0 0 -120500 -11248 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -456975 -36838 -951862 -42690 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_n73_n42#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/w_n5927_n2219#" "sky130_fd_pr__pfet_01v8_RCZQRH_0/w_n211_n261#"
+merge "sky130_fd_pr__pfet_01v8_RCZQRH_0/w_n211_n261#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/w_n211_n261#"
+merge "sky130_fd_pr__pfet_01v8_RCZQRH_1/w_n211_n261#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_351_n1000#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_351_n1000#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_255_n1000#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_255_n1000#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_159_n1000#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_159_n1000#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_63_n1000#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_63_n1000#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n33_n1000#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n33_n1000#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n129_n1000#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n129_n1000#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n225_n1000#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n225_n1000#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n321_n1000#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n321_n1000#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n417_n1000#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n417_n1000#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n509_n1000#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_n509_n1000#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n73_n42#"
+merge "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n73_n42#" "m1_24_n3513#"
+merge "m1_24_n3513#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_447_n1000#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/a_447_n1000#" "li_35_n1535#"
+merge "li_35_n1535#" "sky130_fd_pr__pfet_01v8_QVWFKQ_0/w_n647_n1219#"
+merge "sky130_fd_pr__pfet_01v8_QVWFKQ_0/w_n647_n1219#" "li_42_n3682#"
+merge "li_42_n3682#" "w_1274_n3912#"
+merge "sky130_fd_pr__pfet_01v8_RCZQRH_2/a_n33_n139#" "m1_1557_n2525#" -627.089 0 0 0 0 0 0 0 0 -4872 -284 -9744 -452 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9112 -672 -22206 -1518 0 0 0 0 0 0 0 0 0 0
+merge "m1_1557_n2525#" "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n73_n84#"
+merge "sky130_fd_pr__pfet_01v8_XM5RRH_0/a_n73_n84#" "sky130_fd_pr__nfet_01v8_LELCNA_3/a_n73_n42#"
+merge "sky130_fd_pr__nfet_01v8_LELCNA_3/a_n73_n42#" "sky130_fd_pr__nfet_01v8_LELCNA_1/a_n33_n130#"
+merge "sky130_fd_pr__nfet_01v8_LELCNA_1/a_n33_n130#" "m1_1558_n7386#"
+merge "m1_1558_n7386#" "a_1518_n5270#"
+merge "sky130_fd_pr__pfet_01v8_RCZQRH_0/a_n33_n139#" "Vin" -7669.06 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -673458 -25042 0 0 0 0 0 0 0 0 0 0
+merge "Vin" "m1_1558_n3053#"
+merge "m1_1558_n3053#" "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#"
+merge "sky130_fd_pr__pfet_01v8_M8SSUL_0/a_n5745_n2097#" "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n33_n139#"
+merge "sky130_fd_pr__pfet_01v8_RCZQRH_1/a_n33_n139#" "m1_1556_n3570#"
+merge "m1_1556_n3570#" "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n33_n130#"
+merge "sky130_fd_pr__nfet_01v8_LELCNA_2/a_n33_n130#" "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#"
+merge "sky130_fd_pr__nfet_01v8_4RF2RR_0/a_n5747_n591#" "m1_1558_n3800#"
+merge "m1_1558_n3800#" "sky130_fd_pr__nfet_01v8_LELCNA_0/a_n33_n130#"
+merge "sky130_fd_pr__nfet_01v8_LELCNA_0/a_n33_n130#" "m1_1558_n6881#"
+merge "m1_1558_n6881#" "m1_1557_n6680#"

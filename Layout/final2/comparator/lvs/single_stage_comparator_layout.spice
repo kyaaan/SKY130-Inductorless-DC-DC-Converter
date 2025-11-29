@@ -1,0 +1,38 @@
+* NGSPICE file created from single_stage_comparator.ext - technology: sky130A
+
+.subckt sky130_fd_pr__nfet_01v8_KS77BF a_n175_n224# a_n73_n50# a_n33_n138# a_15_n50#
+X0 a_15_n50# a_n33_n138# a_n73_n50# a_n175_n224# sky130_fd_pr__nfet_01v8 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=0.15
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_9WV6P8 a_n73_n100# a_15_n100# w_n211_n319# a_n33_n197#
+X0 a_15_n100# a_n33_n197# a_n73_n100# w_n211_n319# sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_9DT9KF a_15_n200# a_n175_n374# a_n73_n200# a_n33_n288#
+X0 a_15_n200# a_n33_n288# a_n73_n200# a_n175_n374# sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.15
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_WY8YY9 a_n73_n400# a_15_n400# w_n211_n619# a_n33_n497#
+X0 a_15_n400# a_n33_n497# a_n73_n400# w_n211_n619# sky130_fd_pr__pfet_01v8 ad=1.16 pd=8.58 as=1.16 ps=8.58 w=4 l=0.15
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_2LRMWB a_n178_n224# a_n76_n50# a_n33_n138# a_18_n50#
+X0 a_18_n50# a_n33_n138# a_n76_n50# a_n178_n224# sky130_fd_pr__nfet_01v8 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=0.18
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_AS8FFY a_n33_n147# a_n76_n50# w_n214_n269# a_18_n50#
+X0 a_18_n50# a_n33_n147# a_n76_n50# w_n214_n269# sky130_fd_pr__pfet_01v8 ad=0.145 pd=1.58 as=0.145 ps=1.58 w=0.5 l=0.18
+.ends
+
+.subckt single_stage_comparator Vdd Vout Vinm Vinp Vbias Vss
+XXM1 Vss Vss m1_744_n906# m1_2366_n420# sky130_fd_pr__nfet_01v8_KS77BF
+XXM2 Vdd m1_2366_n420# Vdd m1_744_n906# sky130_fd_pr__pfet_01v8_9WV6P8
+XXM3 Vout Vss Vss m1_2366_n420# sky130_fd_pr__nfet_01v8_9DT9KF
+XXM4 Vout Vdd Vdd m1_2366_n420# sky130_fd_pr__pfet_01v8_WY8YY9
+XXM5 Vss m1_656_n244# Vinm m1_284_n894# sky130_fd_pr__nfet_01v8_2LRMWB
+XXM6 m1_656_n244# Vdd Vdd m1_656_n244# sky130_fd_pr__pfet_01v8_AS8FFY
+XXM9 m1_656_n244# Vdd Vdd m1_744_n906# sky130_fd_pr__pfet_01v8_AS8FFY
+XXM8 Vss m1_284_n894# Vinp m1_744_n906# sky130_fd_pr__nfet_01v8_2LRMWB
+XXM10 Vbias Vss Vbias m1_284_n894# sky130_fd_pr__nfet_01v8_KS77BF
+.ends
+

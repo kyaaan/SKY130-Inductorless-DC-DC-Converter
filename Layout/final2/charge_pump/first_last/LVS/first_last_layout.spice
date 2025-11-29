@@ -1,0 +1,61 @@
+* NGSPICE file created from first_last.ext - technology: sky130A
+
+.subckt sky130_fd_pr__nfet_g5v0d10v5_52J7DW a_503_n1088# a_n445_n1088# a_n953_n1222#
++ a_n503_n1000# a_345_n1088# a_n287_n1088# a_n345_n1000# a_n819_n1000# a_187_n1088#
++ a_n761_n1088# a_n187_n1000# a_661_n1088# a_n661_n1000# a_129_n1000# a_29_n1088#
++ a_603_n1000# a_445_n1000# a_287_n1000# a_n129_n1088# a_761_n1000# a_n29_n1000# a_n603_n1088#
+X0 a_445_n1000# a_345_n1088# a_287_n1000# a_n953_n1222# sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1 a_n503_n1000# a_n603_n1088# a_n661_n1000# a_n953_n1222# sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X2 a_n29_n1000# a_n129_n1088# a_n187_n1000# a_n953_n1222# sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X3 a_603_n1000# a_503_n1088# a_445_n1000# a_n953_n1222# sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X4 a_n661_n1000# a_n761_n1088# a_n819_n1000# a_n953_n1222# sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X5 a_n187_n1000# a_n287_n1088# a_n345_n1000# a_n953_n1222# sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X6 a_761_n1000# a_661_n1088# a_603_n1000# a_n953_n1222# sky130_fd_pr__nfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X7 a_287_n1000# a_187_n1088# a_129_n1000# a_n953_n1222# sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X8 a_n345_n1000# a_n445_n1088# a_n503_n1000# a_n953_n1222# sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X9 a_129_n1000# a_29_n1088# a_n29_n1000# a_n953_n1222# sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+.ends
+
+.subckt sky130_fd_pr__nfet_g5v0d10v5_ERS84V a_108_n588# a_50_n500# a_n208_n588# a_266_n588#
++ a_n366_n588# a_n108_n500# a_n266_n500# a_n50_n588# a_n424_n500# a_208_n500# a_366_n500#
++ a_n558_n722#
+X0 a_n108_n500# a_n208_n588# a_n266_n500# a_n558_n722# sky130_fd_pr__nfet_g5v0d10v5 ad=0.725 pd=5.29 as=0.725 ps=5.29 w=5 l=0.5
+X1 a_208_n500# a_108_n588# a_50_n500# a_n558_n722# sky130_fd_pr__nfet_g5v0d10v5 ad=0.725 pd=5.29 as=0.725 ps=5.29 w=5 l=0.5
+X2 a_n266_n500# a_n366_n588# a_n424_n500# a_n558_n722# sky130_fd_pr__nfet_g5v0d10v5 ad=0.725 pd=5.29 as=1.45 ps=10.58 w=5 l=0.5
+X3 a_366_n500# a_266_n588# a_208_n500# a_n558_n722# sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.58 as=0.725 ps=5.29 w=5 l=0.5
+X4 a_50_n500# a_n50_n588# a_n108_n500# a_n558_n722# sky130_fd_pr__nfet_g5v0d10v5 ad=0.725 pd=5.29 as=0.725 ps=5.29 w=5 l=0.5
+.ends
+
+.subckt sky130_fd_pr__nfet_g5v0d10v5_KUKVJU a_n345_n500# a_n503_n500# a_129_n500#
++ a_287_n500# a_445_n500# a_n637_n722# a_29_n588# a_n129_n588# a_187_n588# a_n287_n588#
++ a_345_n588# a_n29_n500# a_n187_n500# a_n445_n588#
+X0 a_n187_n500# a_n287_n588# a_n345_n500# a_n637_n722# sky130_fd_pr__nfet_g5v0d10v5 ad=0.725 pd=5.29 as=0.725 ps=5.29 w=5 l=0.5
+X1 a_287_n500# a_187_n588# a_129_n500# a_n637_n722# sky130_fd_pr__nfet_g5v0d10v5 ad=0.725 pd=5.29 as=0.725 ps=5.29 w=5 l=0.5
+X2 a_n345_n500# a_n445_n588# a_n503_n500# a_n637_n722# sky130_fd_pr__nfet_g5v0d10v5 ad=0.725 pd=5.29 as=1.45 ps=10.58 w=5 l=0.5
+X3 a_129_n500# a_29_n588# a_n29_n500# a_n637_n722# sky130_fd_pr__nfet_g5v0d10v5 ad=0.725 pd=5.29 as=0.725 ps=5.29 w=5 l=0.5
+X4 a_445_n500# a_345_n588# a_287_n500# a_n637_n722# sky130_fd_pr__nfet_g5v0d10v5 ad=1.45 pd=10.58 as=0.725 ps=5.29 w=5 l=0.5
+X5 a_n29_n500# a_n129_n588# a_n187_n500# a_n637_n722# sky130_fd_pr__nfet_g5v0d10v5 ad=0.725 pd=5.29 as=0.725 ps=5.29 w=5 l=0.5
+.ends
+
+.subckt sky130_fd_pr__pfet_g5v0d10v5_TUNYG9 a_n503_n1000# a_n345_n1000# a_29_n1097#
++ a_n187_n1000# a_n129_n1097# a_n445_n1097# a_345_n1097# a_n287_n1097# w_n703_n1297#
++ a_187_n1097# a_129_n1000# a_445_n1000# a_287_n1000# a_n29_n1000#
+X0 a_129_n1000# a_29_n1097# a_n29_n1000# w_n703_n1297# sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1 a_445_n1000# a_345_n1097# a_287_n1000# w_n703_n1297# sky130_fd_pr__pfet_g5v0d10v5 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X2 a_n29_n1000# a_n129_n1097# a_n187_n1000# w_n703_n1297# sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X3 a_n187_n1000# a_n287_n1097# a_n345_n1000# w_n703_n1297# sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X4 a_287_n1000# a_187_n1097# a_129_n1000# w_n703_n1297# sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X5 a_n345_n1000# a_n445_n1097# a_n503_n1000# w_n703_n1297# sky130_fd_pr__pfet_g5v0d10v5 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+.ends
+
+.subckt first_last OUT IN CON
+XXM1 m1_n2514_n770# m1_n2514_n770# IN IN m1_n2514_n770# m1_n2514_n770# OUT IN m1_n2514_n770#
++ m1_n2514_n770# IN m1_n2514_n770# OUT IN m1_n2514_n770# OUT IN OUT m1_n2514_n770#
++ IN OUT m1_n2514_n770# sky130_fd_pr__nfet_g5v0d10v5_52J7DW
+XXM2 IN OUT IN IN IN IN OUT IN IN IN OUT IN sky130_fd_pr__nfet_g5v0d10v5_ERS84V
+XXM3 m1_n2514_n770# IN IN m1_n2514_n770# IN IN OUT OUT OUT OUT OUT m1_n2514_n770#
++ IN OUT sky130_fd_pr__nfet_g5v0d10v5_KUKVJU
+XXM4 CON m1_n2514_n770# OUT CON OUT OUT OUT OUT CON OUT CON CON m1_n2514_n770# m1_n2514_n770#
++ sky130_fd_pr__pfet_g5v0d10v5_TUNYG9
+.ends
+

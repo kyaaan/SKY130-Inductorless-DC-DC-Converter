@@ -1,0 +1,35 @@
+** sch_path: /foss/designs/charge_pump_thesis/Simulation/charge_pump_sims/Testbench_CP_CC_MaxEff_POST.sch
+**.subckt Testbench_CP_CC_MaxEff_POST
+C7 Vout GND 250p m=1
+RLOAD net1 GND 10k m=1
+VLOAD Vout net1 0
+VIN Vin GND 1.2
+VCLKA CLKA GND PULSE(0 1.2 0ns 0.1ns 0.1ns 25ns 50ns)
+VCLKB CLKB GND PULSE(0 1.2 25ns 0.1ns 0.1ns 25ns 50ns)
+x1 Vin Vout CLKA CLKB POST_Charge_Pump_Max_Eff
+**** begin user architecture code
+
+
+.include /foss/designs/charge_pump_thesis/Layout/final/charge_pump/Charge_Pump_Max_Eff_postlayout.spice
+
+.measure tran Iload_avg  AVG   I(VLOAD)                                 FROM=4u TO=10u
+.measure tran Vout_avg   AVG   V(VOUT)                                  FROM=4u TO=10u
+.measure tran Pout_avg   PARAM = '-Vout_avg * Iload_avg'
+.measure tran Pin_avg    AVG   par('V(VIN)  * -I(VIN)')                 FROM=4u TO=10u
+.measure tran Pclka_avg  AVG   par('V(CLKA) * -I(VCLKA)')               FROM=4u TO=10u
+.measure tran Pclkb_avg  AVG   par('V(CLKB) * -I(VCLKB)')               FROM=4u TO=10u
+
+.measure tran ETA        PARAM = 'Pout_avg / (Pin_avg + Pclka_avg + Pclkb_avg)'
+
+.control
+  tran 0.1ns 10us
+  plot VOUT
+.endc
+
+.save all
+
+.lib /foss/pdks/sky130A/libs.tech/combined/sky130.lib.spice tt
+**** end user architecture code
+**.ends
+.GLOBAL GND
+.end

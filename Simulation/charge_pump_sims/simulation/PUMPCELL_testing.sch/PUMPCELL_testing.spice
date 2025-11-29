@@ -1,0 +1,15 @@
+** sch_path: /foss/designs/charge_pump_thesis/Simulation/charge_pump_sims/PUMPCELL_testing.sch
+**.subckt PUMPCELL_testing OUT IN CON
+*.ipin IN
+*.ipin OUT
+*.ipin CON
+XM11 net1 OUT IN IN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=13 nf=6 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+XM10 net1 OUT CON CON sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=25 nf=12 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+XM9 OUT IN IN IN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=25 nf=20 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+XM18 OUT net1 IN IN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=25 nf=20 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+**.ends
+.end

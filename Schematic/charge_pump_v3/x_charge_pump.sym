@@ -1,0 +1,24 @@
+v {xschem version=3.4.7 file_version=1.2}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=x1"
+}
+V {}
+S {}
+E {}
+L 4 120 -180 140 -180 {}
+L 4 400 -180 420 -180 {}
+L 4 120 -120 140 -120 {}
+L 4 120 -100 140 -100 {}
+B 5 117.5 -182.5 122.5 -177.5 {name=Vin dir=in}
+B 5 417.5 -182.5 422.5 -177.5 {name=Vout dir=out}
+B 5 117.5 -122.5 122.5 -117.5 {name=CLKA dir=in}
+B 5 117.5 -102.5 122.5 -97.5 {name=CLKB dir=in}
+P 4 5 400 -190 140 -190 140 -90 400 -90 400 -190 {}
+T {@symname} 216 -146 0 0 0.3 0.3 {}
+T {@name} 405 -202 0 0 0.2 0.2 {}
+T {Vin} 145 -184 0 0 0.2 0.2 {}
+T {Vout} 365 -184 0 0 0.2 0.2 {}
+T {CLKA} 145 -124 0 0 0.2 0.2 {}
+T {CLKB} 145 -104 0 0 0.2 0.2 {}

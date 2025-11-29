@@ -1,0 +1,10 @@
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/std_cells/INVERTER.sch
+**.subckt INVERTER x y VDDPIN VSSPIN
+*.opin y
+*.ipin x
+XM1 y x VSSPIN VSSPIN sky130_fd_pr__nfet_01v8 L=0.15 W=2 nf=2 ad=0.29 as=0.58 pd=2.58 ps=5.16 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1 m=1
+XM2 y x VDDPIN VDDPIN sky130_fd_pr__pfet_01v8 L=0.15 W=4 nf=2 ad=0.58 as=1.16 pd=4.58 ps=9.16 nrd=0.0725 nrs=0.0725 sa=0 sb=0 sd=0
++ mult=1 m=1
+**.ends
+.end

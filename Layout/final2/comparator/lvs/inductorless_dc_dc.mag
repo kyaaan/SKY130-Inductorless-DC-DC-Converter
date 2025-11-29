@@ -1,0 +1,13 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1759274716
+use Charge_Pump_Max_Eff  Charge_Pump_Max_Eff_0 /foss/designs/charge_pump_thesis/Layout/final/charge_pump
+timestamp 1759274716
+transform 1 0 43256 0 1 56000
+box -43256 -56000 105466 61589
+use single_stage_comparator  single_stage_comparator_0 /foss/designs/charge_pump_thesis/Layout/final/comparator
+timestamp 1759274716
+transform 1 0 93984 0 1 61528
+box -184 -2200 2906 208
+<< end >>

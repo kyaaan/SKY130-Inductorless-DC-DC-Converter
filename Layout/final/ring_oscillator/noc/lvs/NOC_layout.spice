@@ -1,0 +1,30 @@
+* NGSPICE file created from NOC.ext - technology: sky130A
+
+X0 m1_1985_567# m1_877_567# VSS VSS sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+X1 m1_1985_567# m1_877_567# VDD VDD sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+X2 m1_783_n1283# m1_1985_567# VSS VSS sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=1.9488 ps=20.4 w=0.42 l=0.15
+X3 m1_783_n1283# m1_1985_567# VDD VDD sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=4.408 ps=38.52 w=1 l=0.15
+X4 CLKB m1_2825_567# VSS VSS sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X5 CLKB m1_2825_567# VDD VDD sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0 ps=0 w=1 l=0.15
+X6 m1_2825_567# m1_783_n1283# VSS VSS sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X7 m1_2825_567# m1_783_n1283# VDD VDD sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0 ps=0 w=1 l=0.15
+X8 m1_1985_n833# m1_879_n833# VSS VSS sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X9 m1_1985_n833# m1_879_n833# VDD VDD sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0 ps=0 w=1 l=0.15
+X10 m1_741_41# m1_1985_n833# VSS VSS sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X11 m1_741_41# m1_1985_n833# VDD VDD sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0 ps=0 w=1 l=0.15
+X12 m1_2827_n833# m1_741_41# VSS VSS sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X13 m1_2827_n833# m1_741_41# VDD VDD sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0 ps=0 w=1 l=0.15
+X14 CLKA m1_2827_n833# VSS VSS sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0 ps=0 w=0.42 l=0.15
+X15 CLKA m1_2827_n833# VDD VDD sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0 ps=0 w=1 l=0.15
+X16 nand_1_0/m1_182_n420# m1_656_1038# m1_877_567# VSS sky130_fd_pr__nfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.15
+X17 VSS m1_741_41# nand_1_0/m1_182_n420# VSS sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0.4872 ps=4.52 w=0.84 l=0.15
+X18 VDD m1_656_1038# m1_877_567# VDD sky130_fd_pr__pfet_01v8 ad=0.348 pd=2.98 as=0.348 ps=2.98 w=1.2 l=0.15
+X19 m1_877_567# m1_741_41# VDD VDD sky130_fd_pr__pfet_01v8 ad=0.696 pd=5.96 as=0 ps=0 w=1.2 l=0.15
+X20 nand_1_1/m1_182_n420# m1_307_567# m1_879_n833# VSS sky130_fd_pr__nfet_01v8 ad=0.4872 pd=4.52 as=0.2436 ps=2.26 w=0.84 l=0.15
+X21 VSS m1_783_n1283# nand_1_1/m1_182_n420# VSS sky130_fd_pr__nfet_01v8 ad=0 pd=0 as=0 ps=0 w=0.84 l=0.15
+X22 VDD m1_307_567# m1_879_n833# VDD sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0.696 ps=5.96 w=1.2 l=0.15
+X23 m1_879_n833# m1_783_n1283# VDD VDD sky130_fd_pr__pfet_01v8 ad=0 pd=0 as=0 ps=0 w=1.2 l=0.15
+X24 m1_307_567# In VDD VDD sky130_fd_pr__pfet_01v8 ad=0.348 pd=2.98 as=0 ps=0 w=1.2 l=0.15
+X25 m1_307_567# In VSS VSS sky130_fd_pr__nfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.15
+X26 m1_656_1038# m1_307_567# VDD VDD sky130_fd_pr__pfet_01v8 ad=0.348 pd=2.98 as=0 ps=0 w=1.2 l=0.15
+X27 m1_656_1038# m1_307_567# VSS VSS sky130_fd_pr__nfet_01v8 ad=0.2436 pd=2.26 as=0 ps=0 w=0.84 l=0.15

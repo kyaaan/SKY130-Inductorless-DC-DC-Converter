@@ -1,0 +1,10 @@
+* NGSPICE file created from stacked_mim_caps.ext - technology: sky130A
+
+.subckt stacked_mim_caps top bottom
+X0 top bottom sky130_fd_pr__cap_mim_m3_1 l=25 w=25
+X1 bottom top sky130_fd_pr__cap_mim_m3_2 l=25 w=25
+C0 bottom top 0.1163p
+C1 top VSUBS 4.66541f
+C2 bottom VSUBS 21.8601f
+.ends
+

@@ -1,0 +1,44 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1759324409
+<< locali >>
+rect 508 -154 626 230
+rect 500 -790 628 -598
+<< metal1 >>
+rect 458 454 880 516
+rect 560 -164 610 454
+rect 642 266 696 330
+rect 696 -150 830 224
+rect 402 -353 446 -352
+rect 638 -353 700 -206
+rect 402 -415 700 -353
+rect 402 -416 446 -415
+rect 638 -554 700 -415
+rect 764 -349 830 -150
+rect 914 -349 954 -348
+rect 764 -415 954 -349
+rect 550 -1014 602 -594
+rect 764 -606 830 -415
+rect 914 -418 954 -415
+rect 700 -778 830 -606
+rect 630 -884 704 -824
+rect 456 -1076 878 -1014
+use sky130_fd_pr__nfet_01v8_ACQTMB  XM1
+timestamp 1759324409
+transform 1 0 667 0 1 -694
+box -211 -310 211 310
+use sky130_fd_pr__pfet_01v8_MAFYDU  XM2
+timestamp 1759324409
+transform 1 0 669 0 1 35
+box -211 -419 211 419
+<< labels >>
+flabel metal1 402 -416 446 -352 0 FreeSans 256 0 0 0 x
+port 0 nsew
+flabel metal1 914 -418 954 -348 0 FreeSans 256 0 0 0 y
+port 1 nsew
+flabel metal1 580 456 780 516 0 FreeSans 256 0 0 0 VDDPIN
+port 2 nsew
+flabel metal1 570 -1076 602 -1012 0 FreeSans 256 0 0 0 VSSPIN
+port 3 nsew
+<< end >>

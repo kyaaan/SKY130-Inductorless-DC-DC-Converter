@@ -1,0 +1,78 @@
+
+Circuit 1 cell sky130_fd_pr__cap_mim_m3_1 and Circuit 2 cell sky130_fd_pr__cap_mim_m3_1 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_1 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__cap_mim_m3_1      |Circuit 2: sky130_fd_pr__cap_mim_m3_1      
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__cap_mim_m3_1 and sky130_fd_pr__cap_mim_m3_1 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__cap_mim_m3_2 and Circuit 2 cell sky130_fd_pr__cap_mim_m3_2 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_2 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__cap_mim_m3_2      |Circuit 2: sky130_fd_pr__cap_mim_m3_2      
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__cap_mim_m3_2 and sky130_fd_pr__cap_mim_m3_2 are equivalent.
+
+Subcircuit summary:
+Circuit 1: stacked_mim_caps                |Circuit 2: stacked_mim_caps                
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__cap_mim_m3_1 (1)             |sky130_fd_pr__cap_mim_m3_1 (40->1)         
+sky130_fd_pr__cap_mim_m3_2 (1)             |sky130_fd_pr__cap_mim_m3_2 (40->1)         
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely with property errors.
+sky130_fd_pr__cap_mim_m3_2:1 vs. sky130_fd_pr__cap_mim_m3_2:C7:
+ M circuit1: 1   circuit2: 40   (delta=39, cutoff=0)
+sky130_fd_pr__cap_mim_m3_1:0 vs. sky130_fd_pr__cap_mim_m3_1:C10:
+ M circuit1: 1   circuit2: 40   (delta=39, cutoff=0)
+
+Subcircuit pins:
+Circuit 1: stacked_mim_caps                |Circuit 2: stacked_mim_caps                
+-------------------------------------------|-------------------------------------------
+top                                        |top                                        
+bottom                                     |bottom                                     
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes stacked_mim_caps and stacked_mim_caps are equivalent.
+
+Flattening instances of stacked_mim_caps in cell stacked_mim_caps_array (0) makes a better match
+Making another compare attempt.
+
+Class stacked_mim_caps_array (0):  Merged 78 parallel devices.
+Subcircuit summary:
+Circuit 1: stacked_mim_caps_array          |Circuit 2: stacked_mim_caps                
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__cap_mim_m3_1 (40->1)         |sky130_fd_pr__cap_mim_m3_1 (40->1)         
+sky130_fd_pr__cap_mim_m3_2 (40->1)         |sky130_fd_pr__cap_mim_m3_2 (40->1)         
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: stacked_mim_caps_array          |Circuit 2: stacked_mim_caps                
+-------------------------------------------|-------------------------------------------
+top                                        |top                                        
+bottom                                     |bottom                                     
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes stacked_mim_caps_array and stacked_mim_caps are equivalent.
+
+Final result: Circuits match uniquely.
+.
+
+The following cells had property errors:
+ stacked_mim_caps

@@ -1,0 +1,98 @@
+magic
+tech sky130A
+timestamp 1756567019
+<< pwell >>
+rect -139 -1379 139 1379
+<< mvnmos >>
+rect -25 -1250 25 1250
+<< mvndiff >>
+rect -54 1244 -25 1250
+rect -54 -1244 -48 1244
+rect -31 -1244 -25 1244
+rect -54 -1250 -25 -1244
+rect 25 1244 54 1250
+rect 25 -1244 31 1244
+rect 48 -1244 54 1244
+rect 25 -1250 54 -1244
+<< mvndiffc >>
+rect -48 -1244 -31 1244
+rect 31 -1244 48 1244
+<< mvpsubdiff >>
+rect -121 1355 121 1361
+rect -121 1338 -67 1355
+rect 67 1338 121 1355
+rect -121 1332 121 1338
+rect -121 1307 -92 1332
+rect -121 -1307 -115 1307
+rect -98 -1307 -92 1307
+rect 92 1307 121 1332
+rect -121 -1332 -92 -1307
+rect 92 -1307 98 1307
+rect 115 -1307 121 1307
+rect 92 -1332 121 -1307
+rect -121 -1338 121 -1332
+rect -121 -1355 -67 -1338
+rect 67 -1355 121 -1338
+rect -121 -1361 121 -1355
+<< mvpsubdiffcont >>
+rect -67 1338 67 1355
+rect -115 -1307 -98 1307
+rect 98 -1307 115 1307
+rect -67 -1355 67 -1338
+<< poly >>
+rect -25 1286 25 1294
+rect -25 1269 -17 1286
+rect 17 1269 25 1286
+rect -25 1250 25 1269
+rect -25 -1269 25 -1250
+rect -25 -1286 -17 -1269
+rect 17 -1286 25 -1269
+rect -25 -1294 25 -1286
+<< polycont >>
+rect -17 1269 17 1286
+rect -17 -1286 17 -1269
+<< locali >>
+rect -115 1338 -67 1355
+rect 67 1338 115 1355
+rect -115 1307 -98 1338
+rect 98 1307 115 1338
+rect -25 1269 -17 1286
+rect 17 1269 25 1286
+rect -48 1244 -31 1252
+rect -48 -1252 -31 -1244
+rect 31 1244 48 1252
+rect 31 -1252 48 -1244
+rect -25 -1286 -17 -1269
+rect 17 -1286 25 -1269
+rect -115 -1338 -98 -1307
+rect 98 -1338 115 -1307
+rect -115 -1355 -67 -1338
+rect 67 -1355 115 -1338
+<< viali >>
+rect -17 1269 17 1286
+rect -48 -1244 -31 1244
+rect 31 -1244 48 1244
+rect -17 -1286 17 -1269
+<< metal1 >>
+rect -23 1286 23 1289
+rect -23 1269 -17 1286
+rect 17 1269 23 1286
+rect -23 1266 23 1269
+rect -51 1244 -28 1250
+rect -51 -1244 -48 1244
+rect -31 -1244 -28 1244
+rect -51 -1250 -28 -1244
+rect 28 1244 51 1250
+rect 28 -1244 31 1244
+rect 48 -1244 51 1244
+rect 28 -1250 51 -1244
+rect -23 -1269 23 -1266
+rect -23 -1286 -17 -1269
+rect 17 -1286 23 -1269
+rect -23 -1289 23 -1286
+<< properties >>
+string FIXED_BBOX -106 -1346 106 1346
+string gencell sky130_fd_pr__nfet_g5v0d10v5
+string library sky130
+string parameters w 25 l 0.50 m 1 nf 1 diffcov 100 polycov 100 guard 1 glc 1 grc 1 gtc 1 gbc 1 tbcov 100 rlcov 100 topc 1 botc 1 poverlap 0 doverlap 1 lmin 0.50 wmin 0.42 class mosfet compatible {sky130_fd_pr__nfet_01v8 sky130_fd_pr__nfet_01v8_lvt  sky130_fd_bs_flash__special_sonosfet_star  sky130_fd_pr__nfet_g5v0d10v5 sky130_fd_pr__nfet_05v0_nvt  sky130_fd_pr__nfet_03v3_nvt} full_metal 1 viasrc 100 viadrn 100 viagate 100 viagb 0 viagr 0 viagl 0 viagt 0
+<< end >>

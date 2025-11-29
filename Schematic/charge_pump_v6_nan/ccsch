@@ -1,0 +1,80 @@
+v {xschem version=3.4.8RC file_version=1.2}
+G {}
+K {}
+V {}
+S {}
+F {}
+E {}
+N 130 70 340 70 {lab=CCout}
+N 340 70 340 140 {lab=CCout}
+N 320 170 340 170 {lab=CCout}
+N 320 140 320 170 {lab=CCout}
+N 320 140 340 140 {lab=CCout}
+N 410 170 410 240 {lab=CCclk2}
+N 380 170 410 170 {lab=CCclk2}
+N 340 200 340 320 {lab=CCcon}
+N 590 220 590 240 {lab=CCcon}
+N 340 220 590 220 {lab=CCcon}
+N 340 280 380 280 {lab=CCcon}
+N 410 280 410 300 {lab=OUT}
+N 410 300 440 300 {lab=OUT}
+N 440 280 440 300 {lab=OUT}
+N 440 280 560 280 {lab=OUT}
+N 620 280 680 280 {lab=CCclk2}
+N 680 170 680 280 {lab=CCclk2}
+N 410 170 680 170 {lab=CCclk2}
+N 530 280 530 290 {lab=OUT}
+N 680 280 680 610 {
+lab=CCclk2}
+N 130 160 130 320 {lab=CCcon}
+N 130 320 340 320 {lab=CCcon}
+N 530 290 530 310 {lab=OUT}
+N 590 280 590 310 {lab=CCclk2}
+N 590 310 630 310 {lab=CCclk2}
+N 630 280 630 310 {lab=CCclk2}
+C {ipin.sym} 130 160 0 0 {name=p3 lab=CCcon}
+C {ipin.sym} 680 610 3 0 {name=p6 lab=CCclk2}
+C {opin.sym} 530 310 1 0 {name=p1 lab=OUT}
+C {ipin.sym} 130 70 0 0 {name=p2 lab=CCout}
+C {sky130_fd_pr/nfet_g5v0d10v5.sym} 360 170 2 0 {name=M30
+W=160
+L=0.5
+nf=1
+mult=1
+ad="'int((nf+1)/2) * W/nf * 0.29'" 
+pd="'2*int((nf+1)/2) * (W/nf + 0.29)'"
+as="'int((nf+2)/2) * W/nf * 0.29'" 
+ps="'2*int((nf+2)/2) * (W/nf + 0.29)'"
+nrd="'0.29 / W'" nrs="'0.29 / W'"
+sa=0 sb=0 sd=0
+model=nfet_g5v0d10v5
+spiceprefix=X
+}
+C {sky130_fd_pr/pfet_g5v0d10v5.sym} 410 260 1 0 {name=M31
+W=200
+L=0.5
+nf=1
+mult=4
+ad="'int((nf+1)/2) * W/nf * 0.29'" 
+pd="'2*int((nf+1)/2) * (W/nf + 0.29)'"
+as="'int((nf+2)/2) * W/nf * 0.29'" 
+ps="'2*int((nf+2)/2) * (W/nf + 0.29)'"
+nrd="'0.29 / W'" nrs="'0.29 / W'"
+sa=0 sb=0 sd=0
+model=pfet_g5v0d10v5
+spiceprefix=X
+}
+C {sky130_fd_pr/pfet_g5v0d10v5.sym} 590 260 1 0 {name=M32
+W=200
+L=0.5
+nf=1
+mult=1
+ad="'int((nf+1)/2) * W/nf * 0.29'" 
+pd="'2*int((nf+1)/2) * (W/nf + 0.29)'"
+as="'int((nf+2)/2) * W/nf * 0.29'" 
+ps="'2*int((nf+2)/2) * (W/nf + 0.29)'"
+nrd="'0.29 / W'" nrs="'0.29 / W'"
+sa=0 sb=0 sd=0
+model=pfet_g5v0d10v5
+spiceprefix=X
+}

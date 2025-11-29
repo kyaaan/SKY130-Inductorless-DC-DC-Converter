@@ -1,0 +1,8 @@
+** sch_path: /foss/designs/charge_pump_thesis/Layout/cap_array/xschem/cap_array.sch
+**.subckt cap_array C0 C1
+*.iopin C0
+*.iopin C1
+XC1 C0 C1 sky130_fd_pr__cap_mim_m3_1 W=16 L=16 MF=8 m=8
+XC2 C0 C1 sky130_fd_pr__cap_mim_m3_2 W=16 L=16 MF=8 m=8
+**.ends
+.end

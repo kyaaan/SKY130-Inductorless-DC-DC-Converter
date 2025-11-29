@@ -1,0 +1,43 @@
+** sch_path: /foss/designs/charge_pump_thesis/Simulation/POST_tb_RO.sch
+**.subckt POST_tb_RO
+V1 Vdd GND 1.2
+X2 Vdd GND CLKA CLKB Vdd ring_oscillator
+**** begin user architecture code
+.lib /foss/pdks/sky130A/libs.tech/combined/sky130.lib.spice tt
+
+
+
+.include /foss/designs/charge_pump_thesis/Layout/final/ring_oscillator/ring_oscillator_postlayout.spice
+
+.control
+tran 0.05n 10u uic
+
+* period anchors at 0.6 V
+meas tran t_rise20 WHEN v(CLKA)=0.6 RISE=20
+meas tran t_rise21 WHEN v(CLKA)=0.6 RISE=21
+let  tper = $&t_rise21 - $&t_rise20
+let  fosc = 1.0 / $&tper
+
+* duty (same as before)
+meas tran t_fall20 WHEN v(CLKA)=0.6 FALL=20
+let  thigh = $&t_fall20 - $&t_rise20
+let  tlow  = $&t_rise21 - $&t_fall20
+let  duty  = $&thigh / ($&thigh + $&tlow)
+
+* 10–90% **within that cycle** (use FROM/TO window)
+meas tran t10r WHEN v(CLKA)=0.12 RISE=1 FROM=$&t_rise20 TO=$&t_rise21
+meas tran t90r WHEN v(CLKA)=1.08 RISE=1 FROM=$&t_rise20 TO=$&t_rise21
+let  trise = $&t90r - $&t10r
+
+meas tran t90f WHEN v(CLKA)=1.08 FALL=1 FROM=$&t_rise20 TO=$&t_rise21
+meas tran t10f WHEN v(CLKA)=0.12 FALL=1 FROM=$&t_rise20 TO=$&t_rise21
+let  tfall = $&t10f - $&t90f
+
+echo Fosc(Hz)=$&fosc  Duty=$&duty  Trise(s)=$&trise  Tfall(s)=$&tfall
+.endc
+
+
+**** end user architecture code
+**.ends
+.GLOBAL GND
+.end

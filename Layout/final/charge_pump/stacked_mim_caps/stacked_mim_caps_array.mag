@@ -1,0 +1,262 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1759996151
+<< metal5 >>
+rect 334 54388 662 54396
+rect 7434 54388 7762 54396
+rect 14534 54388 14862 54396
+rect 21634 54388 21962 54396
+rect 28734 54388 29062 54396
+rect 334 54060 29100 54388
+rect 334 -12 662 54060
+rect 6696 329 7024 53210
+rect 6696 -869 7025 329
+rect 7434 -12 7762 54060
+rect 13796 342 14124 53210
+rect 13773 -4 14124 342
+rect 13773 -868 14102 -4
+rect 14534 -12 14862 54060
+rect 20896 273 21224 53210
+rect 20885 -4 21224 273
+rect 20885 -868 21215 -4
+rect 21634 -12 21962 54060
+rect 27996 297 28324 53210
+rect 27975 -4 28324 297
+rect 27975 -868 28305 -4
+rect 28734 -12 29062 54060
+rect 35096 403 35424 53210
+rect 35065 -4 35424 403
+rect 35065 -868 35395 -4
+rect 13772 -869 35395 -868
+rect 228 -1198 35395 -869
+use stacked_mim_caps  stacked_mim_caps_0
+timestamp 1759996151
+transform 1 0 643 0 1 144
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_1
+timestamp 1759996151
+transform 1 0 7743 0 1 144
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_2
+timestamp 1759996151
+transform 1 0 14843 0 1 144
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_3
+timestamp 1759996151
+transform 1 0 21943 0 1 144
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_4
+timestamp 1759996151
+transform 1 0 29043 0 1 144
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_5
+timestamp 1759996151
+transform 1 0 29043 0 1 6844
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_6
+timestamp 1759996151
+transform 1 0 643 0 1 6844
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_7
+timestamp 1759996151
+transform 1 0 7743 0 1 6844
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_8
+timestamp 1759996151
+transform 1 0 14843 0 1 6844
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_9
+timestamp 1759996151
+transform 1 0 21943 0 1 6844
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_10
+timestamp 1759996151
+transform 1 0 29043 0 1 13544
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_11
+timestamp 1759996151
+transform 1 0 643 0 1 13544
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_12
+timestamp 1759996151
+transform 1 0 7743 0 1 13544
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_13
+timestamp 1759996151
+transform 1 0 14843 0 1 13544
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_14
+timestamp 1759996151
+transform 1 0 21943 0 1 13544
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_15
+timestamp 1759996151
+transform 1 0 29043 0 1 20244
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_16
+timestamp 1759996151
+transform 1 0 643 0 1 20244
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_17
+timestamp 1759996151
+transform 1 0 7743 0 1 20244
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_18
+timestamp 1759996151
+transform 1 0 14843 0 1 20244
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_19
+timestamp 1759996151
+transform 1 0 21943 0 1 20244
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_20
+timestamp 1759996151
+transform 1 0 29043 0 1 26944
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_21
+timestamp 1759996151
+transform 1 0 643 0 1 26944
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_22
+timestamp 1759996151
+transform 1 0 7743 0 1 26944
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_23
+timestamp 1759996151
+transform 1 0 14843 0 1 26944
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_24
+timestamp 1759996151
+transform 1 0 21943 0 1 26944
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_25
+timestamp 1759996151
+transform 1 0 29043 0 1 33644
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_26
+timestamp 1759996151
+transform 1 0 643 0 1 33644
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_27
+timestamp 1759996151
+transform 1 0 7743 0 1 33644
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_28
+timestamp 1759996151
+transform 1 0 14843 0 1 33644
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_29
+timestamp 1759996151
+transform 1 0 21943 0 1 33644
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_30
+timestamp 1759996151
+transform 1 0 29043 0 1 40344
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_31
+timestamp 1759996151
+transform 1 0 643 0 1 40344
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_32
+timestamp 1759996151
+transform 1 0 7743 0 1 40344
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_33
+timestamp 1759996151
+transform 1 0 14843 0 1 40344
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_34
+timestamp 1759996151
+transform 1 0 21943 0 1 40344
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_35
+timestamp 1759996151
+transform 1 0 29043 0 1 47044
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_36
+timestamp 1759996151
+transform 1 0 643 0 1 47044
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_37
+timestamp 1759996151
+transform 1 0 7743 0 1 47044
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_38
+timestamp 1759996151
+transform 1 0 14843 0 1 47044
+box -370 -144 6384 6186
+use stacked_mim_caps  stacked_mim_caps_39
+timestamp 1759996151
+transform 1 0 21943 0 1 47044
+box -370 -144 6384 6186
+<< labels >>
+flabel metal5 13801 6092 14124 6304 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 13801 12792 14124 13004 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 13801 19492 14124 19704 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 13801 32892 14124 33104 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 13801 26192 14124 26404 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 13801 46292 14124 46504 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 13801 39592 14124 39804 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 13801 52992 14124 53204 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 20901 6092 21224 6304 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 20901 12792 21224 13004 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 20901 19492 21224 19704 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 20901 32892 21224 33104 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 20901 26192 21224 26404 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 20901 46292 21224 46504 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 20901 39592 21224 39804 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 20901 52992 21224 53204 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 28001 6092 28324 6304 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 28001 12792 28324 13004 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 28001 19492 28324 19704 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 28001 32892 28324 33104 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 28001 26192 28324 26404 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 28001 46292 28324 46504 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 28001 39592 28324 39804 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 28001 52992 28324 53204 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 35101 6092 35424 6304 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 35101 12792 35424 13004 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 35101 19492 35424 19704 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 35101 32892 35424 33104 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 35101 26192 35424 26404 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 35101 46292 35424 46504 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 35101 39592 35424 39804 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 35101 52992 35424 53204 0 FreeSans 160 0 0 0 bottom
+port 0 nsew
+flabel metal5 334 54060 29100 54388 1 FreeSans 4800 0 0 80 top
+port 1 n
+flabel metal5 228 -1198 35395 -869 5 FreeSans 4800 0 0 80 bottom
+port 0 s
+<< end >>

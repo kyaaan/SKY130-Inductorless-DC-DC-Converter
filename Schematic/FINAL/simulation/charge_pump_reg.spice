@@ -1,0 +1,176 @@
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/FINAL/charge_pump_reg.sch
+.subckt charge_pump_reg Vout Vinm Vin Vinp Vss Vbias
+*.PININFO Vin:I Vss:I Vinm:I Vinp:I Vbias:I Vout:O
+x5 Vss CLKA net2 Vin POWERBUFFER
+x6 Vss CLKB net3 Vin POWERBUFFER
+X2 Vin Vss CLKA CLKB net1 ring_oscillator
+x3 Vin Vout net2 net3 Charge_Pump_Max_Eff
+x1 Vin net1 Vinm Vinp Vbias Vss single_stage_comparator
+.ends
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/Schematic/std_cells/POWERBUFFER.sym # of pins=4
+** sym_path: /foss/designs/charge_pump_thesis/Schematic/std_cells/POWERBUFFER.sym
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/std_cells/POWERBUFFER.sch
+.subckt POWERBUFFER VSSPIN VIN VOUT VCCPIN
+*.PININFO VOUT:O VIN:I VCCPIN:I VSSPIN:I
+XM1 net2 net7 net3 VSSPIN sky130_fd_pr__nfet_01v8 L=0.15 W=100 nf=1 m=1
+XM2 net2 net1 VCCPIN VCCPIN sky130_fd_pr__pfet_01v8 L=0.15 W=200 nf=1 m=1
+XM3 net3 net1 VSSPIN VSSPIN sky130_fd_pr__nfet_01v8 L=0.15 W=100 nf=1 m=1
+XM4 net6 net1 VCCPIN VCCPIN sky130_fd_pr__pfet_01v8 L=0.15 W=200 nf=1 m=1
+XM6 net5 net1 VSSPIN VSSPIN sky130_fd_pr__nfet_01v8 L=0.15 W=100 nf=1 m=1
+XM7 VOUT net8 VCCPIN VCCPIN sky130_fd_pr__pfet_01v8 L=0.15 W=500 nf=1 m=1
+XM8 VOUT net11 VSSPIN VSSPIN sky130_fd_pr__nfet_01v8 L=0.15 W=250 nf=1 m=1
+XM5 net5 net4 net6 VCCPIN sky130_fd_pr__pfet_01v8 L=0.15 W=200 nf=1 m=1
+x3 net5 net7 VCCPIN VSSPIN INVERTER WidthN=16 LenN=0.15 WidthP=32 LenP=0.15 m=1
+x7 net2 net4 VCCPIN VSSPIN INVERTER WidthN=16 LenN=0.15 WidthP=32 LenP=0.15 m=1
+x2 net2 net9 VCCPIN VSSPIN INVERTER WidthN=16 LenN=0.15 WidthP=32 LenP=0.15 m=1
+x4 net5 net10 VCCPIN VSSPIN INVERTER WidthN=16 LenN=0.15 WidthP=32 LenP=0.15 m=1
+x1 net12 net1 VCCPIN VSSPIN INVERTER WidthN=4 LenN=0.15 WidthP=8 LenP=0.15 m=1
+x8 VIN net12 VCCPIN VSSPIN INVERTER WidthN=2 LenN=0.15 WidthP=4 LenP=0.15 m=1
+x5 net9 net8 VCCPIN VSSPIN INVERTER WidthN=8 LenN=0.15 WidthP=16 LenP=0.15 m=1
+x6 net10 net11 VCCPIN VSSPIN INVERTER WidthN=8 LenN=0.15 WidthP=16 LenP=0.15 m=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/Schematic/ring_oscillator_01v2/ring_oscillator.sym # of pins=5
+** sym_path: /foss/designs/charge_pump_thesis/Schematic/ring_oscillator_01v2/ring_oscillator.sym
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/ring_oscillator_01v2/ring_oscillator.sch
+.subckt ring_oscillator Vdd Vss CLKA CLKB En
+*.PININFO Vdd:I Vss:I CLKA:O CLKB:O En:I
+XC2 net2 Vss sky130_fd_pr__cap_mim_m3_1 W=10 L=10 m=1
+XC4 net3 Vss sky130_fd_pr__cap_mim_m3_1 W=10 L=10 m=1
+XC1 net5 Vss sky130_fd_pr__cap_mim_m3_1 W=10 L=10 m=1
+XC3 net4 Vss sky130_fd_pr__cap_mim_m3_1 W=10 L=10 m=1
+x1 En net3 net1 Vdd Vss NAND WidthN=2 LenN=0.15 WidthP=2 LenP=0.35 m=1
+x6 Vdd Vss CLKB CLKA net1 NOC
+x2 net3 net4 Vdd Vss INVERTER WidthN=1 LenN=0.15 WidthP=2 LenP=0.15 m=1
+x3 net4 net5 Vdd Vss INVERTER WidthN=1 LenN=0.15 WidthP=2 LenP=0.15 m=1
+x4 net5 net2 Vdd Vss INVERTER WidthN=1 LenN=0.15 WidthP=2 LenP=0.15 m=1
+x5 net2 net1 Vdd Vss INVERTER WidthN=1 LenN=0.15 WidthP=2 LenP=0.15 m=1
+XC5 net1 Vss sky130_fd_pr__cap_mim_m3_1 W=10 L=10 m=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/Schematic/charge_pump_v6_nan/Charge_Pump_Max_Eff.sym # of pins=4
+** sym_path: /foss/designs/charge_pump_thesis/Schematic/charge_pump_v6_nan/Charge_Pump_Max_Eff.sym
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/charge_pump_v6_nan/Charge_Pump_Max_Eff.sch
+.subckt Charge_Pump_Max_Eff Vin Vout CLKA CLKB
+*.PININFO Vin:I CLKA:I CLKB:I Vout:O
+x6 net4 net5 Vout net7 cc_output
+x8 net6 Vin net1 first_last
+x9 net1 net6 net2 middle
+x1 net4 net3 net5 first_last
+x2 net2 net1 net3 middle
+x3 net3 net2 net4 middle
+XC2 CLKA net6 sky130_fd_pr__cap_mim_m3_2 W=25 L=25 m=40
+XC1 net6 CLKA sky130_fd_pr__cap_mim_m3_1 W=25 L=25 m=40
+XC3 CLKB net1 sky130_fd_pr__cap_mim_m3_2 W=25 L=25 m=40
+XC4 net1 CLKB sky130_fd_pr__cap_mim_m3_1 W=25 L=25 m=40
+XC5 CLKA net2 sky130_fd_pr__cap_mim_m3_2 W=25 L=25 m=40
+XC6 net2 CLKA sky130_fd_pr__cap_mim_m3_1 W=25 L=25 m=40
+XC7 CLKB net3 sky130_fd_pr__cap_mim_m3_2 W=25 L=25 m=40
+XC8 net3 CLKB sky130_fd_pr__cap_mim_m3_1 W=25 L=25 m=40
+XC9 CLKA net4 sky130_fd_pr__cap_mim_m3_2 W=25 L=25 m=40
+XC10 net4 CLKA sky130_fd_pr__cap_mim_m3_1 W=25 L=25 m=40
+XC11 CLKA net7 sky130_fd_pr__cap_mim_m3_2 W=25 L=25 m=40
+XC12 net7 CLKA sky130_fd_pr__cap_mim_m3_1 W=25 L=25 m=40
+XC13 CLKB net5 sky130_fd_pr__cap_mim_m3_2 W=25 L=25 m=40
+XC14 net5 CLKB sky130_fd_pr__cap_mim_m3_1 W=25 L=25 m=40
+XC15 net8 net9 sky130_fd_pr__cap_mim_m3_2 W=25 L=25 m=40
+XC16 net9 net8 sky130_fd_pr__cap_mim_m3_1 W=25 L=25 m=40
+.ends
+
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/Schematic/comparator/single_stage_comparator.sym # of pins=6
+** sym_path: /foss/designs/charge_pump_thesis/Schematic/comparator/single_stage_comparator.sym
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/comparator/single_stage_comparator.sch
+.subckt single_stage_comparator Vdd Vout Vinm Vinp Vbias Vss
+*.PININFO Vinp:I Vinm:I Vdd:I Vss:I Vout:O Vbias:I
+XM5 net1 Vinm net3 Vss sky130_fd_pr__nfet_01v8 L=0.18 W=0.5 nf=1 m=1
+XM6 net1 net1 Vdd Vdd sky130_fd_pr__pfet_01v8 L=0.18 W=0.5 nf=1 m=1
+XM8 net2 Vinp net3 Vss sky130_fd_pr__nfet_01v8 L=0.18 W=0.5 nf=1 m=1
+XM9 net2 net1 Vdd Vdd sky130_fd_pr__pfet_01v8 L=0.18 W=0.5 nf=1 m=1
+XM10 net3 Vbias Vss Vbias sky130_fd_pr__nfet_01v8 L=0.15 W=0.5 nf=1 m=1
+XM1 net4 net2 Vss Vss sky130_fd_pr__nfet_01v8 L=0.15 W=0.5 nf=1 m=1
+XM2 net4 net2 Vdd Vdd sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 m=1
+XM3 Vout net4 Vss Vss sky130_fd_pr__nfet_01v8 L=0.15 W=2 nf=1 m=1
+XM4 Vout net4 Vdd Vdd sky130_fd_pr__pfet_01v8 L=0.15 W=4 nf=1 m=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/Schematic/std_cells/INVERTER.sym # of pins=2
+** sym_path: /foss/designs/charge_pump_thesis/Schematic/std_cells/INVERTER.sym
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/std_cells/INVERTER.sch
+.subckt INVERTER x y VDDPIN VSSPIN  WidthN=1 LenN=0.15 WidthP=2 LenP=0.15
+*.PININFO y:O x:I
+XM1 y x VSSPIN VSSPIN sky130_fd_pr__nfet_01v8 L=LenN W=WidthN nf=1 m=1
+XM2 y x VDDPIN VDDPIN sky130_fd_pr__pfet_01v8 L=LenP W=WidthP nf=1 m=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/Schematic/std_cells/NAND.sym # of pins=3
+** sym_path: /foss/designs/charge_pump_thesis/Schematic/std_cells/NAND.sym
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/std_cells/NAND.sch
+.subckt NAND A Y B VDDPIN VSSPIN  WidthN=1 LenN=0.15 WidthP=1 LenP=0.35
+*.PININFO A:I B:I Y:O
+XM1 Y A VDDPIN VDDPIN sky130_fd_pr__pfet_01v8 L=LenP W=WidthP nf=1 m=1
+XM2 Y B VDDPIN VDDPIN sky130_fd_pr__pfet_01v8 L=LenP W=WidthP nf=1 m=1
+XM3 Y A net1 VSSPIN sky130_fd_pr__nfet_01v8 L=LenN W=WidthN nf=1 m=1
+XM4 net1 B VSSPIN VSSPIN sky130_fd_pr__nfet_01v8 L=LenN W=WidthN nf=1 m=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/Schematic/noc_v1/NOC.sym # of pins=5
+** sym_path: /foss/designs/charge_pump_thesis/Schematic/noc_v1/NOC.sym
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/noc_v1/NOC.sch
+.subckt NOC VDD VSS CLKB CLKA In
+*.PININFO In:I CLKB:O CLKA:O VDD:I VSS:I
+x3 net2 net4 net7 VDD VSS NAND WidthN=0.84 LenN=0.15 WidthP=1.20 LenP=0.15 m=1
+x4 net1 net3 net8 VDD VSS NAND WidthN=0.84 LenN=0.15 WidthP=1.20 LenP=0.15 m=1
+x1 In net1 VDD VSS INVERTER WidthN=0.84 LenN=0.15 WidthP=1.20 LenP=0.15 m=1
+x2 net1 net2 VDD VSS INVERTER WidthN=0.84 LenN=0.15 WidthP=1.20 LenP=0.15 m=1
+x5 net3 net6 VDD VSS INVERTER WidthN=0.42 LenN=0.15 WidthP=1 LenP=0.15 m=1
+x6 net6 net7 VDD VSS INVERTER WidthN=0.42 LenN=0.15 WidthP=1 LenP=0.15 m=1
+x7 net4 net5 VDD VSS INVERTER WidthN=0.42 LenN=0.15 WidthP=1 LenP=0.15 m=1
+x8 net5 net8 VDD VSS INVERTER WidthN=0.42 LenN=0.15 WidthP=1 LenP=0.15 m=1
+x9 net7 net10 VDD VSS INVERTER WidthN=0.42 LenN=0.15 WidthP=1 LenP=0.15 m=1
+x10 net10 CLKA VDD VSS INVERTER WidthN=0.42 LenN=0.15 WidthP=1 LenP=0.15 m=1
+x11 net8 net9 VDD VSS INVERTER WidthN=0.42 LenN=0.15 WidthP=1 LenP=0.15 m=1
+x12 net9 CLKB VDD VSS INVERTER WidthN=0.42 LenN=0.15 WidthP=1 LenP=0.15 m=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/Schematic/charge_pump_v6_nan/cc_output.sym # of pins=4
+** sym_path: /foss/designs/charge_pump_thesis/Schematic/charge_pump_v6_nan/cc_output.sym
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/charge_pump_v6_nan/cc_output.sch
+.subckt cc_output CCout CCcon OUT CCclk2
+*.PININFO CCcon:I CCclk2:I OUT:O CCout:I
+XM30 CCcon CCclk2 CCout CCout sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=160 nf=8 m=1
+XM31 CCcon CCclk2 OUT OUT sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=200 nf=10 m=4
+XM32 OUT CCcon CCclk2 CCclk2 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=200 nf=4 m=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/Schematic/charge_pump_v6_nan/first_last.sym # of pins=3
+** sym_path: /foss/designs/charge_pump_thesis/Schematic/charge_pump_v6_nan/first_last.sym
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/charge_pump_v6_nan/first_last.sch
+.subckt first_last OUT IN CON
+*.PININFO IN:I OUT:O CON:O
+XM3 net1 OUT IN IN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=30 nf=6 m=1
+XM4 net1 OUT CON CON sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=60 nf=6 m=1
+XM2 OUT IN IN IN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=25 nf=5 m=1
+XM1 OUT net1 IN IN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=100 nf=10 m=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/Schematic/charge_pump_v6_nan/middle.sym # of pins=3
+** sym_path: /foss/designs/charge_pump_thesis/Schematic/charge_pump_v6_nan/middle.sym
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/charge_pump_v6_nan/middle.sch
+.subckt middle OUT IN CON
+*.PININFO IN:I OUT:O CON:O
+XM3 net1 OUT IN IN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=15 nf=5 m=1
+XM4 net1 OUT CON CON sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=30 nf=5 m=1
+XM2 OUT IN IN IN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=25 nf=5 m=1
+XM1 OUT net1 IN IN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=100 nf=10 m=1
+.ends
+

@@ -1,0 +1,25 @@
+v {xschem version=3.4.8RC file_version=1.2}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=x1"
+}
+V {}
+S {}
+F {}
+E {}
+L 4 120 180 140 180 {}
+L 4 120 200 140 200 {}
+L 4 400 180 420 180 {}
+L 4 120 220 140 220 {}
+B 5 117.5 177.5 122.5 182.5 {name=VSSPIN dir=in}
+B 5 117.5 197.5 122.5 202.5 {name=VIN dir=in}
+B 5 417.5 177.5 422.5 182.5 {name=VOUT dir=out}
+B 5 117.5 217.5 122.5 222.5 {name=VCCPIN dir=in}
+P 4 5 400 170 140 170 140 230 400 230 400 170 {}
+T {@symname} 202.5 194 0 0 0.3 0.3 {}
+T {@name} 405 158 0 0 0.2 0.2 {}
+T {VSSPIN} 145 176 0 0 0.2 0.2 {}
+T {VIN} 145 196 0 0 0.2 0.2 {}
+T {VOUT} 395 176 0 1 0.2 0.2 {}
+T {VCCPIN} 145 216 0 0 0.2 0.2 {}

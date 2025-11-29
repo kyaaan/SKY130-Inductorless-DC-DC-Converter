@@ -1,0 +1,300 @@
+** sch_path: /foss/designs/charge_pump_thesis/FINAL SUBMISSION/For Layout.sch
+**.subckt For Layout
+VIN net5 GND 1.2
+Vss Vss GND 0
+Vmeas net5 Vin 0
+.save i(vmeas)
+x2 Vin Vss CLKA CLKB net1 ring_oscillator
+x1 Vin net1 Vinm Vinp Vbias Vss single_stage_comparator
+RLOAD4 Vin Vinm 20k m=1
+RLOAD5 Vinm Vss 100k m=1
+x3 Vin Vout net3 net2 CP_F
+x4 Vin Vbias Vss vbias
+x5 Vin net3 CLKA Vss NEW_BUFFER
+x6 Vin net2 CLKB Vss NEW_BUFFER
+C7 Vout Vss 250p m=1
+RLOAD Vout Vinp 800k m=1
+VLOAD Vout net4 0
+RLOAD1 Vinp Vss 200k m=1
+RLOAD2 net4 Vss 4k m=1
+**** begin user architecture code
+
+
+*.include /foss/designs/charge_pump_thesis/Layout/final/power_buffer/POWERBUFFER_postlayout.spice
+*.include /foss/designs/charge_pump_thesis/Layout/final/ring_oscillator/ring_oscillator_postlayout.spice
+*.include /foss/designs/charge_pump_thesis/Layout/final/charge_pump/Charge_Pump_Max_Eff_postlayout.spice
+*.include /foss/designs/charge_pump_thesis/Layout/final/comparator/single_stage_comparator_postlayout.spice
+
+
+* Output power (average of instantaneous V*I)
+.measure tran Pout_avg AVG PAR('V(VOUT) * -I(VLOAD)') FROM=8u TO=10u
+
+* Inputs
+.measure tran Pin_avg    AVG PAR('V(VIN)  * -I(VIN)')    FROM=8u TO=10u
+
+.measure tran ETA PARAM = 'Pout_avg / ( Pin_avg)'
+
+.control
+  tran 0.1n 10u uic
+  plot V(VOUT)
+.endc
+
+.save all
+
+.lib /foss/pdks/sky130A/libs.tech/combined/sky130.lib.spice tt
+**** end user architecture code
+**.ends
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/Schematic/ring_oscillator_01v2/ring_oscillator.sym # of pins=5
+** sym_path: /foss/designs/charge_pump_thesis/Schematic/ring_oscillator_01v2/ring_oscillator.sym
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/ring_oscillator_01v2/ring_oscillator.sch
+.subckt ring_oscillator Vdd Vss CLKA CLKB En
+*.ipin Vdd
+*.ipin Vss
+*.opin CLKA
+*.opin CLKB
+*.ipin En
+XC2 net2 Vss sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=1 m=1
+XC4 net5 Vss sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=1 m=1
+XC1 net4 Vss sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=1 m=1
+XC3 net1 Vss sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=1 m=1
+x1 En net5 net3 Vdd Vss NAND WidthN=2 LenN=0.15 WidthP=2 LenP=0.35 m=1
+x6 Vdd Vss CLKB net3 CLKA NOC
+x2 net5 net1 Vdd Vss INVERTER WidthN=1 LenN=0.15 WidthP=2 LenP=0.15 m=1
+x3 net1 net4 Vdd Vss INVERTER WidthN=1 LenN=0.15 WidthP=2 LenP=0.15 m=1
+x4 net4 net2 Vdd Vss INVERTER WidthN=1 LenN=0.15 WidthP=2 LenP=0.15 m=1
+x5 net2 net3 Vdd Vss INVERTER WidthN=1 LenN=0.15 WidthP=2 LenP=0.15 m=1
+XC5 net3 Vss sky130_fd_pr__cap_mim_m3_1 W=10 L=10 MF=1 m=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/Schematic/comparator/single_stage_comparator.sym # of pins=6
+** sym_path: /foss/designs/charge_pump_thesis/Schematic/comparator/single_stage_comparator.sym
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/comparator/single_stage_comparator.sch
+.subckt single_stage_comparator Vdd Vout Vinm Vinp Vbias Vss
+*.ipin Vinp
+*.ipin Vinm
+*.ipin Vdd
+*.ipin Vss
+*.opin Vout
+*.ipin Vbias
+XM5 net1 Vinm net3 Vss sky130_fd_pr__nfet_01v8 L=0.18 W=0.5 nf=1 ad=0.145 as=0.145 pd=1.58 ps=1.58 nrd=0.58 nrs=0.58 sa=0 sb=0
++ sd=0 mult=1 m=1
+XM6 net1 net1 Vdd Vdd sky130_fd_pr__pfet_01v8 L=0.18 W=0.5 nf=1 ad=0.145 as=0.145 pd=1.58 ps=1.58 nrd=0.58 nrs=0.58 sa=0 sb=0 sd=0
++ mult=1 m=1
+XM8 net2 Vinp net3 Vss sky130_fd_pr__nfet_01v8 L=0.18 W=0.5 nf=1 ad=0.145 as=0.145 pd=1.58 ps=1.58 nrd=0.58 nrs=0.58 sa=0 sb=0
++ sd=0 mult=1 m=1
+XM9 net2 net1 Vdd Vdd sky130_fd_pr__pfet_01v8 L=0.18 W=0.5 nf=1 ad=0.145 as=0.145 pd=1.58 ps=1.58 nrd=0.58 nrs=0.58 sa=0 sb=0 sd=0
++ mult=1 m=1
+XM10 net3 Vbias Vss Vbias sky130_fd_pr__nfet_01v8 L=0.15 W=0.5 nf=1 ad=0.145 as=0.145 pd=1.58 ps=1.58 nrd=0.58 nrs=0.58 sa=0 sb=0
++ sd=0 mult=1 m=1
+XM1 net4 net2 Vss Vss sky130_fd_pr__nfet_01v8 L=0.15 W=0.5 nf=1 ad=0.145 as=0.145 pd=1.58 ps=1.58 nrd=0.58 nrs=0.58 sa=0 sb=0 sd=0
++ mult=1 m=1
+XM2 net4 net2 Vdd Vdd sky130_fd_pr__pfet_01v8 L=0.15 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0
++ mult=1 m=1
+XM3 Vout net4 Vss Vss sky130_fd_pr__nfet_01v8 L=0.15 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1 m=1
+XM4 Vout net4 Vdd Vdd sky130_fd_pr__pfet_01v8 L=0.15 W=4 nf=1 ad=1.16 as=1.16 pd=8.58 ps=8.58 nrd=0.0725 nrs=0.0725 sa=0 sb=0 sd=0
++ mult=1 m=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/FINAL SUBMISSION/CP_F.sym # of pins=4
+** sym_path: /foss/designs/charge_pump_thesis/FINAL SUBMISSION/CP_F.sym
+** sch_path: /foss/designs/charge_pump_thesis/FINAL SUBMISSION/CP_F.sch
+.subckt CP_F Vin Vout CLKA CLKB
+*.ipin Vin
+*.ipin CLKA
+*.ipin CLKB
+*.opin Vout
+x1 net6 Vin net1 CP_cts
+x2 net4 net5 Vout net7 CP_cc
+x3 net1 net6 net2 CP_cts
+x4 net2 net1 net3 CP_cts
+x5 net3 net2 net4 CP_cts
+x6 net4 net3 net5 CP_cts
+XC15 net6 CLKA sky130_fd_pr__cap_mim_m3_1 W=300 L=300 MF=1 m=1
+XC1 net1 CLKB sky130_fd_pr__cap_mim_m3_1 W=300 L=300 MF=1 m=1
+XC2 net2 CLKA sky130_fd_pr__cap_mim_m3_1 W=300 L=300 MF=1 m=1
+XC3 net3 CLKB sky130_fd_pr__cap_mim_m3_1 W=300 L=300 MF=1 m=1
+XC4 net4 CLKA sky130_fd_pr__cap_mim_m3_1 W=300 L=300 MF=1 m=1
+XC5 net5 CLKB sky130_fd_pr__cap_mim_m3_1 W=300 L=300 MF=1 m=1
+XC13 net7 CLKA sky130_fd_pr__cap_mim_m3_1 W=75 L=75 MF=1 m=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/FINAL SUBMISSION/vbias.sym # of pins=3
+** sym_path: /foss/designs/charge_pump_thesis/FINAL SUBMISSION/vbias.sym
+** sch_path: /foss/designs/charge_pump_thesis/FINAL SUBMISSION/vbias.sch
+.subckt vbias Vin Vbias Vss
+*.opin Vbias
+*.ipin Vin
+*.ipin Vss
+XM19 net2 net2 Vss Vss sky130_fd_pr__nfet_01v8 L=1 W=0.5 nf=1 ad=0.145 as=0.145 pd=1.58 ps=1.58 nrd=0.58 nrs=0.58 sa=0 sb=0 sd=0
++ mult=1 m=1
+XM1 net2 net1 Vin Vin sky130_fd_pr__pfet_01v8 L=1 W=0.5 nf=1 ad=0.145 as=0.145 pd=1.58 ps=1.58 nrd=0.58 nrs=0.58 sa=0 sb=0 sd=0
++ mult=1 m=1
+XM2 net1 net1 Vin Vin sky130_fd_pr__pfet_01v8 L=1 W=4.2 nf=1 ad=1.218 as=1.218 pd=8.98 ps=8.98 nrd=0.069047619047619
++ nrs=0.069047619047619 sa=0 sb=0 sd=0 mult=1 m=1
+XM3 net1 net1 Vin Vin sky130_fd_pr__pfet_01v8 L=1 W=4.2 nf=1 ad=1.218 as=1.218 pd=8.98 ps=8.98 nrd=0.069047619047619
++ nrs=0.069047619047619 sa=0 sb=0 sd=0 mult=1 m=1
+XM4 net1 net1 Vin Vin sky130_fd_pr__pfet_01v8 L=1 W=4.2 nf=1 ad=1.218 as=1.218 pd=8.98 ps=8.98 nrd=0.069047619047619
++ nrs=0.069047619047619 sa=0 sb=0 sd=0 mult=1 m=1
+XM5 Vbias net1 Vin Vin sky130_fd_pr__pfet_01v8 L=1 W=1 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0
++ mult=1 m=1
+XM6 net1 net2 net3 Vss sky130_fd_pr__nfet_01v8 L=1 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1 m=1
+XM7 net1 net1 net4 Vss sky130_fd_pr__nfet_01v8 L=1 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1 m=1
+XM8 net1 net1 net5 Vss sky130_fd_pr__nfet_01v8 L=1 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1 m=1
+XM12 net3 Vbias Vss Vss sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1 m=1
+XM13 net4 net1 Vss Vss sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1 m=1
+XM14 net5 net1 net4 Vss sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 ad=0.58 as=0.58 pd=4.58 ps=4.58 nrd=0.145 nrs=0.145 sa=0 sb=0 sd=0
++ mult=1 m=1
+XM15 Vbias Vbias net5 Vss sky130_fd_pr__nfet_01v8 L=1 W=0.5 nf=1 ad=0.145 as=0.145 pd=1.58 ps=1.58 nrd=0.58 nrs=0.58 sa=0 sb=0
++ sd=0 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/Schematic/std_cells/NEW_BUFFER.sym # of pins=4
+** sym_path: /foss/designs/charge_pump_thesis/Schematic/std_cells/NEW_BUFFER.sym
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/std_cells/NEW_BUFFER.sch
+.subckt NEW_BUFFER VDD Vout Vin VSS
+*.opin Vout
+*.ipin VDD
+*.ipin VSS
+*.ipin Vin
+XM19 Vout Vin VSS net1 sky130_fd_pr__nfet_01v8 L=0.15 W=600 nf=10 ad=87 as=104.4 pd=602.9 ps=723.48 nrd=0.000483333333333333
++ nrs=0.000483333333333333 sa=0 sb=0 sd=0 mult=1 m=1
+XM23 Vout Vin VDD net2 sky130_fd_pr__pfet_01v8 L=0.15 W=2400 nf=20 ad=348 as=382.8 pd=2405.8 ps=2646.38 nrd=0.000120833333333333
++ nrs=0.000120833333333333 sa=0 sb=0 sd=0 mult=1 m=1
+XM1 net2 Vin VDD net1 sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1 m=1
+XM2 net1 Vin net2 net2 sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1 m=1
+XM3 net4 Vin net1 net1 sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1 m=1
+XM4 net1 net3 Vout net1 sky130_fd_pr__nfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1 m=1
+XM5 net4 net3 Vout net2 sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1 m=1
+XM6 net1 Vin VSS net2 sky130_fd_pr__pfet_01v8 L=0.15 W=0.42 nf=1 ad=0.1218 as=0.1218 pd=1.42 ps=1.42 nrd=0.69047619047619
++ nrs=0.69047619047619 sa=0 sb=0 sd=0 mult=1 m=1
+x1 Vout net3 VDD VSS INVERTER WidthN=0.42 LenN=0.15 WidthP=0.84 LenP=0.15 m=1
+XM7 net2 net1 net2 net2 sky130_fd_pr__pfet_01v8 L=0.15 W=100 nf=1 ad=29 as=29 pd=200.58 ps=200.58 nrd=0.0029 nrs=0.0029 sa=0 sb=0
++ sd=0 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/Schematic/std_cells/NAND.sym # of pins=3
+** sym_path: /foss/designs/charge_pump_thesis/Schematic/std_cells/NAND.sym
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/std_cells/NAND.sch
+.subckt NAND A Y B VDDPIN VSSPIN  WidthN=1 LenN=0.15 WidthP=1 LenP=0.35
+*.ipin A
+*.ipin B
+*.opin Y
+XM1 Y A VDDPIN VDDPIN sky130_fd_pr__pfet_01v8 L=LenP W=WidthP nf=1 ad='int((1 + 1)/2) * WidthP / 1 * 0.29' as='int((1 + 2)/2) * WidthP / 1 * 0.29'
++ pd='2*int((1 + 1)/2) * (WidthP / 1 + 0.29)' ps='2*int((1 + 2)/2) * (WidthP / 1 + 0.29)' nrd='0.29 / WidthP ' nrs='0.29 / WidthP ' sa=0
++ sb=0 sd=0 mult=1 m=1
+XM2 Y B VDDPIN VDDPIN sky130_fd_pr__pfet_01v8 L=LenP W=WidthP nf=1 ad='int((1 + 1)/2) * WidthP / 1 * 0.29' as='int((1 + 2)/2) * WidthP / 1 * 0.29'
++ pd='2*int((1 + 1)/2) * (WidthP / 1 + 0.29)' ps='2*int((1 + 2)/2) * (WidthP / 1 + 0.29)' nrd='0.29 / WidthP ' nrs='0.29 / WidthP ' sa=0
++ sb=0 sd=0 mult=1 m=1
+XM3 Y A net1 VSSPIN sky130_fd_pr__nfet_01v8 L=LenN W=WidthN nf=1 ad='int((1 + 1)/2) * WidthN / 1 * 0.29' as='int((1 + 2)/2) * WidthN / 1 * 0.29'
++ pd='2*int((1 + 1)/2) * (WidthN / 1 + 0.29)' ps='2*int((1 + 2)/2) * (WidthN / 1 + 0.29)' nrd='0.29 / WidthN ' nrs='0.29 / WidthN ' sa=0
++ sb=0 sd=0 mult=1 m=1
+XM4 net1 B VSSPIN VSSPIN sky130_fd_pr__nfet_01v8 L=LenN W=WidthN nf=1 ad='int((1 + 1)/2) * WidthN / 1 * 0.29' as='int((1 + 2)/2) * WidthN / 1 * 0.29'
++ pd='2*int((1 + 1)/2) * (WidthN / 1 + 0.29)' ps='2*int((1 + 2)/2) * (WidthN / 1 + 0.29)' nrd='0.29 / WidthN ' nrs='0.29 / WidthN ' sa=0
++ sb=0 sd=0 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/Schematic/noc_v1/NOC.sym # of pins=5
+** sym_path: /foss/designs/charge_pump_thesis/Schematic/noc_v1/NOC.sym
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/noc_v1/NOC.sch
+.subckt NOC VDD VSS CLKB In CLKA
+*.ipin In
+*.opin CLKB
+*.opin CLKA
+*.ipin VDD
+*.ipin VSS
+x3 net2 net22 net5 VDD VSS NAND WidthN=0.84 LenN=0.15 WidthP=1.20 LenP=0.15 m=1
+x4 net1 net3 net6 VDD VSS NAND WidthN=0.84 LenN=0.15 WidthP=1.20 LenP=0.15 m=1
+x1 In net1 VDD VSS INVERTER WidthN=0.84 LenN=0.15 WidthP=1.20 LenP=0.15 m=1
+x2 net1 net2 VDD VSS INVERTER WidthN=0.84 LenN=0.15 WidthP=1.20 LenP=0.15 m=1
+x13 net3 net4 VDD VSS INVERTER WidthN=4 LenN=0.15 WidthP=8 LenP=0.15 m=1
+x14 net4 net5 VDD VSS INVERTER WidthN=8 LenN=0.15 WidthP=16 LenP=0.15 m=1
+x15 net21 net6 VDD VSS INVERTER WidthN=8 LenN=0.15 WidthP=16 LenP=0.15 m=1
+x16 net5 net8 VDD VSS INVERTER WidthN=16 LenN=0.15 WidthP=32 LenP=0.15 m=1
+x17 net8 net9 VDD VSS INVERTER WidthN=32 LenN=0.15 WidthP=64 LenP=0.15 m=1
+x18 net6 net7 VDD VSS INVERTER WidthN=16 LenN=0.15 WidthP=32 LenP=0.15 m=1
+x19 net22 net21 VDD VSS INVERTER WidthN=4 LenN=0.15 WidthP=8 LenP=0.15 m=1
+x20 net7 net10 VDD VSS INVERTER WidthN=32 LenN=0.15 WidthP=64 LenP=0.15 m=1
+x5 net9 net12 VDD VSS INVERTER WidthN=4 LenN=0.15 WidthP=8 LenP=0.15 m=1
+x6 net12 net14 VDD VSS INVERTER WidthN=8 LenN=0.15 WidthP=16 LenP=0.15 m=1
+x7 net11 net13 VDD VSS INVERTER WidthN=8 LenN=0.15 WidthP=16 LenP=0.15 m=1
+x8 net14 net16 VDD VSS INVERTER WidthN=16 LenN=0.15 WidthP=32 LenP=0.15 m=1
+x9 net16 net18 VDD VSS INVERTER WidthN=32 LenN=0.15 WidthP=64 LenP=0.15 m=1
+x10 net13 net15 VDD VSS INVERTER WidthN=16 LenN=0.15 WidthP=32 LenP=0.15 m=1
+x11 net10 net11 VDD VSS INVERTER WidthN=4 LenN=0.15 WidthP=8 LenP=0.15 m=1
+x12 net15 net17 VDD VSS INVERTER WidthN=32 LenN=0.15 WidthP=64 LenP=0.15 m=1
+x21 net17 net19 VDD VSS INVERTER WidthN=16 LenN=0.15 WidthP=32 LenP=0.15 m=1
+x22 net19 CLKB VDD VSS INVERTER WidthN=32 LenN=0.15 WidthP=64 LenP=0.15 m=1
+x23 net18 net20 VDD VSS INVERTER WidthN=16 LenN=0.15 WidthP=32 LenP=0.15 m=1
+x24 net20 CLKA VDD VSS INVERTER WidthN=32 LenN=0.15 WidthP=64 LenP=0.15 m=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/Schematic/std_cells/INVERTER.sym # of pins=2
+** sym_path: /foss/designs/charge_pump_thesis/Schematic/std_cells/INVERTER.sym
+** sch_path: /foss/designs/charge_pump_thesis/Schematic/std_cells/INVERTER.sch
+.subckt INVERTER x y VDDPIN VSSPIN  WidthN=1 LenN=0.15 WidthP=2 LenP=0.15
+*.opin y
+*.ipin x
+XM1 y x VSSPIN VSSPIN sky130_fd_pr__nfet_01v8 L=LenN W=WidthN nf=1 ad='int((1 + 1)/2) * WidthN / 1 * 0.29' as='int((1 + 2)/2) * WidthN / 1 * 0.29'
++ pd='2*int((1 + 1)/2) * (WidthN / 1 + 0.29)' ps='2*int((1 + 2)/2) * (WidthN / 1 + 0.29)' nrd='0.29 / WidthN ' nrs='0.29 / WidthN ' sa=0
++ sb=0 sd=0 mult=1 m=1
+XM2 y x VDDPIN VDDPIN sky130_fd_pr__pfet_01v8 L=LenP W=WidthP nf=1 ad='int((1 + 1)/2) * WidthP / 1 * 0.29' as='int((1 + 2)/2) * WidthP / 1 * 0.29'
++ pd='2*int((1 + 1)/2) * (WidthP / 1 + 0.29)' ps='2*int((1 + 2)/2) * (WidthP / 1 + 0.29)' nrd='0.29 / WidthP ' nrs='0.29 / WidthP ' sa=0
++ sb=0 sd=0 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/FINAL SUBMISSION/CP_cts.sym # of pins=3
+** sym_path: /foss/designs/charge_pump_thesis/FINAL SUBMISSION/CP_cts.sym
+** sch_path: /foss/designs/charge_pump_thesis/FINAL SUBMISSION/CP_cts.sch
+.subckt CP_cts OUT IN CON
+*.ipin IN
+*.opin OUT
+*.opin CON
+XM39 net1 OUT IN IN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=60 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+XM40 net1 OUT CON CON sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=120 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+XM41 OUT IN IN IN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=25 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29' pd='2*int((nf+1)/2) * (W/nf + 0.29)'
++ ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+XM42 OUT net1 IN IN sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=100 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+.ends
+
+
+* expanding   symbol:  /foss/designs/charge_pump_thesis/FINAL SUBMISSION/CP_cc.sym # of pins=4
+** sym_path: /foss/designs/charge_pump_thesis/FINAL SUBMISSION/CP_cc.sym
+** sch_path: /foss/designs/charge_pump_thesis/FINAL SUBMISSION/CP_cc.sch
+.subckt CP_cc CCout CCcon OUT CCclk2
+*.ipin CCcon
+*.ipin CCclk2
+*.opin OUT
+*.ipin CCout
+XM30 CCcon CCclk2 CCout CCout sky130_fd_pr__nfet_g5v0d10v5 L=0.5 W=100 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+XM31 CCcon CCclk2 OUT OUT sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=150 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=4 m=4
+XM32 OUT CCcon CCclk2 CCclk2 sky130_fd_pr__pfet_g5v0d10v5 L=0.5 W=150 nf=1 ad='int((nf+1)/2) * W/nf * 0.29' as='int((nf+2)/2) * W/nf * 0.29'
++ pd='2*int((nf+1)/2) * (W/nf + 0.29)' ps='2*int((nf+2)/2) * (W/nf + 0.29)' nrd='0.29 / W' nrs='0.29 / W' sa=0 sb=0 sd=0 mult=1 m=1
+.ends
+
+.GLOBAL GND
+.end

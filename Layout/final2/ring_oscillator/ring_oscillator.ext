@@ -1,0 +1,472 @@
+timestamp 1760535204
+version 8.3
+tech sky130A
+style ngspice()
+scale 1000 1 500000
+resistclasses 4400000 2200000 950000 3050000 120000 197000 114000 191000 120000 197000 114000 191000 48200 319800 2000000 48200 48200 12800 125 125 47 47 29 5
+use sky130_fd_pr__cap_mim_m3_1_FG9JLY sky130_fd_pr__cap_mim_m3_1_FG9JLY_0 1 0 6078 0 1 3826
+use NOC NOC_0 1 0 3490 0 1 491
+use NAND NAND_0 1 0 46 0 1 1400
+use INVERTER INVERTER_3 1 0 2498 0 1 1476
+use INVERTER INVERTER_2 1 0 1998 0 1 1476
+use INVERTER INVERTER_1 1 0 1498 0 1 1476
+use INVERTER INVERTER_0 1 0 998 0 1 1476
+port "Vss" 1 -48 -14 210 156 m1
+port "En" 4 12 1606 224 1782 m1
+port "Vdd" 0 -302 1924 114 2126 m1
+node "m1_6778_n294#" 1 9.76516 6778 -294 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 44 48 0 0 0 0 0 0 0 0 0 0
+node "m1_5096_132#" 0 173.84 5096 132 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 37848 788 0 0 0 0 0 0 0 0 0 0
+node "m1_6538_430#" 0 75.8299 6538 430 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 8320 368 0 0 0 0 0 0 0 0 0 0
+node "Vss" 18 11401.6 -48 -14 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1016588 14316 9036 384 49344 1320 1817094 42430 0 0 0 0
+node "m1_3455_1058#" 6 7.93338 3455 1058 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 50 102 0 0 0 0 0 0 0 0 0 0
+node "m1_711_201#" 26 3989.48 711 201 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 44868 1510 668684 22900 14868 488 54408 1932 0 0 0 0
+node "m1_3262_680#" 1 107.054 3262 680 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 30294 1050 0 0 0 0 0 0 0 0 0 0
+node "m1_2868_1086#" 8 1980.96 2868 1086 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5708 384 71008 2648 13688 468 330528 11136 0 0 0 0
+node "m1_1894_1060#" 4 556.062 1894 1060 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6360 332 89640 3108 14160 476 53352 1896 0 0 0 0
+node "m1_2400_1058#" 10 1177.51 2400 1058 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 7392 376 224336 8124 16380 512 28008 1052 0 0 0 0
+node "m1_1294_1190#" 3 670.182 1294 1190 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4320 264 64500 2270 13260 464 53448 1892 0 0 0 0
+node "En" 0 139.368 12 1606 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 37312 776 0 0 0 0 0 0 0 0 0 0
+node "Vdd" 4 2939.3 -302 1924 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1748380 14820 0 0 0 0 0 0 0 0 0 0
+node "w_1454_1092#" 9782 12793 1454 1092 nw 0 0 0 0 4264344 14540 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+substrate "VSUBS" 0 0 -1073741817 -1073741817 space 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "Vdd" "m1_2868_1086#" 356.943
+cap "m1_2400_1058#" "m1_711_201#" 187.831
+cap "w_1454_1092#" "m1_5096_132#" 4.60347
+cap "m1_3455_1058#" "w_1454_1092#" 2.78978
+cap "m1_1894_1060#" "m1_711_201#" 4.13144
+cap "m1_1894_1060#" "m1_2400_1058#" 161.628
+cap "m1_3262_680#" "w_1454_1092#" 17.4815
+cap "w_1454_1092#" "m1_2868_1086#" 339.73
+cap "m1_3262_680#" "Vss" 11
+cap "m1_1294_1190#" "m1_2868_1086#" 5.63468
+cap "m1_2868_1086#" "Vss" 6.35471
+cap "Vdd" "w_1454_1092#" 1022.18
+cap "Vdd" "m1_6538_430#" 0.877493
+cap "m1_3455_1058#" "m1_711_201#" 35.6127
+cap "m1_1294_1190#" "Vdd" 199.934
+cap "Vdd" "Vss" 74.7977
+cap "m1_3262_680#" "m1_711_201#" 262.07
+cap "m1_2400_1058#" "m1_3262_680#" 0.131384
+cap "m1_2868_1086#" "m1_711_201#" 207.028
+cap "Vdd" "En" 48.5833
+cap "m1_2400_1058#" "m1_2868_1086#" 241.947
+cap "w_1454_1092#" "m1_6538_430#" 3.17209
+cap "m1_1294_1190#" "w_1454_1092#" 53.2137
+cap "m1_1894_1060#" "m1_2868_1086#" 1.87037
+cap "w_1454_1092#" "Vss" 62.2957
+cap "Vdd" "m1_711_201#" 1948
+cap "Vdd" "m1_2400_1058#" 222.299
+cap "m1_1294_1190#" "Vss" 2.43809
+cap "En" "w_1454_1092#" 1.53741
+cap "Vdd" "m1_1894_1060#" 203.221
+cap "m1_1294_1190#" "En" 0.531515
+cap "En" "Vss" 11.4427
+cap "w_1454_1092#" "m1_711_201#" 485.648
+cap "m1_711_201#" "m1_6538_430#" 0.070537
+cap "m1_2400_1058#" "w_1454_1092#" 216.167
+cap "m1_3455_1058#" "m1_2868_1086#" 0.00242817
+cap "m1_1294_1190#" "m1_711_201#" 3.71903
+cap "m1_711_201#" "Vss" 885.456
+cap "m1_1294_1190#" "m1_2400_1058#" 1.60542
+cap "m1_2400_1058#" "Vss" 3.86776
+cap "m1_1894_1060#" "w_1454_1092#" 194.517
+cap "m1_3262_680#" "m1_2868_1086#" 11.8794
+cap "Vdd" "m1_5096_132#" 5.03724
+cap "m1_1294_1190#" "m1_1894_1060#" 132.593
+cap "Vdd" "m1_3455_1058#" 0.0504587
+cap "m1_1894_1060#" "Vss" 4.13303
+cap "Vdd" "m1_3262_680#" 3.45303
+cap "NAND_0/VSSPIN" "NAND_0/B" 2.2056
+cap "NOC_0/nand_1_1/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" "NOC_0/VSS" 0.940943
+cap "NOC_0/VSS" "NOC_0/nand_1_1/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" 17.6877
+cap "NOC_0/nand_1_1/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_15_n84#" "NOC_0/VSS" 0.00249826
+cap "NOC_0/VSS" "NOC_0/inverter_1_0/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" 3.37107
+cap "NOC_0/VSS" "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" 1.13513
+cap "NOC_0/VSS" "INVERTER_0/XM2/w_n211_n419#" 16.1751
+cap "INVERTER_2/XM2/w_n211_n419#" "NOC_0/VSS" 5.11121
+cap "INVERTER_2/XM2/w_n211_n419#" "NOC_0/nand_1_1/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" -0.0138793
+cap "NOC_0/VSS" "NOC_0/nand_1_1/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" 5.41338
+cap "NOC_0/VSS" "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" 3.78508
+cap "NOC_0/VSS" "NOC_0/inverter_1_0/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" 5.47002
+cap "NOC_0/VSS" "NOC_0/nand_1_1/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" 17.6826
+cap "NOC_0/VSS" "NOC_0/nand_1_1/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" -0.00134439
+cap "NOC_0/inverter_1_0/sky130_fd_pr__pfet_01v8_Y6DCL2_0/w_n211_n339#" "NOC_0/nand_1_1/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" 0.827323
+cap "NOC_0/inverter_1_0/sky130_fd_pr__pfet_01v8_Y6DCL2_0/w_n211_n339#" "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" -0.0652464
+cap "NOC_0/nand_1_1/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" "Vss" 0.00828295
+cap "NAND_0/VDDPIN" "NAND_0/Y" 0.00550957
+cap "NAND_0/VSSPIN" "NAND_0/Y" 10.4283
+cap "NAND_0/Y" "NAND_0/B" 0.09358
+cap "NAND_0/sky130_fd_pr__nfet_01v8_9DT9KF_0/a_15_n200#" "NAND_0/VSSPIN" 7.8438
+cap "NAND_0/sky130_fd_pr__nfet_01v8_9DT9KF_0/a_15_n200#" "NAND_0/B" 4.28934
+cap "NAND_0/VDDPIN" "NAND_0/A" 0.126939
+cap "NAND_0/A" "NAND_0/VSSPIN" 2.09372
+cap "NAND_0/A" "NAND_0/B" 0.324662
+cap "NAND_0/A" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n6410_n1040#" 0.0345844
+cap "NAND_0/VDDPIN" "NAND_0/VSSPIN" 13.6758
+cap "NAND_0/VSSPIN" "NAND_0/B" 109.014
+cap "NAND_0/VDDPIN" "NAND_0/B" 1.68879
+cap "NAND_0/Y" "INVERTER_1/x" 0.448367
+cap "NAND_0/A" "INVERTER_1/x" 0.00844333
+cap "NAND_0/A" "NAND_0/Y" 0.00957651
+cap "NAND_0/A" "NAND_0/Y" 1.29948
+cap "NAND_0/VSSPIN" "INVERTER_1/x" 46.9969
+cap "NOC_0/In" "INVERTER_1/x" 12.5944
+cap "NAND_0/VSSPIN" "NAND_0/A" 0.00244133
+cap "NAND_0/Y" "NAND_0/sky130_fd_pr__nfet_01v8_9DT9KF_0/a_15_n200#" 0.422976
+cap "NAND_0/VDDPIN" "INVERTER_1/x" 81.3569
+cap "INVERTER_1/x" "INVERTER_3/x" 0.0758095
+cap "NAND_0/sky130_fd_pr__nfet_01v8_9DT9KF_0/a_15_n200#" "NOC_0/In" 4.15855
+cap "NAND_0/Y" "INVERTER_2/x" -0.00664813
+cap "NAND_0/VSSPIN" "INVERTER_2/x" 1.22443
+cap "NOC_0/In" "INVERTER_2/x" 1.77139
+cap "NAND_0/A" "INVERTER_1/x" 0.0246721
+cap "NAND_0/VSSPIN" "NAND_0/Y" 26.8247
+cap "NAND_0/Y" "NOC_0/In" 31.3
+cap "NAND_0/VSSPIN" "NOC_0/In" 112.764
+cap "NAND_0/Y" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n6410_n1040#" 0.00559939
+cap "NAND_0/VDDPIN" "INVERTER_2/x" 0.885064
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n6410_n1040#" "NOC_0/In" 0.0384255
+cap "NAND_0/VDDPIN" "NAND_0/Y" 66.0139
+cap "NAND_0/Y" "INVERTER_3/x" -0.00311003
+cap "NAND_0/VSSPIN" "NAND_0/VDDPIN" -39.457
+cap "NAND_0/VDDPIN" "NOC_0/In" -2.72876
+cap "INVERTER_1/x" "INVERTER_2/x" 15.5256
+cap "NAND_0/Y" "INVERTER_1/x" 24.1532
+cap "INVERTER_3/x" "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" 0.0058209
+cap "NOC_0/VSS" "NOC_0/VDD" -6.42313
+cap "NOC_0/VSS" "NOC_0/inverter_1_0/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" 0.697043
+cap "NOC_0/In" "INVERTER_2/x" 6.90603
+cap "NOC_0/VDD" "INVERTER_3/x" 76.9557
+cap "INVERTER_3/x" "NOC_0/inverter_1_0/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" 0.102467
+cap "NOC_0/In" "INVERTER_1/x" 0.658515
+cap "NOC_0/VSS" "INVERTER_2/x" 49.4027
+cap "INVERTER_2/x" "INVERTER_3/x" 22.1208
+cap "NOC_0/VSS" "INVERTER_1/x" 3.53439
+cap "INVERTER_1/x" "INVERTER_3/x" 0.20531
+cap "NOC_0/VSS" "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" 0.332186
+cap "INVERTER_3/x" "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" 0.0231094
+cap "NOC_0/VSS" "NOC_0/In" 165.652
+cap "NOC_0/VSS" "NOC_0/nand_1_1/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" 0.239235
+cap "NOC_0/VSS" "NOC_0/inverter_1_1/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" 0.00635019
+cap "NOC_0/In" "INVERTER_3/x" 45.5836
+cap "INVERTER_3/x" "NOC_0/inverter_1_1/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" 0.0175605
+cap "NOC_0/VSS" "INVERTER_3/x" 42.8786
+cap "NOC_0/VDD" "INVERTER_2/x" 77.5472
+cap "NOC_0/VDD" "INVERTER_1/x" 0.00141019
+cap "NOC_0/VDD" "NOC_0/In" 672.694
+cap "NAND_0/Y" "INVERTER_3/x" 0.0270255
+cap "NOC_0/In" "NOC_0/inverter_1_0/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" 3.51565
+cap "NOC_0/VSS" "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" 0.00279769
+cap "INVERTER_1/x" "INVERTER_2/x" 4.74804
+cap "INVERTER_3/x" "NOC_0/inverter_1_1/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" 0.0100957
+cap "NOC_0/In" "NOC_0/inverter_1_0/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" 5.68384
+cap "NOC_0/VDD" "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" 1.13687e-13
+cap "NOC_0/VDD" "NOC_0/nand_1_1/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" 0.834257
+cap "NOC_0/VDD" "INVERTER_3/x" 0.00125428
+cap "NOC_0/nand_1_1/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" "NOC_0/In" 9.70477
+cap "INVERTER_3/x" "NOC_0/In" 3.85534
+cap "INVERTER_2/x" "NOC_0/In" 0.0354856
+cap "NOC_0/In" "NOC_0/inverter_1_1/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" 2.15954
+cap "NOC_0/VDD" "NOC_0/inverter_1_1/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" 0.182257
+cap "NOC_0/VDD" "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" 0.6578
+cap "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" "NOC_0/In" 4.95241
+cap "NOC_0/VDD" "NOC_0/In" 10.4162
+cap "NOC_0/VDD" "NOC_0/VSS" 0.101429
+cap "NOC_0/VSS" "NOC_0/In" 1.65581
+cap "INVERTER_1/XM1/a_n33_n188#" "NOC_0/In" 0.0051025
+cap "NOC_0/VDD" "NOC_0/inverter_1_0/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" 1.14225
+cap "NOC_0/VSS" "m1_711_201#" 0.0189825
+cap "NOC_0/VSS" "NOC_0/VDD" 14.6874
+cap "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" "NOC_0/VDD" 0.0254367
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4CG_0/a_n129_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 0.0106358
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" 0.0106358
+cap "NOC_0/inverter_chain_2/sky130_fd_pr__nfet_01v8_QGB4CG_0/a_n129_n100#" "NOC_0/VDD" 0.0013549
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4CG_0/a_n129_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" 0.0105113
+cap "NOC_0/nand_1_1/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" "NOC_0/VSS" -4.54747e-13
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" 0.0105113
+cap "NOC_0/inverter_1_0/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" "NOC_0/VDD" 0.0124831
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4CG_0/a_n129_n100#" "NOC_0/VDD" 0.0761467
+cap "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" "NOC_0/VDD" 0.0979107
+cap "NOC_0/nand_1_1/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" "m1_711_201#" 3.86307
+cap "NOC_0/nand_1_1/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" "NOC_0/VDD" -0.49343
+cap "NOC_0/nand_1_1/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" "NOC_0/VDD" 10.826
+cap "NOC_0/m1_1610_n358#" "NOC_0/a_15816_13#" 0.23845
+cap "NOC_0/a_15816_13#" "NOC_0/inverter_chain_0/sky130_fd_pr__pfet_01v8_QN35KQ_0/w_n935_n419#" -3.61084
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4YF_0/a_n321_n100#" "NOC_0/a_15816_13#" 6.37834
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4YF_0/a_n321_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 0.0555327
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4CG_0/a_n129_n100#" "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4YF_0/a_n321_n100#" -0.00610514
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4YF_0/a_n321_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" 0.0105113
+cap "m1_711_201#" "NOC_0/a_15816_13#" -0.0138077
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4YF_0/a_n321_n100#" "NOC_0/m1_1610_n358#" -0.0857301
+cap "NOC_0/inverter_chain_2/sky130_fd_pr__nfet_01v8_QGB4CG_0/a_n129_n100#" "NOC_0/a_15816_13#" 0.0436685
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4YF_0/a_n321_n100#" "NOC_0/inverter_chain_0/sky130_fd_pr__pfet_01v8_QN35KQ_0/w_n935_n419#" -2.27374e-13
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" "NOC_0/a_15816_13#" 0.000602158
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4CG_0/a_n129_n100#" "NOC_0/a_15816_13#" 4.39283
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4YF_0/a_n321_n100#" "m1_711_201#" 0.132863
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4YF_0/a_n321_n100#" "NOC_0/inverter_chain_2/sky130_fd_pr__nfet_01v8_QGB4CG_0/a_n129_n100#" -0.00532792
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_A59KYC_0/a_n705_n100#" 0.00992737
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_A59KYC_0/a_n705_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" 0.0181297
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_P9NHED_0/a_63_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_4038_n1040#" 0.012411
+cap "NAND_0/VSSPIN" "NAND_0/VDDPIN" 13.6872
+cap "NAND_0/Y" "NAND_0/VSSPIN" 24.4114
+cap "NAND_0/A" "NAND_0/VDDPIN" 46.112
+cap "NAND_0/A" "NAND_0/Y" 25.0066
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n6410_n1040#" "NAND_0/VDDPIN" 58.5016
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n6410_n1040#" "NAND_0/Y" 1.18216
+cap "INVERTER_1/x" "NAND_0/VDDPIN" -0.00190748
+cap "NAND_0/Y" "NAND_0/VDDPIN" 31.9061
+cap "NAND_0/B" "NAND_0/VSSPIN" 0.738404
+cap "NAND_0/B" "NAND_0/A" 0.324662
+cap "NAND_0/A" "NAND_0/VSSPIN" 0.121004
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n6410_n1040#" "NAND_0/VSSPIN" 22.451
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n6410_n1040#" "NAND_0/A" 5.8797
+cap "NAND_0/VSSPIN" "INVERTER_1/x" 0.402259
+cap "NAND_0/Y" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n6410_n1040#" 93.5461
+cap "INVERTER_1/x" "INVERTER_2/x" 9.13306
+cap "NOC_0/In" "INVERTER_1/x" 0.00335503
+cap "NAND_0/VDDPIN" "INVERTER_1/x" 78.4679
+cap "NAND_0/Y" "NOC_0/In" 8.18069
+cap "NOC_0/In" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n6410_n1040#" 3.47318
+cap "NAND_0/VDDPIN" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n6410_n1040#" 60.9004
+cap "NAND_0/VDDPIN" "NAND_0/Y" 105.173
+cap "NAND_0/VSSPIN" "NAND_0/VDDPIN" -10.8984
+cap "NOC_0/In" "INVERTER_2/x" 0.0013198
+cap "NAND_0/VDDPIN" "INVERTER_2/x" 2.04173
+cap "INVERTER_1/x" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n6410_n1040#" 75.1065
+cap "NAND_0/Y" "INVERTER_1/x" 4.96427
+cap "NAND_0/A" "NAND_0/Y" 1.44993
+cap "NAND_0/VDDPIN" "NOC_0/In" 10.5505
+cap "NAND_0/Y" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" 0.0283596
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n6410_n1040#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" -4.11785
+cap "NAND_0/VSSPIN" "INVERTER_1/x" 0.0628777
+cap "INVERTER_1/x" "INVERTER_2/x" 23.9231
+cap "INVERTER_1/x" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n6410_n1040#" 7.81611
+cap "NAND_0/Y" "INVERTER_1/x" -4.85053
+cap "NAND_0/VSSPIN" "NOC_0/In" 0.69212
+cap "NOC_0/In" "INVERTER_2/x" 1.26719
+cap "INVERTER_3/x" "NOC_0/VDD" 86.681
+cap "NOC_0/VDD" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" 78.4514
+cap "INVERTER_1/x" "NOC_0/VDD" 18.3454
+cap "INVERTER_3/x" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" 30.1304
+cap "NAND_0/VSSPIN" "INVERTER_2/x" 0.528134
+cap "INVERTER_1/x" "INVERTER_3/x" 114.964
+cap "INVERTER_1/x" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" 57.7629
+cap "NOC_0/In" "NOC_0/VDD" 141.004
+cap "NOC_0/In" "INVERTER_3/x" 15.4024
+cap "NOC_0/In" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" 3.66201
+cap "NAND_0/VSSPIN" "NOC_0/VDD" -12.8895
+cap "INVERTER_2/x" "NOC_0/VDD" 67.3643
+cap "NAND_0/VSSPIN" "INVERTER_3/x" 3.00738
+cap "INVERTER_2/x" "INVERTER_3/x" 14.193
+cap "INVERTER_2/x" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" 88.0583
+cap "INVERTER_3/x" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" 35.8727
+cap "INVERTER_3/x" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" 3.62226
+cap "INVERTER_2/x" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_n3758_n1000#" 6.6787
+cap "NOC_0/inverter_1_1/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" 2.86061
+cap "INVERTER_3/x" "NOC_0/VSS" 4.77938
+cap "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" "INVERTER_3/x" 8.93127
+cap "INVERTER_2/x" "NOC_0/VDD" -2.0998
+cap "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" "INVERTER_2/x" 1.4645
+cap "NOC_0/In" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" 3.76311
+cap "NOC_0/inverter_1_0/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" "NOC_0/VDD" 5.56589
+cap "NOC_0/In" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" 0.55808
+cap "INVERTER_2/x" "INVERTER_3/x" 3.92272
+cap "NOC_0/inverter_1_1/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" "INVERTER_2/x" 0.0596788
+cap "NOC_0/inverter_1_0/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" "INVERTER_3/x" 8.36764
+cap "NOC_0/In" "NOC_0/VSS" 4.75341
+cap "NOC_0/In" "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" 4.51825
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" -4.14742
+cap "NOC_0/In" "INVERTER_2/x" 0.155534
+cap "NOC_0/In" "NOC_0/inverter_1_0/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" 6.58758
+cap "INVERTER_3/x" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_n3758_n1000#" 89.4961
+cap "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" 1.1829
+cap "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" "NOC_0/VDD" 5.57095
+cap "INVERTER_2/x" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" 80.2599
+cap "INVERTER_3/x" "NOC_0/VDD" -12.3398
+cap "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" "INVERTER_3/x" 2.56538
+cap "NOC_0/inverter_1_0/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" 2.13315
+cap "INVERTER_2/x" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" 84.7094
+cap "NOC_0/inverter_1_1/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" "NOC_0/VDD" 5.57735
+cap "NOC_0/inverter_1_1/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" "INVERTER_3/x" 9.06835
+cap "INVERTER_3/x" "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_15_n84#" 2.04273
+cap "INVERTER_2/x" "NOC_0/VSS" 0.182827
+cap "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" "INVERTER_2/x" 1.37878
+cap "NOC_0/In" "NOC_0/m1_783_n1483#" 9.70477
+cap "NOC_0/In" "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" 6.63487
+cap "NOC_0/In" "NOC_0/VDD" -18.7237
+cap "NOC_0/inverter_1_0/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" "INVERTER_2/x" 0.0597926
+cap "NOC_0/In" "INVERTER_3/x" 2.91138
+cap "NOC_0/In" "NOC_0/inverter_1_1/sky130_fd_pr__nfet_01v8_TUFCW8_0/a_15_n84#" 7.88764
+cap "NOC_0/In" "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_15_n84#" 0.566676
+cap "NOC_0/VDD" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" 56.6053
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" "NOC_0/VDD" 5.62998
+cap "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_1/a_n33_n172#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" 0.494122
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4YF_0/a_n321_n100#" "m1_711_201#" 4.4833
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 16.9658
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4CG_0/a_n129_n100#" "m1_711_201#" 9.07091
+cap "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" 7.04516
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4YF_0/a_n321_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 7.20563
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4CG_0/a_n129_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 18.6648
+cap "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" "m1_711_201#" 7.70772
+cap "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 10.2382
+cap "NOC_0/VSS" "m1_711_201#" 1.48354
+cap "NOC_0/VDD" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_n1146_n1000#" -0.229949
+cap "NOC_0/VSS" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 8.68863
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_n1146_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" 2.62581
+cap "NOC_0/VDD" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" 75.2203
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4CG_0/a_n129_n100#" "NOC_0/VDD" 35.097
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_n1146_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 203.4
+cap "NOC_0/VDD" "m1_711_201#" 82.9694
+cap "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_n1146_n1000#" 0.200042
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4YF_0/a_n321_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" 1.74213
+cap "NOC_0/VDD" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" -5.41846
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4CG_0/a_n129_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" 10.2793
+cap "NOC_0/nand_1_0/sky130_fd_pr__nfet_01v8_VGBCXC_0/a_n73_n84#" "NOC_0/VDD" 75.7018
+cap "NOC_0/VSS" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_n1146_n1000#" 0.0224356
+cap "m1_711_201#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" 21.3385
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 47.5949
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4YF_0/a_n321_n100#" "NOC_0/inverter_chain_0/sky130_fd_pr__pfet_01v8_QN35KQ_0/w_n935_n419#" 3.43834e-05
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4CG_0/a_n129_n100#" "NOC_0/inverter_chain_0/sky130_fd_pr__pfet_01v8_QN35KQ_0/w_n935_n419#" 9.00265
+cap "m1_711_201#" "NOC_0/a_15816_13#" -0.05601
+cap "m1_711_201#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" 12.1945
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_n1146_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 62.1824
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_A59KYC_0/a_n705_n100#" 0.854478
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" "NOC_0/inverter_chain_0/sky130_fd_pr__pfet_01v8_QN35KQ_0/w_n935_n419#" 11.5686
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__pfet_01v8_QN35KQ_0/w_n935_n419#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 63.8047
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4YF_0/a_n321_n100#" 7.39103
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4YF_0/a_n321_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 23.52
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4CG_0/a_n129_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 6.74369
+cap "m1_711_201#" "NOC_0/inverter_chain_0/sky130_fd_pr__pfet_01v8_QN35KQ_0/w_n935_n419#" 361.171
+cap "m1_711_201#" "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4YF_0/a_n321_n100#" 17.5814
+cap "m1_711_201#" "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4CG_0/a_n129_n100#" 7.19903
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 57.2304
+cap "m1_711_201#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" 5.50964
+cap "m1_711_201#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 0.24528
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_A59KYC_0/a_n705_n100#" 1.78299
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_A59KYC_0/a_n705_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 11.8118
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__pfet_01v8_QN35KQ_0/w_n935_n419#" "NOC_0/a_15816_13#" -0.438746
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" "NOC_0/inverter_chain_0/sky130_fd_pr__pfet_01v8_QN35KQ_0/w_n935_n419#" 32.2767
+cap "m1_711_201#" "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_A59KYC_0/a_n705_n100#" 1.00888
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4YF_0/a_n321_n100#" 3.94331
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4CG_0/a_n129_n100#" 6.30095
+cap "NOC_0/a_15816_13#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 6.3076
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" -3.68489
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4YF_0/a_n129_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" 18.521
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_P9NHED_0/a_n1473_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" 1.17589
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" 6.26346
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_P9NHED_0/a_n1473_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" 0.230081
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_A59KYC_0/a_n705_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 6.37658
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" "NOC_0/inverter_chain_0/w_1132_7#" 51.147
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4YF_0/a_n129_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 7.2175
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" "NOC_0/inverter_chain_0/w_1132_7#" 384.909
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" 21.367
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_P9NHED_0/a_n1473_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 1.36812
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_A59KYC_0/a_n705_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" 8.80103
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_A59KYC_0/a_n705_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" 6.74895
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_QGB4YF_0/a_n129_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" 15.3806
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" "NOC_0/inverter_chain_0/w_1132_7#" 30.5383
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_A59KYC_0/a_n129_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 2.06455
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_A59KYC_0/a_n899_n274#" 1.01155
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_4038_n1040#" -4.14742
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 1.07374
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__pfet_01v8_QN35KQ_0/w_n935_n419#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" 21.379
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_A59KYC_0/a_n129_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" 12.7547
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_P9NHED_0/a_n1473_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_4038_n1040#" 1.77728
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" 24.9381
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_P9NHED_0/a_n1473_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" 12.6812
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__pfet_01v8_QN35KQ_0/w_n935_n419#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_4038_n1040#" 17.4785
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_P9NHED_0/a_n1473_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 1.63776
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_A59KYC_0/a_n129_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_4038_n1040#" 8.71953
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_A59KYC_0/a_n129_n100#" "NOC_0/inverter_chain_0/sky130_fd_pr__pfet_01v8_QN35KQ_0/w_n935_n419#" -4.54747e-13
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_4038_n1040#" 64.1333
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__pfet_01v8_QN35KQ_0/w_n935_n419#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" 284.083
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_P9NHED_0/a_n1473_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" 4.05984
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_A59KYC_0/a_n129_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" 37.5928
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__pfet_01v8_QN35KQ_0/w_n935_n419#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" 4.09516
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_P9NHED_0/a_n1473_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" 6.86054
+cap "NOC_0/inverter_chain_0/a_3859_643#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" 13.042
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__pfet_01v8_QEA3KQ_0/w_n1703_n419#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_4038_n1040#" 52.0364
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_P9NHED_0/a_n1473_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_4038_n1040#" 6.21476
+cap "NOC_0/inverter_chain_0/a_3859_643#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_4038_n1040#" 27.6509
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__pfet_01v8_QEA3KQ_0/w_n1703_n419#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" 25.9528
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_4038_n1040#" 0.226603
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__nfet_01v8_P9NHED_0/a_63_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_4038_n1040#" 2.82353
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__pfet_01v8_QEA3KQ_0/w_n1703_n419#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" 1.94215
+cap "NOC_0/inverter_chain_0/sky130_fd_pr__pfet_01v8_QEA3KQ_0/w_n1703_n419#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_4038_n1040#" 24.9106
+cap "NOC_0/inverter_chain_1/sky130_fd_pr__nfet_01v8_QGB4CG_0/a_n129_n100#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_4038_n1040#" 0.940957
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_n6370_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n6410_n1040#" 424.516
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_4038_n1040#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" 4.22993
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n6410_n1040#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_n6370_n1000#" 457.91
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_n6370_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n6410_n1040#" 231.828
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n6410_n1040#" 0.996731
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_n3758_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" 376.577
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_n1146_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" 27.1043
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" 22.7044
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_n3758_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" 177.62
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_n1146_n1000#" 403.681
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" 37.8195
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" 81.3129
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_n1146_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" 123.411
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" 403.681
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" 135.533
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" 69.2025
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_4038_n1040#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" 53.0242
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_4038_n1040#" 403.681
+cap "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_4038_n1040#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" 16.3444
+merge "NOC_0/inverter_chain_0/sky130_fd_pr__pfet_01v8_QN35KQ_0/w_n935_n419#" "NOC_0/VDD" -15806.7 0 0 0 0 -3624958 -20496 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -519068 -14112 0 0 0 0 0 0 0 0 0 0
+merge "NOC_0/VDD" "INVERTER_3/VDDPIN"
+merge "INVERTER_3/VDDPIN" "INVERTER_0/VDDPIN"
+merge "INVERTER_0/VDDPIN" "INVERTER_1/VDDPIN"
+merge "INVERTER_1/VDDPIN" "INVERTER_2/VDDPIN"
+merge "INVERTER_2/VDDPIN" "NAND_0/VDDPIN"
+merge "NAND_0/VDDPIN" "Vdd"
+merge "Vdd" "NOC_0/m1_1610_n358#"
+merge "NOC_0/m1_1610_n358#" "NOC_0/inverter_chain_2/li_1619_227#"
+merge "NOC_0/inverter_chain_2/li_1619_227#" "NOC_0/inverter_chain_0/w_1132_7#"
+merge "NOC_0/inverter_chain_0/w_1132_7#" "INVERTER_3/XM2/w_n211_n419#"
+merge "INVERTER_3/XM2/w_n211_n419#" "m1_6778_n294#"
+merge "m1_6778_n294#" "NOC_0/inverter_chain_2/m1_1_838#"
+merge "NOC_0/inverter_chain_2/m1_1_838#" "m1_5096_132#"
+merge "m1_5096_132#" "NOC_0/inverter_1_0/sky130_fd_pr__pfet_01v8_Y6DCL2_0/w_n211_n339#"
+merge "NOC_0/inverter_1_0/sky130_fd_pr__pfet_01v8_Y6DCL2_0/w_n211_n339#" "INVERTER_0/XM2/w_n211_n419#"
+merge "INVERTER_0/XM2/w_n211_n419#" "INVERTER_1/XM2/w_n211_n419#"
+merge "INVERTER_1/XM2/w_n211_n419#" "INVERTER_2/XM2/w_n211_n419#"
+merge "INVERTER_2/XM2/w_n211_n419#" "w_1454_1092#"
+merge "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_4078_n1000#" "INVERTER_3/y" -2970.98 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -44032 -1964 -156800 -5600 0 0 -2940 -218 0 0 0 0
+merge "INVERTER_3/y" "m1_3262_680#"
+merge "m1_3262_680#" "NOC_0/In"
+merge "NOC_0/In" "m1_3455_1058#"
+merge "m1_3455_1058#" "NAND_0/B"
+merge "NAND_0/B" "m1_711_201#"
+merge "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/VSUBS" "INVERTER_3/VSUBS" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "INVERTER_3/VSUBS" "NOC_0/a_15816_n1588#"
+merge "NOC_0/a_15816_n1588#" "INVERTER_0/VSUBS"
+merge "INVERTER_0/VSUBS" "INVERTER_1/VSUBS"
+merge "INVERTER_1/VSUBS" "INVERTER_2/VSUBS"
+merge "INVERTER_2/VSUBS" "NAND_0/VSUBS"
+merge "NAND_0/VSUBS" "VSUBS"
+merge "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_1426_n1040#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" -4741.9 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -182858 -3860 0 0 0 0 -188561 -5658 0 0 0 0
+merge "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n1186_n1040#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#"
+merge "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n3798_n1040#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n6410_n1040#"
+merge "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_n6410_n1040#" "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_4038_n1040#"
+merge "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/m3_4038_n1040#" "INVERTER_3/VSSPIN"
+merge "INVERTER_3/VSSPIN" "INVERTER_0/VSSPIN"
+merge "INVERTER_0/VSSPIN" "INVERTER_1/VSSPIN"
+merge "INVERTER_1/VSSPIN" "INVERTER_2/VSSPIN"
+merge "INVERTER_2/VSSPIN" "NAND_0/VSSPIN"
+merge "NAND_0/VSSPIN" "Vss"
+merge "NAND_0/A" "En" -132.113 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -5936 -480 0 0 0 0 0 0 0 0 0 0
+merge "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_n1146_n1000#" "INVERTER_1/y" -1037.27 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7152 -484 0 0 0 0 -3660 -242 0 0 0 0
+merge "INVERTER_1/y" "INVERTER_2/x"
+merge "INVERTER_2/x" "m1_2400_1058#"
+merge "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_1466_n1000#" "INVERTER_2/y" -1517.04 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7380 -560 0 0 0 0 -10860 -482 0 0 0 0
+merge "INVERTER_2/y" "INVERTER_3/x"
+merge "INVERTER_3/x" "m1_2868_1086#"
+merge "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_n3758_n1000#" "INVERTER_0/y" -1026.41 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7344 -488 0 0 0 0 -2940 -218 0 0 0 0
+merge "INVERTER_0/y" "INVERTER_1/x"
+merge "INVERTER_1/x" "m1_1894_1060#"
+merge "sky130_fd_pr__cap_mim_m3_1_FG9JLY_0/c1_n6370_n1000#" "INVERTER_0/x" -1197.51 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1392 -292 0 0 0 0 -11340 -498 0 0 0 0
+merge "INVERTER_0/x" "NAND_0/Y"
+merge "NAND_0/Y" "m1_1294_1190#"
+merge "NOC_0/a_15816_13#" "NOC_0/VSS" -1298.83 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -64858 -2524 0 0 0 0 0 0 0 0 0 0
+merge "NOC_0/VSS" "m1_6538_430#"

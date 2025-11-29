@@ -1,0 +1,17 @@
+** sch_path: /foss/designs/charge_pump_thesis/FINAL SUBMISSION/vbias.sch
+.subckt vbias Vin Vbias Vss
+*.PININFO Vbias:O Vin:I Vss:I
+XM19 net2 net2 Vss Vss sky130_fd_pr__nfet_01v8 L=1 W=0.5 nf=1 m=1
+XM1 net2 net1 Vin Vin sky130_fd_pr__pfet_01v8 L=1 W=0.5 nf=1 m=1
+XM2 net1 net1 Vin Vin sky130_fd_pr__pfet_01v8 L=1 W=4.2 nf=1 m=1
+XM3 net1 net1 Vin Vin sky130_fd_pr__pfet_01v8 L=1 W=4.2 nf=1 m=1
+XM4 net1 net1 Vin Vin sky130_fd_pr__pfet_01v8 L=1 W=4.2 nf=1 m=1
+XM5 Vbias net1 Vin Vin sky130_fd_pr__pfet_01v8 L=1 W=1 nf=1 m=1
+XM6 net1 net2 net3 Vss sky130_fd_pr__nfet_01v8 L=1 W=0.42 nf=1 m=1
+XM7 net1 net1 net4 Vss sky130_fd_pr__nfet_01v8 L=1 W=0.42 nf=1 m=1
+XM8 net1 net1 net5 Vss sky130_fd_pr__nfet_01v8 L=1 W=0.42 nf=1 m=1
+XM12 net3 Vbias Vss Vss sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 m=1
+XM13 net4 net1 Vss Vss sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 m=1
+XM14 net5 net1 net4 Vss sky130_fd_pr__nfet_01v8 L=1 W=2 nf=1 m=1
+XM15 Vbias Vbias net5 Vss sky130_fd_pr__nfet_01v8 L=1 W=0.5 nf=1 m=1
+.ends

@@ -1,0 +1,38 @@
+** sch_path: /foss/designs/charge_pump_thesis/Simulation/combined_devices/tb_complete_POST.sch
+**.subckt tb_complete_POST
+VIN net2 GND 1.2
+C7 Vout GND 100p m=1
+RLOAD Vout Vinp 800k m=1
+VLOAD Vout net1 0
+RLOAD1 Vinp GND 200k m=1
+Vmeas net2 Vin 0
+.save i(vmeas)
+Vss2 Vbias GND 0.46
+Vss1 Vinm GND 1.0
+x1 Vout Vinm Vin Vinp GND Vbias charge_pump_reg
+RLOAD2 net1 GND 10k m=1
+**** begin user architecture code
+
+* Output power (average of instantaneous V*I)
+
+.include /foss/designs/charge_pump_thesis/Layout/final/charge_pump_reg_postlayout.spice
+
+.measure tran Pout_avg AVG PAR('V(VOUT) * -I(VLOAD)') FROM=10u TO=15u
+
+* Inputs
+.measure tran Pin_avg    AVG PAR('V(VIN)  * -I(VIN)')    FROM=10u TO=15u
+
+.measure tran ETA PARAM = 'Pout_avg / ( Pin_avg)'
+
+.control
+  tran 0.1n 15u uic
+  plot V(VOUT)
+.endc
+
+.save all
+
+.lib /foss/pdks/sky130A/libs.tech/combined/sky130.lib.spice tt
+**** end user architecture code
+**.ends
+.GLOBAL GND
+.end

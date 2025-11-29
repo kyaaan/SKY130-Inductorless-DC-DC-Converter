@@ -1,0 +1,30 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1759324409
+<< locali >>
+rect 40 232 184 408
+rect 40 -282 172 -222
+<< metal1 >>
+rect 68 234 146 638
+rect 180 468 244 516
+rect 236 232 352 406
+rect 178 37 244 162
+rect -1 -29 244 37
+rect 178 -158 244 -29
+rect 312 20 352 232
+rect 312 -20 422 20
+rect 72 -500 150 -210
+rect 312 -220 352 -20
+rect 238 -282 352 -220
+rect 312 -284 352 -282
+rect 178 -382 244 -324
+use sky130_fd_pr__nfet_01v8_LELCNA  sky130_fd_pr__nfet_01v8_LELCNA_0
+timestamp 1759324409
+transform 1 0 211 0 1 -252
+box -211 -252 211 252
+use sky130_fd_pr__pfet_01v8_CNF2ZZ  sky130_fd_pr__pfet_01v8_CNF2ZZ_0
+timestamp 1759324409
+transform 1 0 211 0 1 319
+box -211 -319 211 319
+<< end >>

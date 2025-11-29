@@ -1,0 +1,184 @@
+
+Circuit 1 cell sky130_fd_pr__pfet_01v8 and Circuit 2 cell sky130_fd_pr__pfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pfet_01v8         |Circuit 2: sky130_fd_pr__pfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pfet_01v8 and sky130_fd_pr__pfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__nfet_01v8 and Circuit 2 cell sky130_fd_pr__nfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_01v8         |Circuit 2: sky130_fd_pr__nfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_01v8 and sky130_fd_pr__nfet_01v8 are equivalent.
+Flattening unmatched subcell inverter_chain in circuit NOC (0)(4 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_N4NLJH in circuit NOC (0)(4 instances)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_P9NHED in circuit NOC (0)(6 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_QEA3KQ in circuit NOC (0)(6 instances)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_QGB4CG in circuit NOC (0)(4 instances)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_QGB4YF in circuit NOC (0)(4 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_MCV2WZ in circuit NOC (0)(4 instances)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_A59KYC in circuit NOC (0)(6 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_QN35KQ in circuit NOC (0)(6 instances)
+Flattening unmatched subcell nand_1 in circuit NOC (0)(2 instances)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_VGBCXC in circuit NOC (0)(4 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_Y6DCL2 in circuit NOC (0)(4 instances)
+Flattening unmatched subcell inverter_1 in circuit NOC (0)(2 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_Y6DCL2 in circuit NOC (0)(2 instances)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_TUFCW8 in circuit NOC (0)(2 instances)
+Flattening unmatched subcell NAND in circuit NOC (1)(2 instances)
+Flattening unmatched subcell INVERTER in circuit NOC (1)(22 instances)
+
+Class NOC (0):  Merged 632 parallel devices.
+Subcircuit summary:
+Circuit 1: NOC                             |Circuit 2: NOC                             
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8 (342->26)          |sky130_fd_pr__pfet_01v8 (26)               
+sky130_fd_pr__nfet_01v8 (342->26)          |sky130_fd_pr__nfet_01v8 (26)               
+Number of devices: 52                      |Number of devices: 52                      
+Number of nets: 29                         |Number of nets: 29                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely with property errors.
+nand_1_0//sky130_fd_pr__nfet_01v8_VGBCXC_0/sky130_fd_pr__nfet_01v8:0 vs. NAND:3/sky130_fd_pr__nfet_01v8:M3:
+ w circuit1: 0.84   circuit2: 1   (delta=17.4%, cutoff=1%)
+nand_1_1//sky130_fd_pr__nfet_01v8_VGBCXC_0/sky130_fd_pr__nfet_01v8:0 vs. NAND:4/sky130_fd_pr__nfet_01v8:M3:
+ w circuit1: 0.84   circuit2: 1   (delta=17.4%, cutoff=1%)
+nand_1_1//sky130_fd_pr__nfet_01v8_VGBCXC_1/sky130_fd_pr__nfet_01v8:0 vs. NAND:4/sky130_fd_pr__nfet_01v8:M4:
+ w circuit1: 0.84   circuit2: 1   (delta=17.4%, cutoff=1%)
+nand_1_0//sky130_fd_pr__nfet_01v8_VGBCXC_1/sky130_fd_pr__nfet_01v8:0 vs. NAND:3/sky130_fd_pr__nfet_01v8:M4:
+ w circuit1: 0.84   circuit2: 1   (delta=17.4%, cutoff=1%)
+inverter_1_0//sky130_fd_pr__nfet_01v8_TUFCW8_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:1/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 0.84   circuit2: 1   (delta=17.4%, cutoff=1%)
+inverter_chain_2//sky130_fd_pr__nfet_01v8_QGB4YF_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:14/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 8   circuit2: 1   (delta=156%, cutoff=1%)
+inverter_chain_0//sky130_fd_pr__nfet_01v8_QGB4YF_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:15/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 8   circuit2: 1   (delta=156%, cutoff=1%)
+inverter_1_1//sky130_fd_pr__nfet_01v8_TUFCW8_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:2/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 0.84   circuit2: 1   (delta=17.4%, cutoff=1%)
+inverter_chain_2//sky130_fd_pr__nfet_01v8_A59KYC_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:16/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 16   circuit2: 1   (delta=176%, cutoff=1%)
+inverter_chain_0//sky130_fd_pr__nfet_01v8_A59KYC_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:18/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 16   circuit2: 1   (delta=176%, cutoff=1%)
+inverter_chain_2//sky130_fd_pr__nfet_01v8_QGB4CG_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:13/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 4   circuit2: 1   (delta=120%, cutoff=1%)
+inverter_chain_0//sky130_fd_pr__nfet_01v8_QGB4CG_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:19/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 4   circuit2: 1   (delta=120%, cutoff=1%)
+sky130_fd_pr__nfet_01v8_A59KYC_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:21/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 16   circuit2: 1   (delta=176%, cutoff=1%)
+sky130_fd_pr__nfet_01v8_A59KYC_1/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:23/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 16   circuit2: 1   (delta=176%, cutoff=1%)
+inverter_chain_3//sky130_fd_pr__nfet_01v8_A59KYC_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:8/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 16   circuit2: 1   (delta=176%, cutoff=1%)
+inverter_chain_1//sky130_fd_pr__nfet_01v8_A59KYC_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:10/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 16   circuit2: 1   (delta=176%, cutoff=1%)
+inverter_chain_3//sky130_fd_pr__nfet_01v8_QGB4YF_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:6/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 8   circuit2: 1   (delta=156%, cutoff=1%)
+inverter_chain_1//sky130_fd_pr__nfet_01v8_QGB4YF_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:7/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 8   circuit2: 1   (delta=156%, cutoff=1%)
+inverter_chain_3//sky130_fd_pr__nfet_01v8_QGB4CG_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:5/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 4   circuit2: 1   (delta=120%, cutoff=1%)
+inverter_chain_1//sky130_fd_pr__nfet_01v8_QGB4CG_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:11/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 4   circuit2: 1   (delta=120%, cutoff=1%)
+inverter_chain_3//sky130_fd_pr__nfet_01v8_P9NHED_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:9/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 32   circuit2: 1   (delta=188%, cutoff=1%)
+inverter_chain_1//sky130_fd_pr__nfet_01v8_P9NHED_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:12/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 32   circuit2: 1   (delta=188%, cutoff=1%)
+inverter_chain_2//sky130_fd_pr__nfet_01v8_P9NHED_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:17/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 32   circuit2: 1   (delta=188%, cutoff=1%)
+inverter_chain_0//sky130_fd_pr__nfet_01v8_P9NHED_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:20/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 32   circuit2: 1   (delta=188%, cutoff=1%)
+sky130_fd_pr__nfet_01v8_P9NHED_1/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:24/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 32   circuit2: 1   (delta=188%, cutoff=1%)
+sky130_fd_pr__nfet_01v8_P9NHED_0/sky130_fd_pr__nfet_01v8:0 vs. INVERTER:22/sky130_fd_pr__nfet_01v8:M1:
+ w circuit1: 32   circuit2: 1   (delta=188%, cutoff=1%)
+nand_1_0//sky130_fd_pr__pfet_01v8_Y6DCL2_0/sky130_fd_pr__pfet_01v8:0 vs. NAND:3/sky130_fd_pr__pfet_01v8:M1:
+ l circuit1: 0.15   circuit2: 0.35   (delta=80%, cutoff=1%)
+ w circuit1: 1.2   circuit2: 1   (delta=18.2%, cutoff=1%)
+nand_1_1//sky130_fd_pr__pfet_01v8_Y6DCL2_1/sky130_fd_pr__pfet_01v8:0 vs. NAND:4/sky130_fd_pr__pfet_01v8:M2:
+ l circuit1: 0.15   circuit2: 0.35   (delta=80%, cutoff=1%)
+ w circuit1: 1.2   circuit2: 1   (delta=18.2%, cutoff=1%)
+nand_1_1//sky130_fd_pr__pfet_01v8_Y6DCL2_0/sky130_fd_pr__pfet_01v8:0 vs. NAND:4/sky130_fd_pr__pfet_01v8:M1:
+ l circuit1: 0.15   circuit2: 0.35   (delta=80%, cutoff=1%)
+ w circuit1: 1.2   circuit2: 1   (delta=18.2%, cutoff=1%)
+nand_1_0//sky130_fd_pr__pfet_01v8_Y6DCL2_1/sky130_fd_pr__pfet_01v8:0 vs. NAND:3/sky130_fd_pr__pfet_01v8:M2:
+ l circuit1: 0.15   circuit2: 0.35   (delta=80%, cutoff=1%)
+ w circuit1: 1.2   circuit2: 1   (delta=18.2%, cutoff=1%)
+inverter_1_0//sky130_fd_pr__pfet_01v8_Y6DCL2_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:1/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 1.2   circuit2: 2   (delta=50%, cutoff=1%)
+inverter_chain_2//sky130_fd_pr__pfet_01v8_N4NLJH_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:14/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 16   circuit2: 2   (delta=156%, cutoff=1%)
+inverter_chain_0//sky130_fd_pr__pfet_01v8_N4NLJH_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:15/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 16   circuit2: 2   (delta=156%, cutoff=1%)
+inverter_1_1//sky130_fd_pr__pfet_01v8_Y6DCL2_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:2/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 1.2   circuit2: 2   (delta=50%, cutoff=1%)
+inverter_chain_2//sky130_fd_pr__pfet_01v8_QN35KQ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:16/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 32   circuit2: 2   (delta=176%, cutoff=1%)
+inverter_chain_0//sky130_fd_pr__pfet_01v8_QN35KQ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:18/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 32   circuit2: 2   (delta=176%, cutoff=1%)
+inverter_chain_2//sky130_fd_pr__pfet_01v8_MCV2WZ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:13/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 8   circuit2: 2   (delta=120%, cutoff=1%)
+inverter_chain_0//sky130_fd_pr__pfet_01v8_MCV2WZ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:19/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 8   circuit2: 2   (delta=120%, cutoff=1%)
+sky130_fd_pr__pfet_01v8_QN35KQ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:21/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 32   circuit2: 2   (delta=176%, cutoff=1%)
+sky130_fd_pr__pfet_01v8_QN35KQ_1/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:23/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 32   circuit2: 2   (delta=176%, cutoff=1%)
+inverter_chain_3//sky130_fd_pr__pfet_01v8_QN35KQ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:8/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 32   circuit2: 2   (delta=176%, cutoff=1%)
+inverter_chain_1//sky130_fd_pr__pfet_01v8_QN35KQ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:10/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 32   circuit2: 2   (delta=176%, cutoff=1%)
+inverter_chain_3//sky130_fd_pr__pfet_01v8_N4NLJH_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:6/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 16   circuit2: 2   (delta=156%, cutoff=1%)
+inverter_chain_1//sky130_fd_pr__pfet_01v8_N4NLJH_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:7/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 16   circuit2: 2   (delta=156%, cutoff=1%)
+inverter_chain_3//sky130_fd_pr__pfet_01v8_MCV2WZ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:5/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 8   circuit2: 2   (delta=120%, cutoff=1%)
+inverter_chain_1//sky130_fd_pr__pfet_01v8_MCV2WZ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:11/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 8   circuit2: 2   (delta=120%, cutoff=1%)
+inverter_chain_3//sky130_fd_pr__pfet_01v8_QEA3KQ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:9/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 64   circuit2: 2   (delta=188%, cutoff=1%)
+inverter_chain_1//sky130_fd_pr__pfet_01v8_QEA3KQ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:12/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 64   circuit2: 2   (delta=188%, cutoff=1%)
+inverter_chain_2//sky130_fd_pr__pfet_01v8_QEA3KQ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:17/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 64   circuit2: 2   (delta=188%, cutoff=1%)
+inverter_chain_0//sky130_fd_pr__pfet_01v8_QEA3KQ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:20/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 64   circuit2: 2   (delta=188%, cutoff=1%)
+sky130_fd_pr__pfet_01v8_QEA3KQ_1/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:24/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 64   circuit2: 2   (delta=188%, cutoff=1%)
+sky130_fd_pr__pfet_01v8_QEA3KQ_0/sky130_fd_pr__pfet_01v8:0 vs. INVERTER:22/sky130_fd_pr__pfet_01v8:M2:
+ w circuit1: 64   circuit2: 2   (delta=188%, cutoff=1%)
+
+Subcircuit pins:
+Circuit 1: NOC                             |Circuit 2: NOC                             
+-------------------------------------------|-------------------------------------------
+In                                         |In                                         
+CLKA                                       |CLKA                                       
+CLKB                                       |CLKB                                       
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes NOC and NOC are equivalent.
+
+Final result: Circuits match uniquely.
+Property errors were found.
+
+The following cells had property errors:
+ NOC

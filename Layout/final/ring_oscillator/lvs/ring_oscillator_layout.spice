@@ -1,0 +1,107 @@
+* NGSPICE file created from ring_oscillator.ext - technology: sky130A
+
+.subckt sky130_fd_pr__cap_mim_m3_1_FN2JLY m3_120_n2200# c1_160_160# c1_160_n2160#
++ m3_n2492_n2200# c1_n2452_160# c1_n2452_n2160#
+X0 c1_n2452_n2160# m3_n2492_n2200# sky130_fd_pr__cap_mim_m3_1 l=10 w=10
+X1 c1_n2452_160# m3_n2492_n2200# sky130_fd_pr__cap_mim_m3_1 l=10 w=10
+X2 c1_160_160# m3_120_n2200# sky130_fd_pr__cap_mim_m3_1 l=10 w=10
+X3 c1_160_n2160# m3_120_n2200# sky130_fd_pr__cap_mim_m3_1 l=10 w=10
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_LELCNA a_n33_n130# a_15_n42# a_n175_n216# a_n73_n42#
+X0 a_15_n42# a_n33_n130# a_n73_n42# a_n175_n216# sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_CNF2ZZ a_n73_n100# a_15_n100# w_n211_n319# a_n33_n197#
+X0 a_15_n100# a_n33_n197# a_n73_n100# w_n211_n319# sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+.ends
+
+.subckt inverter_2 m1_236_232# m1_68_234# m1_n1_n29# VSUBS
+Xsky130_fd_pr__nfet_01v8_LELCNA_0 m1_n1_n29# m1_236_232# VSUBS VSUBS sky130_fd_pr__nfet_01v8_LELCNA
+Xsky130_fd_pr__pfet_01v8_CNF2ZZ_0 m1_68_234# m1_236_232# m1_68_234# m1_n1_n29# sky130_fd_pr__pfet_01v8_CNF2ZZ
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_VGBCXC a_n73_n84# a_n33_n172# a_15_n84# a_n175_n258#
+X0 a_15_n84# a_n33_n172# a_n73_n84# a_n175_n258# sky130_fd_pr__nfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.15
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_Y6DCL2 a_n73_n120# a_n33_n217# a_15_n120# w_n211_n339#
+X0 a_15_n120# a_n33_n217# a_n73_n120# w_n211_n339# sky130_fd_pr__pfet_01v8 ad=0.348 pd=2.98 as=0.348 ps=2.98 w=1.2 l=0.15
+.ends
+
+.subckt nand_1 m1_n60_592# m1_n18_n78# m1_533_71# m1_n53_444# VSUBS
+Xsky130_fd_pr__nfet_01v8_VGBCXC_0 m1_n18_n78# m1_n53_444# m1_182_n420# VSUBS sky130_fd_pr__nfet_01v8_VGBCXC
+Xsky130_fd_pr__nfet_01v8_VGBCXC_1 m1_182_n420# m1_533_71# VSUBS VSUBS sky130_fd_pr__nfet_01v8_VGBCXC
+Xsky130_fd_pr__pfet_01v8_Y6DCL2_0 m1_n18_n78# m1_n53_444# m1_n60_592# m1_n60_592#
++ sky130_fd_pr__pfet_01v8_Y6DCL2
+Xsky130_fd_pr__pfet_01v8_Y6DCL2_1 m1_n60_592# m1_533_71# m1_n18_n78# m1_n60_592# sky130_fd_pr__pfet_01v8_Y6DCL2
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_TUFCW8 a_n73_n84# a_n33_n172# a_15_n84# a_n175_n258#
+X0 a_15_n84# a_n33_n172# a_n73_n84# a_n175_n258# sky130_fd_pr__nfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.15
+.ends
+
+.subckt inverter_1 m1_82_238# VSUBS m1_n1_n21# m1_238_244#
+Xsky130_fd_pr__pfet_01v8_Y6DCL2_0 m1_82_238# m1_n1_n21# m1_238_244# m1_82_238# sky130_fd_pr__pfet_01v8_Y6DCL2
+Xsky130_fd_pr__nfet_01v8_TUFCW8_0 VSUBS m1_n1_n21# m1_238_244# VSUBS sky130_fd_pr__nfet_01v8_TUFCW8
+.ends
+
+.subckt NOC VDD CLKB CLKA In VSS
+Xinverter_2_0 m1_1985_567# VDD m1_877_567# VSS inverter_2
+Xinverter_2_1 m1_783_n1283# VDD m1_1985_567# VSS inverter_2
+Xinverter_2_3 CLKB VDD m1_2825_567# VSS inverter_2
+Xinverter_2_2 m1_2825_567# VDD m1_783_n1283# VSS inverter_2
+Xinverter_2_4 m1_1985_n833# VDD m1_879_n833# VSS inverter_2
+Xinverter_2_5 m1_741_41# VDD m1_1985_n833# VSS inverter_2
+Xinverter_2_6 m1_2827_n833# VDD m1_741_41# VSS inverter_2
+Xinverter_2_7 CLKA VDD m1_2827_n833# VSS inverter_2
+Xnand_1_0 VDD m1_877_567# m1_741_41# m1_656_1038# VSS nand_1
+Xnand_1_1 VDD m1_879_n833# m1_783_n1283# m1_307_567# VSS nand_1
+Xinverter_1_0 VDD VSS In m1_307_567# inverter_1
+Xinverter_1_1 VDD VSS m1_307_567# m1_656_1038# inverter_1
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_BX2BHM a_n93_n200# a_n35_n297# a_35_n200# w_n231_n419#
+X0 a_35_n200# a_n35_n297# a_n93_n200# w_n231_n419# sky130_fd_pr__pfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.35
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_9DT9KF a_15_n200# a_n175_n374# a_n73_n200# a_n33_n288#
+X0 a_15_n200# a_n33_n288# a_n73_n200# a_n175_n374# sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.15
+.ends
+
+.subckt NAND A Y B VDDPIN VSUBS
+XXM1 Y A VDDPIN VDDPIN sky130_fd_pr__pfet_01v8_BX2BHM
+XXM2 VDDPIN B Y VDDPIN sky130_fd_pr__pfet_01v8_BX2BHM
+XXM3 m1_494_n902# VSUBS Y A sky130_fd_pr__nfet_01v8_9DT9KF
+XXM4 VSUBS VSUBS m1_494_n902# B sky130_fd_pr__nfet_01v8_9DT9KF
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_ACQTMB a_n73_n100# a_n33_n188# a_15_n100# a_n175_n274#
+X0 a_15_n100# a_n33_n188# a_n73_n100# a_n175_n274# sky130_fd_pr__nfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_MAFYDU a_15_n200# w_n211_n419# a_n33_n297# a_n73_n200#
+X0 a_15_n200# a_n33_n297# a_n73_n200# w_n211_n419# sky130_fd_pr__pfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=0.15
+.ends
+
+.subckt INVERTER x y VSUBS VDDPIN
+XXM1 VSUBS x y VSUBS sky130_fd_pr__nfet_01v8_ACQTMB
+XXM2 y VDDPIN x VDDPIN sky130_fd_pr__pfet_01v8_MAFYDU
+.ends
+
+.subckt sky130_fd_pr__cap_mim_m3_1_FGZHLY m3_n1186_n1040# c1_n1146_n1000#
+X0 c1_n1146_n1000# m3_n1186_n1040# sky130_fd_pr__cap_mim_m3_1 l=10 w=10
+.ends
+
+.subckt ring_oscillator Vdd Vss CLKA CLKB En
+Xsky130_fd_pr__cap_mim_m3_1_FN2JLY_0 Vss INVERTER_3/x INVERTER_2/x Vss INVERTER_1/x
++ NAND_0/Y sky130_fd_pr__cap_mim_m3_1_FN2JLY
+XNOC_0 Vdd CLKB CLKA NOC_0/In Vss NOC
+XNAND_0 En NAND_0/Y NOC_0/In Vdd Vss NAND
+XINVERTER_0 NAND_0/Y INVERTER_1/x Vss Vdd INVERTER
+XINVERTER_1 INVERTER_1/x INVERTER_2/x Vss Vdd INVERTER
+XINVERTER_2 INVERTER_2/x INVERTER_3/x Vss Vdd INVERTER
+Xsky130_fd_pr__cap_mim_m3_1_FGZHLY_0 Vss NOC_0/In sky130_fd_pr__cap_mim_m3_1_FGZHLY
+XINVERTER_3 INVERTER_3/x NOC_0/In Vss Vdd INVERTER
+.ends
+

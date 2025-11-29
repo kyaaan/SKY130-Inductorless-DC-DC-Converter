@@ -1,0 +1,187 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1759288954
+<< nwell >>
+rect 1674 1234 3354 1276
+rect 1814 1232 1938 1234
+rect 1666 -184 3352 -124
+<< pwell >>
+rect 1622 -22 3354 112
+rect 816 -1362 890 -1218
+rect 1646 -1392 3356 -1306
+<< metal1 >>
+rect -16 1310 52 1316
+rect 52 1242 904 1310
+rect 1610 1242 3079 1310
+rect -16 1236 52 1242
+rect 1741 1156 1819 1242
+rect 2161 1232 3079 1242
+rect 2161 1156 2239 1232
+rect 3001 1156 3079 1232
+rect 809 1100 905 1156
+rect 387 633 453 639
+rect -113 567 113 633
+rect 307 567 387 633
+rect 453 567 486 633
+rect 809 571 848 1100
+rect 876 1094 905 1100
+rect 2479 633 2545 639
+rect 877 567 1738 633
+rect 1985 567 2158 633
+rect 2405 567 2479 633
+rect 2545 567 2578 633
+rect 2825 567 2998 633
+rect 3244 568 3370 634
+rect 387 561 453 567
+rect 2479 561 2545 567
+rect 741 113 807 119
+rect 807 47 911 113
+rect 741 41 807 47
+rect 1745 8 1823 174
+rect 2585 8 2663 174
+rect 3005 8 3083 174
+rect 86 6 908 8
+rect 86 -60 234 6
+rect 228 -62 234 -60
+rect 302 -60 908 6
+rect 1614 -60 3083 8
+rect 302 -62 308 -60
+rect 1745 -61 1823 -60
+rect 2585 -61 2663 -60
+rect 3005 -61 3083 -60
+rect -16 -90 52 -84
+rect 3001 -90 3079 -89
+rect 52 -158 904 -90
+rect 1610 -158 3079 -90
+rect -16 -164 52 -158
+rect 387 -241 453 -235
+rect 453 -307 845 -241
+rect 1741 -244 1819 -158
+rect 2161 -244 2239 -158
+rect 2581 -244 2659 -158
+rect 3001 -244 3079 -158
+rect 387 -313 453 -307
+rect 2485 -767 2551 -761
+rect 879 -833 1738 -767
+rect 1985 -833 2158 -767
+rect 2405 -833 2485 -767
+rect 2551 -833 2578 -767
+rect 2827 -833 2998 -767
+rect 2485 -839 2551 -833
+rect 3252 -838 3378 -772
+rect 783 -1283 789 -1217
+rect 855 -1218 861 -1217
+rect 855 -1283 890 -1218
+rect 789 -1304 890 -1283
+rect 789 -1330 892 -1304
+rect 789 -1362 890 -1330
+rect 789 -1363 855 -1362
+rect 234 -1392 302 -1386
+rect 1745 -1392 1823 -1226
+rect 2165 -1392 2243 -1226
+rect 2585 -1392 2663 -1226
+rect 3005 -1392 3083 -1226
+rect 302 -1460 908 -1392
+rect 1614 -1460 3083 -1392
+rect 234 -1466 302 -1460
+rect 3005 -1461 3083 -1460
+<< via1 >>
+rect -16 1242 52 1310
+rect 387 567 453 633
+rect 2479 567 2545 633
+rect 741 47 807 113
+rect 234 -62 302 6
+rect -16 -158 52 -90
+rect 387 -307 453 -241
+rect 2485 -833 2551 -767
+rect 789 -1283 855 -1217
+rect 234 -1460 302 -1392
+<< metal2 >>
+rect -22 1242 -16 1310
+rect 52 1242 58 1310
+rect -16 -90 52 1242
+rect 381 567 387 633
+rect 453 567 459 633
+rect 2473 567 2479 633
+rect 2545 567 2551 633
+rect 234 6 302 12
+rect -22 -158 -16 -90
+rect 52 -158 58 -90
+rect 234 -1392 302 -62
+rect 387 -241 453 567
+rect 651 47 741 113
+rect 807 47 813 113
+rect 381 -307 387 -241
+rect 453 -307 459 -241
+rect 228 -1460 234 -1392
+rect 302 -1460 308 -1392
+rect 651 -1485 717 47
+rect 2479 -41 2545 567
+rect 789 -107 2545 -41
+rect 789 -1217 855 -107
+rect 2479 -833 2485 -767
+rect 2551 -833 2557 -767
+rect 789 -1289 855 -1283
+rect 2485 -1485 2551 -833
+rect 651 -1551 2551 -1485
+use inverter_1  inverter_1_0 /foss/designs/charge_pump_thesis/Layout/final/noc/inverter_1
+timestamp 1759288954
+transform 1 0 1 0 1 588
+box -1 -588 424 708
+use inverter_1  inverter_1_1
+timestamp 1759288954
+transform 1 0 421 0 1 588
+box -1 -588 424 708
+use inverter_2  inverter_2_0 /foss/designs/charge_pump_thesis/Layout/final/noc/inverter_2
+timestamp 1759285417
+transform 1 0 1673 0 1 596
+box -1 -504 422 638
+use inverter_2  inverter_2_1
+timestamp 1759285417
+transform 1 0 2093 0 1 596
+box -1 -504 422 638
+use inverter_2  inverter_2_2
+timestamp 1759285417
+transform 1 0 2513 0 1 596
+box -1 -504 422 638
+use inverter_2  inverter_2_3
+timestamp 1759285417
+transform 1 0 2933 0 1 596
+box -1 -504 422 638
+use inverter_2  inverter_2_4
+timestamp 1759285417
+transform 1 0 1673 0 1 -804
+box -1 -504 422 638
+use inverter_2  inverter_2_5
+timestamp 1759285417
+transform 1 0 2093 0 1 -804
+box -1 -504 422 638
+use inverter_2  inverter_2_6
+timestamp 1759285417
+transform 1 0 2513 0 1 -804
+box -1 -504 422 638
+use inverter_2  inverter_2_7
+timestamp 1759285417
+transform 1 0 2933 0 1 -804
+box -1 -504 422 638
+use nand_1  nand_1_0 /foss/designs/charge_pump_thesis/Layout/final/noc/nand
+timestamp 1759286330
+transform 1 0 896 0 1 650
+box -60 -710 786 660
+use nand_1  nand_1_1
+timestamp 1759286330
+transform 1 0 896 0 1 -750
+box -60 -710 786 660
+<< labels >>
+flabel space 82 1242 3079 1310 0 FreeSans 800 0 0 0 VDD
+port 4 nsew
+flabel space -113 567 245 633 0 FreeSans 800 0 0 0 In
+port 1 nsew
+flabel metal1 3244 568 3370 634 0 FreeSans 800 0 0 0 CLKB
+port 2 nsew
+flabel space 3245 -838 3378 -772 0 FreeSans 800 0 0 0 CLKA
+port 3 nsew
+flabel space 302 -1460 3083 -1392 0 FreeSans 800 0 0 0 VSS
+port 5 nsew
+<< end >>

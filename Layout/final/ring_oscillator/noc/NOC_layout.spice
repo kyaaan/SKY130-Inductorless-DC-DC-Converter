@@ -1,0 +1,55 @@
+* NGSPICE file created from NOC.ext - technology: sky130A
+
+.subckt sky130_fd_pr__nfet_01v8_LELCNA a_n33_n130# a_15_n42# a_n175_n216# a_n73_n42#
+X0 a_15_n42# a_n33_n130# a_n73_n42# a_n175_n216# sky130_fd_pr__nfet_01v8 ad=0.1218 pd=1.42 as=0.1218 ps=1.42 w=0.42 l=0.15
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_CNF2ZZ a_n73_n100# a_15_n100# w_n211_n319# a_n33_n197#
+X0 a_15_n100# a_n33_n197# a_n73_n100# w_n211_n319# sky130_fd_pr__pfet_01v8 ad=0.29 pd=2.58 as=0.29 ps=2.58 w=1 l=0.15
+.ends
+
+.subckt inverter_2 m1_236_232# m1_68_234# m1_n1_n29# VSUBS
+Xsky130_fd_pr__nfet_01v8_LELCNA_0 m1_n1_n29# m1_236_232# VSUBS VSUBS sky130_fd_pr__nfet_01v8_LELCNA
+Xsky130_fd_pr__pfet_01v8_CNF2ZZ_0 m1_68_234# m1_236_232# m1_68_234# m1_n1_n29# sky130_fd_pr__pfet_01v8_CNF2ZZ
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_VGBCXC a_n73_n84# a_n33_n172# a_15_n84# a_n175_n258#
+X0 a_15_n84# a_n33_n172# a_n73_n84# a_n175_n258# sky130_fd_pr__nfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.15
+.ends
+
+.subckt sky130_fd_pr__pfet_01v8_Y6DCL2 a_n73_n120# a_n33_n217# a_15_n120# w_n211_n339#
+X0 a_15_n120# a_n33_n217# a_n73_n120# w_n211_n339# sky130_fd_pr__pfet_01v8 ad=0.348 pd=2.98 as=0.348 ps=2.98 w=1.2 l=0.15
+.ends
+
+.subckt nand_1 m1_n60_592# m1_n18_n78# m1_533_71# m1_n53_444# VSUBS
+Xsky130_fd_pr__nfet_01v8_VGBCXC_0 m1_n18_n78# m1_n53_444# m1_182_n420# VSUBS sky130_fd_pr__nfet_01v8_VGBCXC
+Xsky130_fd_pr__nfet_01v8_VGBCXC_1 m1_182_n420# m1_533_71# VSUBS VSUBS sky130_fd_pr__nfet_01v8_VGBCXC
+Xsky130_fd_pr__pfet_01v8_Y6DCL2_0 m1_n18_n78# m1_n53_444# m1_n60_592# m1_n60_592#
++ sky130_fd_pr__pfet_01v8_Y6DCL2
+Xsky130_fd_pr__pfet_01v8_Y6DCL2_1 m1_n60_592# m1_533_71# m1_n18_n78# m1_n60_592# sky130_fd_pr__pfet_01v8_Y6DCL2
+.ends
+
+.subckt sky130_fd_pr__nfet_01v8_TUFCW8 a_n73_n84# a_n33_n172# a_15_n84# a_n175_n258#
+X0 a_15_n84# a_n33_n172# a_n73_n84# a_n175_n258# sky130_fd_pr__nfet_01v8 ad=0.2436 pd=2.26 as=0.2436 ps=2.26 w=0.84 l=0.15
+.ends
+
+.subckt inverter_1 m1_82_238# VSUBS m1_n1_n21# m1_238_244#
+Xsky130_fd_pr__pfet_01v8_Y6DCL2_0 m1_82_238# m1_n1_n21# m1_238_244# m1_82_238# sky130_fd_pr__pfet_01v8_Y6DCL2
+Xsky130_fd_pr__nfet_01v8_TUFCW8_0 VSUBS m1_n1_n21# m1_238_244# VSUBS sky130_fd_pr__nfet_01v8_TUFCW8
+.ends
+
+.subckt NOC VDD VSS CLKB CLKA In
+Xinverter_2_0 m1_1985_567# VDD m1_877_567# VSS inverter_2
+Xinverter_2_1 m1_783_n1283# VDD m1_1985_567# VSS inverter_2
+Xinverter_2_3 CLKB VDD m1_2825_567# VSS inverter_2
+Xinverter_2_2 m1_2825_567# VDD m1_783_n1283# VSS inverter_2
+Xinverter_2_4 m1_1985_n833# VDD m1_879_n833# VSS inverter_2
+Xinverter_2_5 m1_741_41# VDD m1_1985_n833# VSS inverter_2
+Xinverter_2_6 m1_2827_n833# VDD m1_741_41# VSS inverter_2
+Xinverter_2_7 CLKA VDD m1_2827_n833# VSS inverter_2
+Xnand_1_0 VDD m1_877_567# m1_741_41# m1_656_1038# VSS nand_1
+Xnand_1_1 VDD m1_879_n833# m1_783_n1283# m1_307_567# VSS nand_1
+Xinverter_1_0 VDD VSS In m1_307_567# inverter_1
+Xinverter_1_1 VDD VSS m1_307_567# m1_656_1038# inverter_1
+.ends
+
